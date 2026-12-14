@@ -1,0 +1,8382 @@
+{
+  "status": "文字初校，未逐句聽核；原始SRT仍為依據",
+  "rawSrt": {
+    "2-A-22": [
+      {
+        "start": 0.61,
+        "end": 7.07,
+        "text": "小朋友,这里有三个英文字母,我们一起来念吧。"
+      },
+      {
+        "start": 7.07,
+        "end": 38.12,
+        "text": "L, L, L, L, M, M, M, M, N, N, N, N, N。"
+      },
+      {
+        "start": 38.12,
+        "end": 46.85,
+        "text": "哇哦,Excellent!赶快来听听这个好玩的字母L, M, N的故事吧!Listen carefully!"
+      },
+      {
+        "start": 50.48,
+        "end": 55.43,
+        "text": "I'm L.L. Lion. I'm trapped."
+      },
+      {
+        "start": 56.22,
+        "end": 62.83,
+        "text": "我是狮子,我被王子弹住了,谁来救救我啊?"
+      },
+      {
+        "start": 65.28,
+        "end": 69.32,
+        "text": "M.M. Mouse, try I can save you."
+      },
+      {
+        "start": 69.78999999999999,
+        "end": 72.27,
+        "text": "我是小老鼠,我来救你。"
+      },
+      {
+        "start": 73.18,
+        "end": 77.06,
+        "text": "I'm M.M. Monkey, I'll protect you."
+      },
+      {
+        "start": 77.93,
+        "end": 80.59,
+        "text": "还有我小猴子,我来帮忙守卫。"
+      },
+      {
+        "start": 81.1,
+        "end": 84.56,
+        "text": "I'm N.N. Net, don't bite me little mouse."
+      },
+      {
+        "start": 84.56,
+        "end": 86.1,
+        "text": "我是王子"
+      },
+      {
+        "start": 86.1,
+        "end": 88.4,
+        "text": "喂 小老鼠 别咬我啊"
+      },
+      {
+        "start": 88.4,
+        "end": 96.07,
+        "text": "我是柠檬 我也想帮忙啊"
+      },
+      {
+        "start": 96.07,
+        "end": 101.91,
+        "text": "好啊 好啊 我拿拖把当武器"
+      },
+      {
+        "start": 101.91,
+        "end": 106.88,
+        "text": "如果坏人来了 我还可以拿柠檬和坚果丢他们哦"
+      },
+      {
+        "start": 106.88,
+        "end": 111.49000000000001,
+        "text": "我是拖把"
+      },
+      {
+        "start": 111.49000000000001,
+        "end": 114.3,
+        "text": "小猴啊 你真勇敢啊"
+      },
+      {
+        "start": 114.3,
+        "end": 115.9,
+        "text": "英雄 英雄"
+      },
+      {
+        "start": 117.57,
+        "end": 120.61,
+        "text": "小朋友"
+      },
+      {
+        "start": 120.61,
+        "end": 122.97,
+        "text": "第四课已经学完咯"
+      },
+      {
+        "start": 122.97,
+        "end": 125.95,
+        "text": "你的美语已经越来越棒咯"
+      },
+      {
+        "start": 125.95,
+        "end": 126.97,
+        "text": "Excellent"
+      },
+      {
+        "start": 126.97,
+        "end": 130.37,
+        "text": "Ginny他们要去海底的城堡"
+      },
+      {
+        "start": 130.37,
+        "end": 132.91,
+        "text": "现在我们就赶快来听听"
+      },
+      {
+        "start": 132.91,
+        "end": 134.69,
+        "text": "第五课的故事吧"
+      }
+    ],
+    "2-A-21": [],
+    "2-A-20": [
+      {
+        "start": 1.67,
+        "end": 2.94,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.94,
+        "end": 7.69,
+        "text": "Rewind"
+      },
+      {
+        "start": 7.69,
+        "end": 10.7,
+        "text": "唱歌跳舞我都会啊"
+      },
+      {
+        "start": 10.7,
+        "end": 11.93,
+        "text": "你看"
+      },
+      {
+        "start": 11.93,
+        "end": 14.14,
+        "text": "Dance Dance"
+      },
+      {
+        "start": 14.14,
+        "end": 15.08,
+        "text": "跳舞"
+      },
+      {
+        "start": 15.08,
+        "end": 16.91,
+        "text": "I can dance"
+      },
+      {
+        "start": 16.91,
+        "end": 18.35,
+        "text": "我会跳舞"
+      },
+      {
+        "start": 18.35,
+        "end": 20.64,
+        "text": "Sing Sing"
+      },
+      {
+        "start": 20.64,
+        "end": 21.99,
+        "text": "唱歌"
+      },
+      {
+        "start": 21.99,
+        "end": 23.66,
+        "text": "I can sing"
+      },
+      {
+        "start": 23.66,
+        "end": 25.07,
+        "text": "我会唱歌"
+      },
+      {
+        "start": 25.07,
+        "end": 27.56,
+        "text": "La La La La"
+      },
+      {
+        "start": 27.56,
+        "end": 29.92,
+        "text": "我来问Pinky还有弟弟"
+      },
+      {
+        "start": 29.92,
+        "end": 31.56,
+        "text": "会做什么"
+      },
+      {
+        "start": 31.56,
+        "end": 34.26,
+        "text": "What can you do Pinky"
+      },
+      {
+        "start": 34.26,
+        "end": 36.66,
+        "text": "Pinky 你会做什么呢"
+      },
+      {
+        "start": 36.66,
+        "end": 38.74,
+        "text": "I can dance"
+      },
+      {
+        "start": 38.74,
+        "end": 40.8,
+        "text": "我会跳舞"
+      },
+      {
+        "start": 40.95,
+        "end": 42.97,
+        "text": "What can you do, Didi?"
+      },
+      {
+        "start": 42.97,
+        "end": 44.97,
+        "text": "Didi,你會做什麼呀?"
+      },
+      {
+        "start": 44.97,
+        "end": 46.47,
+        "text": "I can sing."
+      },
+      {
+        "start": 46.47,
+        "end": 47.9,
+        "text": "我會唱歌。"
+      },
+      {
+        "start": 47.9,
+        "end": 51.93,
+        "text": "Wow! Pinky and Didi are great!"
+      },
+      {
+        "start": 51.93,
+        "end": 55.24,
+        "text": "小朋友,你們也都學會了嗎?"
+      },
+      {
+        "start": 55.24,
+        "end": 58.74,
+        "text": "現在,我們就一起來唱一首好好聽的歌曲吧!"
+      },
+      {
+        "start": 58.74,
+        "end": 62.17,
+        "text": "Are you ready? Here we go!"
+      }
+    ],
+    "2-A-19": [],
+    "2-A-18": [
+      {
+        "start": 1.19,
+        "end": 3.77,
+        "text": "Unit 4 Party Time"
+      },
+      {
+        "start": 3.77,
+        "end": 5.54,
+        "text": "拍派对啦"
+      },
+      {
+        "start": 5.54,
+        "end": 12.37,
+        "text": "Ginny他们朝着海边前进"
+      },
+      {
+        "start": 12.37,
+        "end": 13.44,
+        "text": "突然间"
+      },
+      {
+        "start": 13.44,
+        "end": 16.21,
+        "text": "Minnie发现马车的后面"
+      },
+      {
+        "start": 16.21,
+        "end": 17.99,
+        "text": "跟着两个黑影子"
+      },
+      {
+        "start": 17.99,
+        "end": 20.35,
+        "text": "究竟是谁跟着他们呢"
+      },
+      {
+        "start": 20.35,
+        "end": 23.13,
+        "text": "Ginny他们会不会发生危险呢"
+      },
+      {
+        "start": 23.13,
+        "end": 25.21,
+        "text": "现在我们就赶快来"
+      },
+      {
+        "start": 25.21,
+        "end": 26.81,
+        "text": "听听这一刻的故事吧"
+      },
+      {
+        "start": 26.81,
+        "end": 37.77,
+        "text": "我是大野狼"
+      },
+      {
+        "start": 37.77,
+        "end": 41.35,
+        "text": "我是大野狼"
+      },
+      {
+        "start": 41.35,
+        "end": 46.86,
+        "text": "我们要把你们"
+      },
+      {
+        "start": 46.86,
+        "end": 49.84,
+        "text": "吃掉"
+      },
+      {
+        "start": 49.84,
+        "end": 56.7,
+        "text": "我是勇敢的王子"
+      },
+      {
+        "start": 56.7,
+        "end": 60.32,
+        "text": "看我的"
+      },
+      {
+        "start": 60.32,
+        "end": 64.75,
+        "text": "不好了"
+      },
+      {
+        "start": 64.75,
+        "end": 66.65,
+        "text": "快溜啊"
+      },
+      {
+        "start": 66.65,
+        "end": 70.57,
+        "text": "野狼"
+      },
+      {
+        "start": 70.57,
+        "end": 72.81,
+        "text": "看你们还敢不敢"
+      },
+      {
+        "start": 72.81,
+        "end": 74.78,
+        "text": "好险哦"
+      },
+      {
+        "start": 74.78,
+        "end": 78.96000000000001,
+        "text": "还好大家都没事"
+      },
+      {
+        "start": 78.96000000000001,
+        "end": 82.44,
+        "text": "来一起吃烤肉庆祝一下吧"
+      },
+      {
+        "start": 82.44,
+        "end": 86.07,
+        "text": "我来帮忙烤肉"
+      },
+      {
+        "start": 86.07,
+        "end": 88.33,
+        "text": "I can pick up the sticks"
+      },
+      {
+        "start": 88.33,
+        "end": 90.32,
+        "text": "我帮忙捡树枝"
+      },
+      {
+        "start": 90.32,
+        "end": 94.08,
+        "text": "我不会烤肉"
+      },
+      {
+        "start": 94.08,
+        "end": 96.4,
+        "text": "也不会捡树枝"
+      },
+      {
+        "start": 96.4,
+        "end": 99.63,
+        "text": "What can you do, Pinky?"
+      },
+      {
+        "start": 100.05,
+        "end": 101.33,
+        "text": "那你会做什么呢?"
+      },
+      {
+        "start": 101.33,
+        "end": 103.28999999999999,
+        "text": "I can dance"
+      },
+      {
+        "start": 103.28999999999999,
+        "end": 104.93,
+        "text": "我会跳舞哦"
+      },
+      {
+        "start": 104.93,
+        "end": 106.9,
+        "text": "What can you do, Genie?"
+      },
+      {
+        "start": 107.38,
+        "end": 108.8,
+        "text": "Ginny, 你会做什么呢?"
+      },
+      {
+        "start": 109.1,
+        "end": 110.27000000000001,
+        "text": "I can sing"
+      },
+      {
+        "start": 110.27000000000001,
+        "end": 111.57,
+        "text": "我会唱歌"
+      },
+      {
+        "start": 111.57,
+        "end": 112.84,
+        "text": "我来唱歌"
+      },
+      {
+        "start": 112.84,
+        "end": 114.52000000000001,
+        "text": "让Pinky跳舞"
+      },
+      {
+        "start": 114.52000000000001,
+        "end": 115.53999999999999,
+        "text": "Great!"
+      },
+      {
+        "start": 117.16,
+        "end": 120.66,
+        "text": "Picky is chubby, but she dances well."
+      },
+      {
+        "start": 120.99,
+        "end": 122.97,
+        "text": "Pinky虽然胖胖圆圆的,"
+      },
+      {
+        "start": 123.23,
+        "end": 126.31,
+        "text": "可是跳基隆拉还蛮灵活的嘛。"
+      },
+      {
+        "start": 126.77,
+        "end": 129.49,
+        "text": "Yeah, what a great party!"
+      },
+      {
+        "start": 132.2,
+        "end": 137.31,
+        "text": "朋友,你们会唱歌,还会跳舞吗?"
+      },
+      {
+        "start": 137.78,
+        "end": 140.51,
+        "text": "这里有一首非常非常好听的Chant,"
+      },
+      {
+        "start": 140.93,
+        "end": 143.39,
+        "text": "我们一起来一边念一边跳舞吧。"
+      }
+    ],
+    "2-A-17": [
+      {
+        "start": 0.71,
+        "end": 2.31,
+        "text": "ABCs"
+      },
+      {
+        "start": 2.31,
+        "end": 7.84,
+        "text": "小朋友,这里有四个字母,现在我们一起来念吧!"
+      },
+      {
+        "start": 10.54,
+        "end": 13.08,
+        "text": "H H H"
+      },
+      {
+        "start": 13.08,
+        "end": 21.25,
+        "text": "I I I"
+      },
+      {
+        "start": 21.25,
+        "end": 25.65,
+        "text": "I I I"
+      },
+      {
+        "start": 25.65,
+        "end": 30.54,
+        "text": "J J J"
+      },
+      {
+        "start": 30.54,
+        "end": 34.89,
+        "text": "J J J"
+      },
+      {
+        "start": 34.89,
+        "end": 39.84,
+        "text": "K K K"
+      },
+      {
+        "start": 39.84,
+        "end": 47.1,
+        "text": "哇哦,Excellent!"
+      },
+      {
+        "start": 47.82,
+        "end": 49.64,
+        "text": "小朋友,你们好棒哦!"
+      },
+      {
+        "start": 49.64,
+        "end": 54.83,
+        "text": "字母H I J K的故事就要开始咯"
+      },
+      {
+        "start": 54.83,
+        "end": 56.34,
+        "text": "Listen carefully"
+      },
+      {
+        "start": 56.34,
+        "end": 60.47,
+        "text": "I'm H H Horse"
+      },
+      {
+        "start": 60.47,
+        "end": 62.49,
+        "text": "This is my party"
+      },
+      {
+        "start": 62.49,
+        "end": 63.67,
+        "text": "我是马"
+      },
+      {
+        "start": 63.67,
+        "end": 65.93,
+        "text": "今天我请客吃饭"
+      },
+      {
+        "start": 65.93,
+        "end": 67.96,
+        "text": "来来来"
+      },
+      {
+        "start": 67.96,
+        "end": 69.26,
+        "text": "袋鼠坐这里"
+      },
+      {
+        "start": 69.26,
+        "end": 70.78,
+        "text": "蜥蜴坐那里"
+      },
+      {
+        "start": 70.78,
+        "end": 75.0,
+        "text": "I'm K K Kangaroo"
+      },
+      {
+        "start": 75.0,
+        "end": 76.64,
+        "text": "I like jam"
+      },
+      {
+        "start": 76.64,
+        "end": 77.9,
+        "text": "我是袋鼠"
+      },
+      {
+        "start": 77.9,
+        "end": 78.44,
+        "text": "耶"
+      },
+      {
+        "start": 78.44,
+        "end": 81.82,
+        "text": "我最最最喜欢吃果酱啦"
+      },
+      {
+        "start": 81.82,
+        "end": 84.52,
+        "text": "I'm JJ Jam"
+      },
+      {
+        "start": 84.52,
+        "end": 85.94,
+        "text": "我是果酱"
+      },
+      {
+        "start": 85.94,
+        "end": 86.68,
+        "text": "喂"
+      },
+      {
+        "start": 86.68,
+        "end": 88.2,
+        "text": "KK kangaroo"
+      },
+      {
+        "start": 88.2,
+        "end": 89.7,
+        "text": "别那么贪心"
+      },
+      {
+        "start": 89.7,
+        "end": 91.03999999999999,
+        "text": "少拿一点"
+      },
+      {
+        "start": 91.03999999999999,
+        "end": 93.02000000000001,
+        "text": "少拿一点嘛"
+      },
+      {
+        "start": 93.02000000000001,
+        "end": 98.56,
+        "text": "Hi, I'm I.I. Iguana"
+      },
+      {
+        "start": 98.56,
+        "end": 100.66,
+        "text": "I like insects"
+      },
+      {
+        "start": 100.66,
+        "end": 102.42,
+        "text": "我是大蜥蜴"
+      },
+      {
+        "start": 102.42,
+        "end": 105.68,
+        "text": "哇哦,是一盘昆虫耶"
+      },
+      {
+        "start": 105.68,
+        "end": 108.47999999999999,
+        "text": "哦,好开心哦"
+      },
+      {
+        "start": 108.47999999999999,
+        "end": 112.67,
+        "text": "I'm I.I. Insect"
+      },
+      {
+        "start": 112.67,
+        "end": 114.43,
+        "text": "我是昆虫"
+      },
+      {
+        "start": 114.43,
+        "end": 117.85,
+        "text": "I.I. Iguana"
+      },
+      {
+        "start": 117.85,
+        "end": 119.28999999999999,
+        "text": "要吃我们了"
+      },
+      {
+        "start": 119.28999999999999,
+        "end": 121.83,
+        "text": "昆虫们快逃啊"
+      },
+      {
+        "start": 121.83,
+        "end": 124.43,
+        "text": "昆虫逃走了"
+      },
+      {
+        "start": 124.43,
+        "end": 126.69,
+        "text": "快追快追啊"
+      },
+      {
+        "start": 126.69,
+        "end": 130.35,
+        "text": "小朋友"
+      },
+      {
+        "start": 130.35,
+        "end": 132.21,
+        "text": "第三课学完了"
+      },
+      {
+        "start": 132.21,
+        "end": 135.26,
+        "text": "是不是越来越喜欢梅雨了呢"
+      },
+      {
+        "start": 135.26,
+        "end": 137.48,
+        "text": "Yes, very good"
+      },
+      {
+        "start": 137.48,
+        "end": 140.11,
+        "text": "Pinky他们离开了糖果屋"
+      },
+      {
+        "start": 140.11,
+        "end": 142.07,
+        "text": "要去寻找金丝花"
+      },
+      {
+        "start": 142.07,
+        "end": 144.23,
+        "text": "可是他们不知道"
+      },
+      {
+        "start": 144.23,
+        "end": 147.31,
+        "text": "大野狼偷偷地跟着他们哦"
+      },
+      {
+        "start": 147.31,
+        "end": 150.15,
+        "text": "他们会不会被大野狼吃掉呢"
+      },
+      {
+        "start": 150.15,
+        "end": 152.61,
+        "text": "现在我们赶快来听听"
+      },
+      {
+        "start": 152.61,
+        "end": 154.37,
+        "text": "第四课的故事吧"
+      }
+    ],
+    "2-A-16": [],
+    "2-A-15": [
+      {
+        "start": 1.25,
+        "end": 4.5,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 4.5,
+        "end": 7.44,
+        "text": "Hello everyone"
+      },
+      {
+        "start": 7.44,
+        "end": 8.86,
+        "text": "大家好"
+      },
+      {
+        "start": 8.86,
+        "end": 11.46,
+        "text": "好開心我們可以一起學美語喔"
+      },
+      {
+        "start": 11.46,
+        "end": 12.41,
+        "text": "你們看"
+      },
+      {
+        "start": 12.41,
+        "end": 16.49,
+        "text": "這裡有好多的餅乾和棒棒糖喔"
+      },
+      {
+        "start": 16.49,
+        "end": 17.56,
+        "text": "餅乾"
+      },
+      {
+        "start": 17.56,
+        "end": 18.66,
+        "text": "Cookies"
+      },
+      {
+        "start": 18.66,
+        "end": 19.76,
+        "text": "Cookies"
+      },
+      {
+        "start": 19.76,
+        "end": 22.03,
+        "text": "I like cookies"
+      },
+      {
+        "start": 22.03,
+        "end": 23.69,
+        "text": "棒棒糖"
+      },
+      {
+        "start": 23.69,
+        "end": 24.83,
+        "text": "Lollipops"
+      },
+      {
+        "start": 24.83,
+        "end": 25.89,
+        "text": "Lollipops"
+      },
+      {
+        "start": 25.89,
+        "end": 28.38,
+        "text": "I like lollipops"
+      },
+      {
+        "start": 28.38,
+        "end": 29.9,
+        "text": "Piki Piki"
+      },
+      {
+        "start": 29.9,
+        "end": 31.55,
+        "text": "Do you like cookies"
+      },
+      {
+        "start": 31.55,
+        "end": 33.35,
+        "text": "你喜歡餅乾嗎"
+      },
+      {
+        "start": 33.35,
+        "end": 34.79,
+        "text": "Yes I do"
+      },
+      {
+        "start": 34.79,
+        "end": 36.37,
+        "text": "我喜歡啊"
+      },
+      {
+        "start": 36.37,
+        "end": 38.29,
+        "text": "那Cookies分给你吃"
+      },
+      {
+        "start": 38.29,
+        "end": 40.19,
+        "text": "Pinky Pinky"
+      },
+      {
+        "start": 40.19,
+        "end": 40.95,
+        "text": "Yes"
+      },
+      {
+        "start": 40.95,
+        "end": 43.63,
+        "text": "Do you like lollipops?"
+      },
+      {
+        "start": 44.01,
+        "end": 46.23,
+        "text": "你喜欢棒棒糖吗?"
+      },
+      {
+        "start": 46.57,
+        "end": 47.51,
+        "text": "Yes, I do"
+      },
+      {
+        "start": 47.51,
+        "end": 49.47,
+        "text": "来,Lollipops"
+      },
+      {
+        "start": 49.47,
+        "end": 50.81,
+        "text": "给你吃"
+      },
+      {
+        "start": 50.81,
+        "end": 52.91,
+        "text": "Oh, I'm happy"
+      },
+      {
+        "start": 52.91,
+        "end": 55.91,
+        "text": "真是好吃的小猪"
+      },
+      {
+        "start": 55.91,
+        "end": 60.18,
+        "text": "小朋友,你们都学会了吗?"
+      },
+      {
+        "start": 60.74,
+        "end": 64.0,
+        "text": "现在,我们一起来唱一首糖果屋之歌吧"
+      },
+      {
+        "start": 64.0,
+        "end": 66.05,
+        "text": "Ready? Here we go!"
+      }
+    ],
+    "2-A-14": [
+      {
+        "start": 23.11,
+        "end": 31.96,
+        "text": "Yummy yummy one for you and one for me like lollipops. How about you?"
+      },
+      {
+        "start": 31.96,
+        "end": 72.06,
+        "text": "Yummy yum for me. How about you? He pops yummy yummy one for you and one for me like lollipops. How about you?"
+      }
+    ],
+    "2-A-13": [
+      {
+        "start": 1.25,
+        "end": 3.63,
+        "text": "Unit 3 Candy House"
+      },
+      {
+        "start": 3.63,
+        "end": 5.47,
+        "text": "糖果屋"
+      },
+      {
+        "start": 5.47,
+        "end": 11.85,
+        "text": "Ginny她们找到了糖果屋"
+      },
+      {
+        "start": 11.85,
+        "end": 14.35,
+        "text": "Pinky看到那么漂亮"
+      },
+      {
+        "start": 14.35,
+        "end": 16.27,
+        "text": "有好好吃的糖果屋"
+      },
+      {
+        "start": 16.27,
+        "end": 18.09,
+        "text": "真是开心极了"
+      },
+      {
+        "start": 18.09,
+        "end": 19.76,
+        "text": "热情的熊婆婆"
+      },
+      {
+        "start": 19.76,
+        "end": 22.5,
+        "text": "也拿出了好多好多的甜点"
+      },
+      {
+        "start": 22.5,
+        "end": 23.58,
+        "text": "请她们吃耶"
+      },
+      {
+        "start": 23.58,
+        "end": 26.1,
+        "text": "熊婆婆还告诉她们"
+      },
+      {
+        "start": 26.1,
+        "end": 29.24,
+        "text": "要如何才能找到金丝花哦"
+      },
+      {
+        "start": 29.24,
+        "end": 30.43,
+        "text": "只是"
+      },
+      {
+        "start": 30.43,
+        "end": 32.91,
+        "text": "不知道为什么Ginny她们"
+      },
+      {
+        "start": 32.91,
+        "end": 34.79,
+        "text": "听了吓了一大跳呢"
+      },
+      {
+        "start": 34.79,
+        "end": 37.29,
+        "text": "我们赶快来听听故事吧"
+      },
+      {
+        "start": 37.29,
+        "end": 43.42,
+        "text": "Candy House"
+      },
+      {
+        "start": 43.42,
+        "end": 47.17,
+        "text": "我们大猪羞羞饼干"
+      },
+      {
+        "start": 47.17,
+        "end": 50.48,
+        "text": "哇,I like cookies"
+      },
+      {
+        "start": 50.48,
+        "end": 55.16,
+        "text": "哇,这些柱子是棒棒糖耶"
+      },
+      {
+        "start": 55.16,
+        "end": 58.69,
+        "text": "Lollipops, lollipops, I like lollipops"
+      },
+      {
+        "start": 58.69,
+        "end": 61.89,
+        "text": "胖胖,抱着大柱子干嘛"
+      },
+      {
+        "start": 61.89,
+        "end": 65.12,
+        "text": "我好想吃一口哦"
+      },
+      {
+        "start": 65.12,
+        "end": 66.92,
+        "text": "Hello kids"
+      },
+      {
+        "start": 66.92,
+        "end": 71.3,
+        "text": "Hi Grandma Bear, good to see you"
+      },
+      {
+        "start": 71.3,
+        "end": 74.67,
+        "text": "Grandma Bear, your candy house is pretty"
+      },
+      {
+        "start": 74.67,
+        "end": 77.5,
+        "text": "你的糖果屋好漂亮"
+      },
+      {
+        "start": 77.5,
+        "end": 79.89,
+        "text": "Thank you"
+      },
+      {
+        "start": 79.89,
+        "end": 82.25,
+        "text": "来 吃点东西吧"
+      },
+      {
+        "start": 82.25,
+        "end": 84.3,
+        "text": "Cookies are sweet"
+      },
+      {
+        "start": 84.3,
+        "end": 86.4,
+        "text": "I like cookies"
+      },
+      {
+        "start": 86.4,
+        "end": 89.1,
+        "text": "饼干好甜好甜哦"
+      },
+      {
+        "start": 89.1,
+        "end": 90.88,
+        "text": "我喜欢吃饼干"
+      },
+      {
+        "start": 90.88,
+        "end": 92.74000000000001,
+        "text": "Do you like cookies, Pinky?"
+      },
+      {
+        "start": 93.12,
+        "end": 96.18,
+        "text": "Pinky 你喜欢吃饼干吗"
+      },
+      {
+        "start": 96.18,
+        "end": 97.55,
+        "text": "Yes, I do"
+      },
+      {
+        "start": 97.55,
+        "end": 98.85,
+        "text": "喜欢喜欢"
+      },
+      {
+        "start": 98.85,
+        "end": 102.66,
+        "text": "圆的 长的 棒的"
+      },
+      {
+        "start": 102.66,
+        "end": 104.9,
+        "text": "还有三角形的"
+      },
+      {
+        "start": 104.9,
+        "end": 107.02000000000001,
+        "text": "我都喜欢哦"
+      },
+      {
+        "start": 107.02000000000001,
+        "end": 109.39,
+        "text": "Pinkie太贪吃了啦"
+      },
+      {
+        "start": 109.39,
+        "end": 111.11,
+        "text": "I like lollipops"
+      },
+      {
+        "start": 111.11,
+        "end": 113.33,
+        "text": "我喜欢吃棒棒糖"
+      },
+      {
+        "start": 113.33,
+        "end": 118.57,
+        "text": "要是我有一只像雨伞一样大的棒棒糖"
+      },
+      {
+        "start": 118.57,
+        "end": 121.62,
+        "text": "那该多好啊"
+      },
+      {
+        "start": 121.62,
+        "end": 124.92,
+        "text": "Grandma Bear"
+      },
+      {
+        "start": 124.92,
+        "end": 128.32,
+        "text": "你知不知道哪里有金丝花"
+      },
+      {
+        "start": 128.32,
+        "end": 131.46,
+        "text": "金丝花呀"
+      },
+      {
+        "start": 131.46,
+        "end": 132.37,
+        "text": "哦"
+      },
+      {
+        "start": 132.37,
+        "end": 136.14,
+        "text": "如果你们穿过了黑森林"
+      },
+      {
+        "start": 136.14,
+        "end": 137.6,
+        "text": "就是海了"
+      },
+      {
+        "start": 137.6,
+        "end": 139.39,
+        "text": "在海底呢"
+      },
+      {
+        "start": 139.39,
+        "end": 141.21,
+        "text": "有一座城堡"
+      },
+      {
+        "start": 141.21,
+        "end": 144.32999999999998,
+        "text": "城堡里有一个石狮子"
+      },
+      {
+        "start": 144.32999999999998,
+        "end": 147.45,
+        "text": "只有你们拍石狮子三下"
+      },
+      {
+        "start": 147.45,
+        "end": 152.39,
+        "text": "石狮子就会告诉你金丝花在哪儿哦"
+      },
+      {
+        "start": 152.39,
+        "end": 154.88,
+        "text": "那很简单啊"
+      },
+      {
+        "start": 154.88,
+        "end": 157.49,
+        "text": "只是啊"
+      },
+      {
+        "start": 157.49,
+        "end": 159.38,
+        "text": "那座城堡的周围"
+      },
+      {
+        "start": 159.38,
+        "end": 163.74,
+        "text": "有很多很多的鲨鱼哦"
+      },
+      {
+        "start": 163.74,
+        "end": 170.42000000000002,
+        "text": "小朋友"
+      },
+      {
+        "start": 170.42000000000002,
+        "end": 172.78,
+        "text": "Grandma Bear送给Ginny"
+      },
+      {
+        "start": 172.78,
+        "end": 175.88,
+        "text": "他们好多好多棒棒糖和饼干哦"
+      },
+      {
+        "start": 175.88,
+        "end": 177.71,
+        "text": "他们好开心哦"
+      },
+      {
+        "start": 177.71,
+        "end": 179.29,
+        "text": "他们一起念着Chant"
+      },
+      {
+        "start": 179.29,
+        "end": 182.33,
+        "text": "现在我们也一起来学习吧"
+      }
+    ],
+    "2-A-12": [
+      {
+        "start": 0.45,
+        "end": 2.11,
+        "text": "ABCs"
+      },
+      {
+        "start": 2.11,
+        "end": 5.44,
+        "text": "小朋友,我们一起来念字母吧"
+      },
+      {
+        "start": 5.44,
+        "end": 25.25,
+        "text": "EFGGG"
+      },
+      {
+        "start": 25.25,
+        "end": 27.61,
+        "text": "GGG"
+      },
+      {
+        "start": 27.61,
+        "end": 32.72,
+        "text": "Excellent,小朋友,你们都好棒哦"
+      },
+      {
+        "start": 32.72,
+        "end": 37.41,
+        "text": "现在,我们一起来听字母EFG的故事吧"
+      },
+      {
+        "start": 37.41,
+        "end": 42.27,
+        "text": "Welcome to the show, I'm FF Fry"
+      },
+      {
+        "start": 42.27,
+        "end": 46.19,
+        "text": "我是小青蛙,我会变魔术哦"
+      },
+      {
+        "start": 46.19,
+        "end": 47.47,
+        "text": "哗当当"
+      },
+      {
+        "start": 47.47,
+        "end": 54.61,
+        "text": "我是大象"
+      },
+      {
+        "start": 54.61,
+        "end": 56.92,
+        "text": "看我的特技表演"
+      },
+      {
+        "start": 56.92,
+        "end": 64.96,
+        "text": "我是小棒棒"
+      },
+      {
+        "start": 64.96,
+        "end": 69.02,
+        "text": "我快掉下去了"
+      },
+      {
+        "start": 69.02,
+        "end": 70.78,
+        "text": "小心哦"
+      },
+      {
+        "start": 70.78,
+        "end": 75.99,
+        "text": "我是鹅"
+      },
+      {
+        "start": 75.99,
+        "end": 77.83,
+        "text": "会弹吉他哦"
+      },
+      {
+        "start": 77.83,
+        "end": 78.95,
+        "text": "请听"
+      },
+      {
+        "start": 78.95,
+        "end": 86.26,
+        "text": "我是吉他"
+      },
+      {
+        "start": 86.26,
+        "end": 87.96000000000001,
+        "text": "哦 够了"
+      },
+      {
+        "start": 87.96000000000001,
+        "end": 89.86,
+        "text": "让我休息一下吧"
+      },
+      {
+        "start": 89.86,
+        "end": 94.69,
+        "text": "小朋友"
+      },
+      {
+        "start": 94.69,
+        "end": 96.83,
+        "text": "第二课学完了"
+      },
+      {
+        "start": 96.83,
+        "end": 99.05,
+        "text": "我们的美语都进步了"
+      },
+      {
+        "start": 99.05,
+        "end": 103.58,
+        "text": "花仙子她们要继续去寻找金丝花咯"
+      },
+      {
+        "start": 103.58,
+        "end": 106.11,
+        "text": "现在我们就一起来听听"
+      },
+      {
+        "start": 106.11,
+        "end": 107.75,
+        "text": "第三课的故事吧"
+      },
+      {
+        "start": 107.75,
+        "end": 109.99000000000001,
+        "text": "Take care and see you soon"
+      },
+      {
+        "start": 109.99000000000001,
+        "end": 110.75,
+        "text": "Goodbye"
+      }
+    ],
+    "2-A-11": [],
+    "2-A-10": [
+      {
+        "start": 1.67,
+        "end": 2.73,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.73,
+        "end": 9.83,
+        "text": "小朋友大家好,好開心我們可以一起學美語哦。"
+      },
+      {
+        "start": 10.48,
+        "end": 14.3,
+        "text": "你們看,這裡有牛奶,還有水哦。"
+      },
+      {
+        "start": 14.3,
+        "end": 19.47,
+        "text": "我知道牛奶是milk,milk,milk,milk。"
+      },
+      {
+        "start": 20.29,
+        "end": 22.15,
+        "text": "嗯,好喝。"
+      },
+      {
+        "start": 22.15,
+        "end": 29.12,
+        "text": "我也知道水是water,water,water,water。"
+      },
+      {
+        "start": 29.12,
+        "end": 29.88,
+        "text": "嗯,好棒哦。"
+      },
+      {
+        "start": 30.57,
+        "end": 35.42,
+        "text": "Good, milk and water are good for us."
+      },
+      {
+        "start": 38.01,
+        "end": 38.97,
+        "text": "牛奶和水都對身體好。"
+      },
+      {
+        "start": 38.97,
+        "end": 40.75,
+        "text": "What do you like, Pon-Pon?"
+      },
+      {
+        "start": 41.23,
+        "end": 42.83,
+        "text": "Pon-Pon, what do you like?"
+      },
+      {
+        "start": 43.63,
+        "end": 45.17,
+        "text": "I like milk."
+      },
+      {
+        "start": 45.95,
+        "end": 47.11,
+        "text": "I like milk."
+      },
+      {
+        "start": 47.84,
+        "end": 49.66,
+        "text": "What do you like, Didi?"
+      },
+      {
+        "start": 50.07,
+        "end": 51.89,
+        "text": "Didi, what do you like?"
+      },
+      {
+        "start": 52.65,
+        "end": 53.91,
+        "text": "I like water."
+      },
+      {
+        "start": 54.35,
+        "end": 55.31,
+        "text": "I like water."
+      },
+      {
+        "start": 56.08,
+        "end": 57.59,
+        "text": "What do you like, Genie?"
+      },
+      {
+        "start": 57.91,
+        "end": 59.84,
+        "text": "Genie, what do you like?"
+      },
+      {
+        "start": 60.98,
+        "end": 62.1,
+        "text": "I like water."
+      },
+      {
+        "start": 62.1,
+        "end": 63.18,
+        "text": "And milk."
+      },
+      {
+        "start": 63.75,
+        "end": 65.61,
+        "text": "I like water and milk."
+      },
+      {
+        "start": 66.45,
+        "end": 68.5,
+        "text": "Haha, me too, me too."
+      },
+      {
+        "start": 69.06,
+        "end": 72.78,
+        "text": "我好想喝牛奶和水哦。"
+      },
+      {
+        "start": 72.78,
+        "end": 75.44,
+        "text": "小朋友,你们学会了吗?"
+      },
+      {
+        "start": 75.86,
+        "end": 79.26,
+        "text": "牛奶和水都是好的饮料哦。"
+      },
+      {
+        "start": 79.26,
+        "end": 83.77,
+        "text": "现在我们一起来唱这首好饮料的歌吧。"
+      }
+    ],
+    "2-A-9": [
+      {
+        "start": 7.94,
+        "end": 55.74,
+        "text": "Milk is good, water is good, water is good, water is good for me."
+      }
+    ],
+    "2-A-8": [
+      {
+        "start": 0.67,
+        "end": 5.38,
+        "text": "Unit 2 Milk is good 牛奶真棒"
+      },
+      {
+        "start": 5.38,
+        "end": 12.65,
+        "text": "Ginny他们进入到了黑森林"
+      },
+      {
+        "start": 12.65,
+        "end": 15.39,
+        "text": "天色也渐渐暗了"
+      },
+      {
+        "start": 15.39,
+        "end": 17.74,
+        "text": "他们在溪水边休息"
+      },
+      {
+        "start": 17.74,
+        "end": 19.72,
+        "text": "喝水和牛奶"
+      },
+      {
+        "start": 19.72,
+        "end": 24.22,
+        "text": "弟弟和Mini看到在溪水里玩耍喝水的大象"
+      },
+      {
+        "start": 24.22,
+        "end": 26.22,
+        "text": "急忙上前去问路"
+      },
+      {
+        "start": 26.22,
+        "end": 30.24,
+        "text": "大象知不知道金色花生长在哪里呢"
+      },
+      {
+        "start": 30.24,
+        "end": 32.31,
+        "text": "我们赶快来听听看吧"
+      },
+      {
+        "start": 32.31,
+        "end": 42.33,
+        "text": "我累了"
+      },
+      {
+        "start": 42.33,
+        "end": 43.8,
+        "text": "Let's rest"
+      },
+      {
+        "start": 43.8,
+        "end": 46.89,
+        "text": "我们就在这儿休息一下吧"
+      },
+      {
+        "start": 46.89,
+        "end": 47.73,
+        "text": "Look!"
+      },
+      {
+        "start": 50.09,
+        "end": 52.01,
+        "text": "They're drinking water"
+      },
+      {
+        "start": 52.01,
+        "end": 53.85,
+        "text": "哇,大象耶"
+      },
+      {
+        "start": 53.85,
+        "end": 55.05,
+        "text": "他们在喝水"
+      },
+      {
+        "start": 55.05,
+        "end": 57.51,
+        "text": "I want to drink water too"
+      },
+      {
+        "start": 57.51,
+        "end": 60.13,
+        "text": "我也要喝水了"
+      },
+      {
+        "start": 60.13,
+        "end": 63.72,
+        "text": "What do you like, Pompon?"
+      },
+      {
+        "start": 64.4,
+        "end": 66.5,
+        "text": "你喜欢什么,Pompon?"
+      },
+      {
+        "start": 67.05,
+        "end": 68.09,
+        "text": "I like milk"
+      },
+      {
+        "start": 68.09,
+        "end": 70.13,
+        "text": "我喜欢牛奶"
+      },
+      {
+        "start": 70.13,
+        "end": 73.25,
+        "text": "嗯,好好喝哦"
+      },
+      {
+        "start": 73.25,
+        "end": 77.49,
+        "text": "嘻嘻,胖胖,嘴上有白胡子耶"
+      },
+      {
+        "start": 77.49,
+        "end": 80.98,
+        "text": "Really? Just like my grandpa"
+      },
+      {
+        "start": 80.98,
+        "end": 83.64,
+        "text": "好像我也有"
+      },
+      {
+        "start": 83.64,
+        "end": 87.2,
+        "text": "Mini, let's ask the elephants"
+      },
+      {
+        "start": 87.2,
+        "end": 92.67,
+        "text": "我们去问大象,看他们知不知道金丝花生长在什么地方"
+      },
+      {
+        "start": 92.67,
+        "end": 95.77000000000001,
+        "text": "OK,呦呼"
+      },
+      {
+        "start": 95.77000000000001,
+        "end": 105.75999999999999,
+        "text": "We don't know,我们不知道"
+      },
+      {
+        "start": 105.75999999999999,
+        "end": 109.44,
+        "text": "不过熊婆婆可能知道哦"
+      },
+      {
+        "start": 109.44,
+        "end": 110.66,
+        "text": "熊婆婆"
+      },
+      {
+        "start": 110.66,
+        "end": 116.78999999999999,
+        "text": "Yes, Grandma Bear lives in the candy house in the forest"
+      },
+      {
+        "start": 116.78999999999999,
+        "end": 121.49,
+        "text": "熊婆婆住在森林中的糖果屋"
+      },
+      {
+        "start": 121.49,
+        "end": 123.45,
+        "text": "Candy house"
+      },
+      {
+        "start": 123.45,
+        "end": 126.64,
+        "text": "耶,那我们快去吧"
+      },
+      {
+        "start": 126.64,
+        "end": 130.03,
+        "text": "Pinky, Pong Pong,慢点啊"
+      },
+      {
+        "start": 130.03,
+        "end": 133.05,
+        "text": "是啊,先把水和牛奶收好啊"
+      },
+      {
+        "start": 133.05,
+        "end": 135.03,
+        "text": "等不及了啦"
+      },
+      {
+        "start": 135.03,
+        "end": 137.03,
+        "text": "是啊,Hurry up"
+      },
+      {
+        "start": 137.03,
+        "end": 141.79,
+        "text": "嘿嘿嘿,我是大野狼"
+      },
+      {
+        "start": 141.79,
+        "end": 144.93,
+        "text": "我是大野狼"
+      },
+      {
+        "start": 144.93,
+        "end": 148.71,
+        "text": "他们要去糖果屋耶"
+      },
+      {
+        "start": 148.71,
+        "end": 150.82999999999998,
+        "text": "咱们跟去瞅瞅"
+      },
+      {
+        "start": 150.82999999999998,
+        "end": 152.69,
+        "text": "Good, let's go"
+      },
+      {
+        "start": 152.69,
+        "end": 156.78,
+        "text": "小朋友"
+      },
+      {
+        "start": 156.78,
+        "end": 160.7,
+        "text": "吉尼他们要去糖果屋找熊婆婆"
+      },
+      {
+        "start": 160.7,
+        "end": 162.41,
+        "text": "他们一边走"
+      },
+      {
+        "start": 162.41,
+        "end": 165.37,
+        "text": "一边念着Milk is good的童谣哦"
+      },
+      {
+        "start": 165.37,
+        "end": 168.73,
+        "text": "我们现在就帮忙一起大声的说吧"
+      },
+      {
+        "start": 168.73,
+        "end": 170.81,
+        "text": "Let's learn the chant"
+      }
+    ],
+    "2-A-7": [
+      {
+        "start": 0.48,
+        "end": 1.74,
+        "text": "A, B, Cs."
+      },
+      {
+        "start": 2.17,
+        "end": 6.56,
+        "text": "小朋友,我们一起来学习字母吧。"
+      },
+      {
+        "start": 6.56,
+        "end": 37.0,
+        "text": "A, A, A, B, C, C, D, D, D, D, D, D."
+      },
+      {
+        "start": 37.68,
+        "end": 40.29,
+        "text": "Wow, you are so great!"
+      },
+      {
+        "start": 40.65,
+        "end": 42.65,
+        "text": "小朋友,你们好棒哦!"
+      },
+      {
+        "start": 42.99,
+        "end": 49.72,
+        "text": "现在,我们一起来听字母A, B, C, D的故事吧。"
+      },
+      {
+        "start": 49.72,
+        "end": 53.03,
+        "text": "啦啦啦,I'm Didi Duck."
+      },
+      {
+        "start": 53.37,
+        "end": 55.64,
+        "text": "Look, I have candy."
+      },
+      {
+        "start": 56.96,
+        "end": 64.63,
+        "text": "I'm CC Candy. I'm pretty. I'm sweet."
+      },
+      {
+        "start": 70.85,
+        "end": 73.08,
+        "text": "I'm AA Alligator."
+      },
+      {
+        "start": 73.67,
+        "end": 75.43,
+        "text": "Hey, I see a duck."
+      },
+      {
+        "start": 75.77,
+        "end": 76.91,
+        "text": "我是鳄鱼。"
+      },
+      {
+        "start": 76.91,
+        "end": 79.14,
+        "text": "Hey,我看到一只鸭子。"
+      },
+      {
+        "start": 79.14,
+        "end": 83.17,
+        "text": "Hooray,有鸭子可以吃啦。"
+      },
+      {
+        "start": 83.17,
+        "end": 84.43,
+        "text": "AA Ant."
+      },
+      {
+        "start": 84.73,
+        "end": 85.95,
+        "text": "No, watch out, duck."
+      },
+      {
+        "start": 85.95,
+        "end": 87.37,
+        "text": "我是小蚂蚁。"
+      },
+      {
+        "start": 87.37,
+        "end": 90.17,
+        "text": "糟了,小鸭鸭有危险了。"
+      },
+      {
+        "start": 90.17,
+        "end": 91.63,
+        "text": "看我的厉害。"
+      },
+      {
+        "start": 91.63,
+        "end": 103.92,
+        "text": "啊! It hurts! 好痛啊!原来是一只小蚂蚁在咬我,看我把你甩掉。"
+      },
+      {
+        "start": 103.92,
+        "end": 110.87,
+        "text": "I'm BBB. Hey, AA Ants, are you okay?"
+      },
+      {
+        "start": 111.50999999999999,
+        "end": 115.6,
+        "text": "是小蜜蜂。小蚂蚁,你还好吗?我来帮你。"
+      },
+      {
+        "start": 115.6,
+        "end": 118.75,
+        "text": "Oh, no! It's a bee."
+      },
+      {
+        "start": 119.22999999999999,
+        "end": 122.43,
+        "text": "不好,我最怕蜜蜂了。快逃啊!"
+      },
+      {
+        "start": 123.57,
+        "end": 129.46,
+        "text": "小朋友,第一课学完了,你有没有很开心呢?"
+      },
+      {
+        "start": 129.89,
+        "end": 131.66,
+        "text": "Yes, very good!"
+      },
+      {
+        "start": 132.57,
+        "end": 137.34,
+        "text": "花仙子他们进入到黑森林,要去寻找金丝花哦。"
+      },
+      {
+        "start": 137.34,
+        "end": 140.11,
+        "text": "我们赶快去看看第二课的故事吧!"
+      },
+      {
+        "start": 140.5,
+        "end": 142.57999999999998,
+        "text": "Take care and see you soon!"
+      },
+      {
+        "start": 142.88,
+        "end": 143.16,
+        "text": "Goodbye!"
+      }
+    ],
+    "2-A-6": [],
+    "2-A-5": [
+      {
+        "start": 1.38,
+        "end": 2.34,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.34,
+        "end": 13.31,
+        "text": "Hello kids, 大家好,好高兴我们又可以一起学美语咯。"
+      },
+      {
+        "start": 13.31,
+        "end": 17.5,
+        "text": "你们看,是Ginny的妈妈和爸爸耶。"
+      },
+      {
+        "start": 17.5,
+        "end": 19.67,
+        "text": "妈咪,妈咪"
+      },
+      {
+        "start": 19.67,
+        "end": 21.76,
+        "text": "妈咪就是妈妈"
+      },
+      {
+        "start": 21.76,
+        "end": 24.0,
+        "text": "Daddy, daddy"
+      },
+      {
+        "start": 24.0,
+        "end": 25.94,
+        "text": "Daddy就是爸爸"
+      },
+      {
+        "start": 25.94,
+        "end": 27.62,
+        "text": "My mommy is pretty"
+      },
+      {
+        "start": 27.62,
+        "end": 30.21,
+        "text": "我妈咪很漂亮哦"
+      },
+      {
+        "start": 30.21,
+        "end": 31.77,
+        "text": "My daddy is tall"
+      },
+      {
+        "start": 31.77,
+        "end": 33.82,
+        "text": "我爸爸很高"
+      },
+      {
+        "start": 33.82,
+        "end": 39.26,
+        "text": "小朋友,你们都学会了"
+      },
+      {
+        "start": 39.26,
+        "end": 41.44,
+        "text": "我好开心哦。"
+      },
+      {
+        "start": 41.44,
+        "end": 46.98,
+        "text": "现在我们一起把爱妈咪和爹地的心唱出来吧。"
+      },
+      {
+        "start": 46.98,
+        "end": 48.12,
+        "text": "Here we go!"
+      }
+    ],
+    "2-A-4": [],
+    "2-A-3": [
+      {
+        "start": 1.51,
+        "end": 5.38,
+        "text": "Unit 1 Family Love 亲情"
+      },
+      {
+        "start": 5.38,
+        "end": 15.16,
+        "text": "说有一种金丝花非常珍贵"
+      },
+      {
+        "start": 15.16,
+        "end": 19.39,
+        "text": "金丝花里的金丝花蜜可以医治百病"
+      },
+      {
+        "start": 19.39,
+        "end": 24.67,
+        "text": "可是很少人知道金丝花生长在什么地方哦"
+      },
+      {
+        "start": 24.67,
+        "end": 28.04,
+        "text": "Ginny他们决定去寻找金丝花"
+      },
+      {
+        "start": 28.04,
+        "end": 30.45,
+        "text": "只要采到了金丝花蜜"
+      },
+      {
+        "start": 30.45,
+        "end": 33.69,
+        "text": "就可以让Ginny的爷爷奶奶"
+      },
+      {
+        "start": 33.69,
+        "end": 37.2,
+        "text": "用出好多好多的金丝花蜜糖"
+      },
+      {
+        "start": 37.2,
+        "end": 38.92,
+        "text": "去医治病人哦"
+      },
+      {
+        "start": 38.92,
+        "end": 40.23,
+        "text": "Ginny"
+      },
+      {
+        "start": 40.23,
+        "end": 42.11,
+        "text": "他们要到哪儿去找呢"
+      },
+      {
+        "start": 42.11,
+        "end": 44.7,
+        "text": "他们会不会遇上危险呢"
+      },
+      {
+        "start": 44.7,
+        "end": 45.72,
+        "text": "小朋友"
+      },
+      {
+        "start": 45.72,
+        "end": 49.02,
+        "text": "现在我们也一起去帮忙寻找吧"
+      },
+      {
+        "start": 49.02,
+        "end": 63.65,
+        "text": "怎么要变出一辆马车啊"
+      },
+      {
+        "start": 63.65,
+        "end": 64.63,
+        "text": "I know"
+      },
+      {
+        "start": 64.63,
+        "end": 66.01,
+        "text": "有了马车"
+      },
+      {
+        "start": 66.01,
+        "end": 69.05,
+        "text": "我们就可以穿过黑森林啦"
+      },
+      {
+        "start": 69.05,
+        "end": 69.89,
+        "text": "是啊"
+      },
+      {
+        "start": 69.89,
+        "end": 74.46000000000001,
+        "text": "听说金丝花就生长在黑森林里哦"
+      },
+      {
+        "start": 74.46000000000001,
+        "end": 75.12,
+        "text": "哦"
+      },
+      {
+        "start": 75.12,
+        "end": 79.33,
+        "text": "Hey look"
+      },
+      {
+        "start": 79.33,
+        "end": 81.14,
+        "text": "这里有牛妈妈"
+      },
+      {
+        "start": 81.14,
+        "end": 83.94,
+        "text": "牛爸爸还有牛宝宝耶"
+      },
+      {
+        "start": 83.94,
+        "end": 85.19,
+        "text": "Oh, how sweet"
+      },
+      {
+        "start": 85.19,
+        "end": 86.97,
+        "text": "好幸福哦"
+      },
+      {
+        "start": 86.97,
+        "end": 89.74,
+        "text": "Look, this is my mommy"
+      },
+      {
+        "start": 89.74,
+        "end": 91.75,
+        "text": "My mommy is pretty"
+      },
+      {
+        "start": 91.75,
+        "end": 95.03999999999999,
+        "text": "你看,这是我妈咪的相片"
+      },
+      {
+        "start": 95.03999999999999,
+        "end": 97.88,
+        "text": "我妈咪好漂亮哦"
+      },
+      {
+        "start": 97.88,
+        "end": 99.24000000000001,
+        "text": "This is my daddy"
+      },
+      {
+        "start": 99.24000000000001,
+        "end": 101.22,
+        "text": "My daddy is tall"
+      },
+      {
+        "start": 101.22,
+        "end": 103.42,
+        "text": "这是我爸爸的相片"
+      },
+      {
+        "start": 103.42,
+        "end": 105.02000000000001,
+        "text": "我爸爸很高哦"
+      },
+      {
+        "start": 105.02000000000001,
+        "end": 106.99000000000001,
+        "text": "I miss my mommy"
+      },
+      {
+        "start": 106.99000000000001,
+        "end": 109.85,
+        "text": "我好想妈咪哦"
+      },
+      {
+        "start": 109.85,
+        "end": 111.9,
+        "text": "I miss my daddy"
+      },
+      {
+        "start": 111.9,
+        "end": 114.3,
+        "text": "我好想爸爸哦"
+      },
+      {
+        "start": 114.3,
+        "end": 116.18,
+        "text": "I want to call my mommy"
+      },
+      {
+        "start": 116.18,
+        "end": 119.06,
+        "text": "我要打电话给我妈咪"
+      },
+      {
+        "start": 119.06,
+        "end": 121.26,
+        "text": "I want to call my daddy"
+      },
+      {
+        "start": 121.26,
+        "end": 123.9,
+        "text": "我要打电话给我的daddy"
+      },
+      {
+        "start": 123.9,
+        "end": 125.37,
+        "text": "Watch me"
+      },
+      {
+        "start": 125.37,
+        "end": 128.91,
+        "text": "Ginny,Ginny,Bluie,Cluie,Telephone"
+      },
+      {
+        "start": 128.91,
+        "end": 130.65,
+        "text": "Hurray"
+      },
+      {
+        "start": 130.65,
+        "end": 135.08,
+        "text": "Ginny骗出两只电话诶"
+      },
+      {
+        "start": 135.08,
+        "end": 137.3,
+        "text": "Call mommy and daddy"
+      },
+      {
+        "start": 137.3,
+        "end": 140.24,
+        "text": "我们赶快打电话给爸爸妈妈吧"
+      },
+      {
+        "start": 140.24,
+        "end": 140.9,
+        "text": "OK"
+      },
+      {
+        "start": 140.9,
+        "end": 164.55,
+        "text": "打完电话"
+      },
+      {
+        "start": 164.55,
+        "end": 166.37,
+        "text": "我们就要出发咯"
+      },
+      {
+        "start": 166.37,
+        "end": 168.07,
+        "text": "鸡丝花蜜"
+      },
+      {
+        "start": 168.07,
+        "end": 169.05,
+        "text": "我们来"
+      },
+      {
+        "start": 169.05,
+        "end": 180.28,
+        "text": "小朋友"
+      },
+      {
+        "start": 180.28,
+        "end": 185.98,
+        "text": "Ginny Diddy Pong Pong Pinky还有Mini都出发了"
+      },
+      {
+        "start": 185.98,
+        "end": 188.75,
+        "text": "他们会遇到什么惊奇的事情呢"
+      },
+      {
+        "start": 188.75,
+        "end": 191.07,
+        "text": "好想好想知道对不对"
+      },
+      {
+        "start": 191.07,
+        "end": 192.53,
+        "text": "别急别急"
+      },
+      {
+        "start": 192.53,
+        "end": 196.06,
+        "text": "我们先来学一首美语节奏朗诗"
+      },
+      {
+        "start": 196.06,
+        "end": 199.21,
+        "text": "学会了才能跟着他们一起去哦"
+      }
+    ],
+    "2-A-2": [
+      {
+        "start": 8.8,
+        "end": 13.02,
+        "text": "Let's say hello!"
+      }
+    ],
+    "2-A-1": [
+      {
+        "start": 0.03,
+        "end": 1.61,
+        "text": "Noo, here we go!"
+      },
+      {
+        "start": 1.96,
+        "end": 3.28,
+        "text": "Who is who?"
+      },
+      {
+        "start": 3.87,
+        "end": 6.88,
+        "text": "Hello, genie."
+      },
+      {
+        "start": 7.72,
+        "end": 11.04,
+        "text": "大家好,我是花仙子Ginny。"
+      },
+      {
+        "start": 11.04,
+        "end": 13.18,
+        "text": "我是快乐的小仙女。"
+      },
+      {
+        "start": 13.18,
+        "end": 16.07,
+        "text": "我最喜欢帮助别人咯。"
+      },
+      {
+        "start": 16.07,
+        "end": 18.21,
+        "text": "Hi, my name is Didi."
+      },
+      {
+        "start": 19.92,
+        "end": 20.92,
+        "text": "我是小毛驴Didi。"
+      },
+      {
+        "start": 20.92,
+        "end": 22.42,
+        "text": "我很勇敢。"
+      },
+      {
+        "start": 22.42,
+        "end": 25.68,
+        "text": "我最爱保护小弟弟小妹妹了。"
+      },
+      {
+        "start": 25.68,
+        "end": 28.31,
+        "text": "Hi there, I'm Pinky."
+      },
+      {
+        "start": 31.4,
+        "end": 32.4,
+        "text": "我是猪小妹Pinky。"
+      },
+      {
+        "start": 32.4,
+        "end": 38.29,
+        "text": "我喜欢吃东西,还有一点点小迷糊,嘿嘿嘿。"
+      },
+      {
+        "start": 38.29,
+        "end": 40.06,
+        "text": "Hello, I'm Pong Pong."
+      },
+      {
+        "start": 40.53,
+        "end": 43.44,
+        "text": "我是胖猫熊胖胖。"
+      },
+      {
+        "start": 43.44,
+        "end": 48.89,
+        "text": "我最爱睡觉了,还有一点点胆小。"
+      },
+      {
+        "start": 48.89,
+        "end": 50.17,
+        "text": "Hey, I'm Minnie."
+      },
+      {
+        "start": 50.73,
+        "end": 52.7,
+        "text": "我是顽皮猴Minnie。"
+      },
+      {
+        "start": 52.7,
+        "end": 57.14,
+        "text": "我最喜欢吃些好玩的事情,我最会想办法咯。"
+      },
+      {
+        "start": 57.14,
+        "end": 59.99,
+        "text": "欢迎你们一起来学美语。"
+      },
+      {
+        "start": 59.99,
+        "end": 62.59,
+        "text": "好,我们开始吧。"
+      },
+      {
+        "start": 62.59,
+        "end": 64.38,
+        "text": "Here we go!"
+      }
+    ],
+    "2-B-18": [
+      {
+        "start": 1.99,
+        "end": 3.74,
+        "text": "ABCs"
+      },
+      {
+        "start": 3.74,
+        "end": 10.71,
+        "text": "我和胖胖正在放字母风筝"
+      },
+      {
+        "start": 10.71,
+        "end": 14.58,
+        "text": "只要我们大声念出所有的字母"
+      },
+      {
+        "start": 14.58,
+        "end": 17.85,
+        "text": "风筝就会飞得又高又远哦"
+      },
+      {
+        "start": 17.85,
+        "end": 21.94,
+        "text": "风筝快要掉下来了"
+      },
+      {
+        "start": 21.94,
+        "end": 25.38,
+        "text": "小朋友 赶快帮忙念字母啦"
+      },
+      {
+        "start": 25.38,
+        "end": 26.87,
+        "text": "OK"
+      },
+      {
+        "start": 26.87,
+        "end": 50.42,
+        "text": "A B C D J R W S Y Z"
+      },
+      {
+        "start": 50.42,
+        "end": 53.92,
+        "text": "耶 风筝飞上去了"
+      },
+      {
+        "start": 53.92,
+        "end": 60.12,
+        "text": "小朋友 这本书都已经学完了耶"
+      },
+      {
+        "start": 60.12,
+        "end": 62.28,
+        "text": "我们都进步了"
+      },
+      {
+        "start": 62.28,
+        "end": 68.37,
+        "text": "小朋友 希望你们的梅雨也进步很多"
+      },
+      {
+        "start": 68.37,
+        "end": 72.13,
+        "text": "而且呢 都是会关心别人的好宝宝"
+      },
+      {
+        "start": 72.13,
+        "end": 76.13,
+        "text": "我们的百变飞行船又要起飞咯"
+      },
+      {
+        "start": 76.13,
+        "end": 79.77,
+        "text": "现在我们要赶快去找爷爷还有奶奶咯"
+      },
+      {
+        "start": 79.77,
+        "end": 81.85,
+        "text": "我们下一本书再见咯"
+      },
+      {
+        "start": 81.85,
+        "end": 82.5,
+        "text": "拜拜"
+      },
+      {
+        "start": 83.9,
+        "end": 84.58,
+        "text": "by bwd6"
+      }
+    ],
+    "2-B-17": [
+      {
+        "start": 6.27,
+        "end": 13.57,
+        "text": "good morning good morning to you good morning good morning good morning to you"
+      }
+    ],
+    "2-B-16": [
+      {
+        "start": 1.95,
+        "end": 5.08,
+        "text": "Unit 8, Review, 复习"
+      },
+      {
+        "start": 5.08,
+        "end": 10.94,
+        "text": "Kids, I'm Jeannie."
+      },
+      {
+        "start": 11.79,
+        "end": 13.01,
+        "text": "Hi, I'm Pinky."
+      },
+      {
+        "start": 13.41,
+        "end": 14.7,
+        "text": "Hi, I'm Ponpon."
+      },
+      {
+        "start": 15.19,
+        "end": 16.15,
+        "text": "I'm Didi."
+      },
+      {
+        "start": 16.66,
+        "end": 17.53,
+        "text": "I'm Minnie."
+      },
+      {
+        "start": 20.46,
+        "end": 21.13,
+        "text": "我们的美语都进步了哦。"
+      },
+      {
+        "start": 21.13,
+        "end": 27.71,
+        "text": "Hey, 我们来告诉小朋友我们学了哪些美语好不好啊。"
+      },
+      {
+        "start": 27.71,
+        "end": 28.37,
+        "text": "Okay."
+      },
+      {
+        "start": 30.41,
+        "end": 32.22,
+        "text": "My mommy is pretty."
+      },
+      {
+        "start": 32.83,
+        "end": 34.11,
+        "text": "My daddy is tall."
+      },
+      {
+        "start": 34.57,
+        "end": 36.13,
+        "text": "What do you like, Ponpon?"
+      },
+      {
+        "start": 36.35,
+        "end": 37.56,
+        "text": "I like milk."
+      },
+      {
+        "start": 38.14,
+        "end": 39.75,
+        "text": "What do you like, Didi?"
+      },
+      {
+        "start": 39.91,
+        "end": 41.27,
+        "text": "I like water."
+      },
+      {
+        "start": 41.91,
+        "end": 42.83,
+        "text": "Do you like cookies?"
+      },
+      {
+        "start": 43.81,
+        "end": 44.77,
+        "text": "Yes, I do."
+      },
+      {
+        "start": 45.08,
+        "end": 46.46,
+        "text": "Do you like lollipops?"
+      },
+      {
+        "start": 46.92,
+        "end": 48.06,
+        "text": "Yes, I do."
+      },
+      {
+        "start": 48.58,
+        "end": 50.51,
+        "text": "What can you do, Pinky?"
+      },
+      {
+        "start": 51.0,
+        "end": 52.57,
+        "text": "I can dance."
+      },
+      {
+        "start": 52.99,
+        "end": 54.77,
+        "text": "What can you do, Dee Dee?"
+      },
+      {
+        "start": 55.16,
+        "end": 56.43,
+        "text": "I can sing."
+      },
+      {
+        "start": 56.95,
+        "end": 58.01,
+        "text": "Can you swim?"
+      },
+      {
+        "start": 58.63,
+        "end": 59.83,
+        "text": "Yes, I can."
+      },
+      {
+        "start": 60.45,
+        "end": 62.06,
+        "text": "No, I can't."
+      },
+      {
+        "start": 62.27,
+        "end": 63.19,
+        "text": "Can you jump?"
+      },
+      {
+        "start": 63.84,
+        "end": 65.2,
+        "text": "Yes, I can."
+      },
+      {
+        "start": 65.55,
+        "end": 66.6,
+        "text": "No, I can't."
+      },
+      {
+        "start": 66.6,
+        "end": 68.61,
+        "text": "What do you see, Dee Dee?"
+      },
+      {
+        "start": 69.05,
+        "end": 70.32,
+        "text": "I see a tree."
+      },
+      {
+        "start": 70.73,
+        "end": 71.8,
+        "text": "I see a flower."
+      },
+      {
+        "start": 72.52,
+        "end": 74.34,
+        "text": "How old are you, Jeannie?"
+      },
+      {
+        "start": 74.97,
+        "end": 76.57,
+        "text": "I'm six years old."
+      },
+      {
+        "start": 77.11,
+        "end": 81.06,
+        "text": "Six, seven, eight, nine, ten."
+      },
+      {
+        "start": 82.82,
+        "end": 83.7,
+        "text": "我们好棒哦!"
+      },
+      {
+        "start": 85.7,
+        "end": 86.5,
+        "text": "我们还会唱早安歌哦!"
+      },
+      {
+        "start": 86.58,
+        "end": 87.03999999999999,
+        "text": "Yeah!"
+      }
+    ],
+    "2-B-15": [
+      {
+        "start": 1.92,
+        "end": 11.03,
+        "text": "小朋友,好开心又要学英文字母咯!"
+      },
+      {
+        "start": 11.56,
+        "end": 14.22,
+        "text": "现在我们一起大声开口说哦!"
+      },
+      {
+        "start": 56.83,
+        "end": 60.57,
+        "text": "哇!小朋友,你知道吗?"
+      },
+      {
+        "start": 60.97,
+        "end": 64.01,
+        "text": "二十六个英文大写和小写的字幕"
+      },
+      {
+        "start": 64.01,
+        "end": 66.05,
+        "text": "我们都已经学完了耶"
+      },
+      {
+        "start": 66.05,
+        "end": 67.64,
+        "text": "好棒哦"
+      },
+      {
+        "start": 67.64,
+        "end": 69.05,
+        "text": "赶快给自己拍拍手"
+      },
+      {
+        "start": 69.05,
+        "end": 72.19,
+        "text": "现在我们赶快来听听"
+      },
+      {
+        "start": 72.19,
+        "end": 75.88,
+        "text": "WXYZ的故事吧"
+      },
+      {
+        "start": 75.88,
+        "end": 80.87,
+        "text": "Hello, I'm WWH"
+      },
+      {
+        "start": 80.87,
+        "end": 82.58,
+        "text": "I'm going to the zoo"
+      },
+      {
+        "start": 82.58,
+        "end": 84.35,
+        "text": "我是巫婆"
+      },
+      {
+        "start": 84.35,
+        "end": 88.51,
+        "text": "我要去动物园找斑马比赛溜溜球了"
+      },
+      {
+        "start": 88.51,
+        "end": 90.47,
+        "text": "I'm ZZ Zebra"
+      },
+      {
+        "start": 90.47,
+        "end": 92.41,
+        "text": "I have an axe"
+      },
+      {
+        "start": 92.41,
+        "end": 96.21000000000001,
+        "text": "我是斑马,看我的斧头弓"
+      },
+      {
+        "start": 96.21000000000001,
+        "end": 107.47,
+        "text": "我是小狐狸,你好强壮哦"
+      },
+      {
+        "start": 107.47,
+        "end": 119.36,
+        "text": "我终于找到你了,我们来比赛溜溜球吧"
+      },
+      {
+        "start": 119.36,
+        "end": 123.51,
+        "text": "我才不怕你呢"
+      },
+      {
+        "start": 125.85,
+        "end": 127.35,
+        "text": "我是溜溜球"
+      },
+      {
+        "start": 127.35,
+        "end": 128.75,
+        "text": "啊 不好啦"
+      },
+      {
+        "start": 128.75,
+        "end": 131.13,
+        "text": "那只斑马超会玩溜溜球的"
+      },
+      {
+        "start": 131.13,
+        "end": 133.21,
+        "text": "我又要逃云啦"
+      },
+      {
+        "start": 133.21,
+        "end": 135.51,
+        "text": "小朋友"
+      },
+      {
+        "start": 135.51,
+        "end": 137.82,
+        "text": "第七课已经学完了"
+      },
+      {
+        "start": 137.82,
+        "end": 139.96,
+        "text": "你有没有很开心呢"
+      },
+      {
+        "start": 139.96,
+        "end": 142.67000000000002,
+        "text": "Ginny他们带着金丝花蜜"
+      },
+      {
+        "start": 142.67000000000002,
+        "end": 145.19,
+        "text": "要去看爷爷还有奶奶哦"
+      },
+      {
+        "start": 145.19,
+        "end": 147.13,
+        "text": "我们下一课见咯"
+      },
+      {
+        "start": 147.13,
+        "end": 147.66,
+        "text": "拜拜"
+      }
+    ],
+    "2-B-14": [],
+    "2-B-13": [
+      {
+        "start": 1.51,
+        "end": 2.61,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.61,
+        "end": 7.33,
+        "text": "Hello, everyone."
+      },
+      {
+        "start": 7.65,
+        "end": 9.78,
+        "text": "小朋友,大家好。"
+      },
+      {
+        "start": 9.78,
+        "end": 12.43,
+        "text": "这里有好多东西和动物。"
+      },
+      {
+        "start": 12.43,
+        "end": 16.32,
+        "text": "现在,我们就一起来数一数吧。"
+      },
+      {
+        "start": 16.32,
+        "end": 27.55,
+        "text": "One, two, three, four, five, six, six, 六, six candles, 六支蜡烛。"
+      },
+      {
+        "start": 27.55,
+        "end": 36.76,
+        "text": "One, two, three, four, five, six, seven, seven, 七, seven chicks."
+      },
+      {
+        "start": 37.0,
+        "end": 39.43,
+        "text": "七只小鸡。"
+      },
+      {
+        "start": 39.43,
+        "end": 46.37,
+        "text": "One, two, three, four, five, six, seven, eight."
+      },
+      {
+        "start": 46.96,
+        "end": 47.5,
+        "text": "Eight."
+      },
+      {
+        "start": 48.02,
+        "end": 50.01,
+        "text": "八, eight turtles."
+      },
+      {
+        "start": 50.67,
+        "end": 52.73,
+        "text": "八只乌龟。"
+      },
+      {
+        "start": 52.73,
+        "end": 60.76,
+        "text": "One, two, three, four, five, six, seven, eight, nine."
+      },
+      {
+        "start": 61.27,
+        "end": 61.69,
+        "text": "Nine."
+      },
+      {
+        "start": 62.15,
+        "end": 64.61,
+        "text": "九, nine frogs."
+      },
+      {
+        "start": 66.05,
+        "end": 67.39,
+        "text": "九只青蛙。"
+      },
+      {
+        "start": 67.39,
+        "end": 76.67,
+        "text": "One, two, three, four, five, six, seven, eight, nine, ten."
+      },
+      {
+        "start": 77.25,
+        "end": 80.38,
+        "text": "Ten, ten, ten bees."
+      },
+      {
+        "start": 80.78,
+        "end": 82.82,
+        "text": "十只蜜蜂。"
+      },
+      {
+        "start": 82.82,
+        "end": 84.34,
+        "text": "Wow, excellent!"
+      },
+      {
+        "start": 85.24,
+        "end": 88.94,
+        "text": "一到十,小朋友都学会了耶。"
+      },
+      {
+        "start": 88.94,
+        "end": 94.95,
+        "text": "现在,让我来问问我的好朋友,看看他们几岁咯。"
+      },
+      {
+        "start": 94.95,
+        "end": 98.59,
+        "text": "Jeannie, how old are you?"
+      },
+      {
+        "start": 98.89,
+        "end": 99.92,
+        "text": "你几岁了?"
+      },
+      {
+        "start": 99.92,
+        "end": 101.88,
+        "text": "I am six years old."
+      },
+      {
+        "start": 102.82,
+        "end": 103.62,
+        "text": "我六岁。"
+      },
+      {
+        "start": 103.62,
+        "end": 106.42,
+        "text": "Panpan, how old are you?"
+      },
+      {
+        "start": 107.17,
+        "end": 107.89,
+        "text": "你几岁了呀?"
+      },
+      {
+        "start": 108.22999999999999,
+        "end": 109.78999999999999,
+        "text": "I'm five years old."
+      },
+      {
+        "start": 110.75999999999999,
+        "end": 111.68,
+        "text": "我五岁。"
+      },
+      {
+        "start": 111.68,
+        "end": 114.38,
+        "text": "大哥哥, how old are you?"
+      },
+      {
+        "start": 114.75999999999999,
+        "end": 115.36,
+        "text": "你几岁?"
+      },
+      {
+        "start": 115.65,
+        "end": 117.3,
+        "text": "I'm ten years old."
+      },
+      {
+        "start": 117.89,
+        "end": 118.81,
+        "text": "我十岁。"
+      },
+      {
+        "start": 118.81,
+        "end": 121.31,
+        "text": "大姐姐, how old are you?"
+      },
+      {
+        "start": 121.51,
+        "end": 122.35,
+        "text": "你几岁?"
+      },
+      {
+        "start": 122.59,
+        "end": 123.79,
+        "text": "I'm nine years old."
+      },
+      {
+        "start": 124.43,
+        "end": 125.61,
+        "text": "我九岁。"
+      },
+      {
+        "start": 125.61,
+        "end": 128.33,
+        "text": "小青蛙, how old are you?"
+      },
+      {
+        "start": 128.61,
+        "end": 129.43,
+        "text": "你几岁啦?"
+      },
+      {
+        "start": 130.08,
+        "end": 131.91,
+        "text": "I'm seven years old."
+      },
+      {
+        "start": 132.08,
+        "end": 133.57,
+        "text": "我七岁。"
+      },
+      {
+        "start": 133.57,
+        "end": 136.87,
+        "text": "小乌龟,how old are you?"
+      },
+      {
+        "start": 137.11,
+        "end": 137.95,
+        "text": "你几岁了?"
+      },
+      {
+        "start": 138.27,
+        "end": 139.77,
+        "text": "I'm eight years old."
+      },
+      {
+        "start": 140.73,
+        "end": 142.68,
+        "text": "我八岁。"
+      },
+      {
+        "start": 142.68,
+        "end": 145.04,
+        "text": "Wow, very good!"
+      },
+      {
+        "start": 145.45,
+        "end": 149.67000000000002,
+        "text": "小朋友,现在我们一起来学一首生日快乐的歌吧!"
+      },
+      {
+        "start": 149.67000000000002,
+        "end": 150.01,
+        "text": "生日快乐!"
+      }
+    ],
+    "2-B-12": [
+      {
+        "start": 0.99,
+        "end": 45.5,
+        "text": "3, what do you see? 4, I see chicks. 7, 8, 9, make a line. 10, 10, again. 1, 2, 3, 4, 5, 7, 8, 9, 10. 2, 3, you see. 4, 5, 6, I see chicks. 7, 8, 9, make a line."
+      },
+      {
+        "start": 45.5,
+        "end": 48.9,
+        "text": "10, 10, 10, count again"
+      },
+      {
+        "start": 48.9,
+        "end": 51.81,
+        "text": "1, 2, 3, 4, 5"
+      },
+      {
+        "start": 51.81,
+        "end": 55.11,
+        "text": "7, 8, 9, 10"
+      },
+      {
+        "start": 55.11,
+        "end": 66.01,
+        "text": "3, do you see?"
+      },
+      {
+        "start": 66.36,
+        "end": 69.57,
+        "text": "4, 5, 6, I see chicks"
+      },
+      {
+        "start": 69.57,
+        "end": 72.99,
+        "text": "7, 8, 9, make a line"
+      },
+      {
+        "start": 72.99,
+        "end": 76.33,
+        "text": "10, 10, 10, count again"
+      },
+      {
+        "start": 76.33,
+        "end": 79.31,
+        "text": "1, 2, 3, 4, 5"
+      },
+      {
+        "start": 79.31,
+        "end": 82.51,
+        "text": "6, 7, 8, 9, 10"
+      },
+      {
+        "start": 82.51,
+        "end": 92.50999999999999,
+        "text": "2, 3, what?"
+      },
+      {
+        "start": 93.17,
+        "end": 97.03,
+        "text": "D, I see chicks"
+      },
+      {
+        "start": 97.03,
+        "end": 98.7,
+        "text": "7, 8, 9"
+      },
+      {
+        "start": 98.7,
+        "end": 100.42,
+        "text": "Make a line"
+      },
+      {
+        "start": 100.42,
+        "end": 102.09,
+        "text": "10, 10, 10"
+      },
+      {
+        "start": 102.09,
+        "end": 103.81,
+        "text": "Count again"
+      },
+      {
+        "start": 103.81,
+        "end": 106.62,
+        "text": "1, 2, 3, 4, 5"
+      },
+      {
+        "start": 106.62,
+        "end": 110.05,
+        "text": "7, 8, 9, 10"
+      }
+    ],
+    "2-B-11": [
+      {
+        "start": 1.41,
+        "end": 6.56,
+        "text": "生日快乐"
+      },
+      {
+        "start": 6.56,
+        "end": 12.93,
+        "text": "Ginny他们到了金丝花仙岛"
+      },
+      {
+        "start": 12.93,
+        "end": 14.91,
+        "text": "踩到了金丝花蜜"
+      },
+      {
+        "start": 14.91,
+        "end": 18.22,
+        "text": "还认识了好多好多的新朋友啊"
+      },
+      {
+        "start": 18.22,
+        "end": 21.67,
+        "text": "今天刚好是Ginny的生日"
+      },
+      {
+        "start": 21.67,
+        "end": 23.37,
+        "text": "大家都一起庆祝"
+      },
+      {
+        "start": 23.37,
+        "end": 25.05,
+        "text": "好开心啊"
+      },
+      {
+        "start": 25.05,
+        "end": 38.78,
+        "text": "这个生日蛋好漂亮哦"
+      },
+      {
+        "start": 38.78,
+        "end": 41.09,
+        "text": "我来点蜡烛"
+      },
+      {
+        "start": 41.09,
+        "end": 43.55,
+        "text": "Ginny六岁了"
+      },
+      {
+        "start": 43.78,
+        "end": 45.72,
+        "text": "Ginny is six years old."
+      },
+      {
+        "start": 46.12,
+        "end": 47.93,
+        "text": "How old are you, Pon Pon?"
+      },
+      {
+        "start": 48.39,
+        "end": 50.45,
+        "text": "Pon Pon, 你几岁了呀?"
+      },
+      {
+        "start": 50.57,
+        "end": 51.75,
+        "text": "I'm five years old."
+      },
+      {
+        "start": 51.91,
+        "end": 52.77,
+        "text": "我五岁。"
+      },
+      {
+        "start": 53.81,
+        "end": 56.17,
+        "text": "I am five years old, too."
+      },
+      {
+        "start": 56.45,
+        "end": 57.81,
+        "text": "我也是五岁耶。"
+      },
+      {
+        "start": 58.13,
+        "end": 60.99,
+        "text": "Hey, 你们看, 我们的新朋友都来了。"
+      },
+      {
+        "start": 62.72,
+        "end": 68.86,
+        "text": "One, two, three, four, five, six, seven."
+      },
+      {
+        "start": 69.4,
+        "end": 70.52,
+        "text": "Seven chicks."
+      },
+      {
+        "start": 70.86,
+        "end": 72.24,
+        "text": "有七只小鸡耶。"
+      },
+      {
+        "start": 73.02,
+        "end": 82.51,
+        "text": "一 二 三 四 五 六 七 八"
+      },
+      {
+        "start": 82.51,
+        "end": 86.2,
+        "text": "八只乌龟"
+      },
+      {
+        "start": 86.2,
+        "end": 95.72999999999999,
+        "text": "一 二 三 四 五 六 七 八 九"
+      },
+      {
+        "start": 95.72999999999999,
+        "end": 98.87,
+        "text": "九只青蛙"
+      },
+      {
+        "start": 100.55,
+        "end": 109.66,
+        "text": "1,2,3,4,5,6,7,8,9,10"
+      },
+      {
+        "start": 109.66,
+        "end": 112.44,
+        "text": "10 bees,吃金蜜蜂"
+      },
+      {
+        "start": 112.44,
+        "end": 117.65,
+        "text": "哇,十全十美哦"
+      },
+      {
+        "start": 117.65,
+        "end": 120.4,
+        "text": "Ginny,你许个愿吧"
+      },
+      {
+        "start": 120.4,
+        "end": 122.09,
+        "text": "Make a wish, Ginny"
+      },
+      {
+        "start": 122.09,
+        "end": 128.34,
+        "text": "我希望爷爷奶奶可以用我们采到的金丝花蜜"
+      },
+      {
+        "start": 128.34,
+        "end": 131.95,
+        "text": "做出好多好多的金丝花糖"
+      },
+      {
+        "start": 131.95,
+        "end": 134.78,
+        "text": "让大家都身体健康"
+      },
+      {
+        "start": 134.78,
+        "end": 138.55,
+        "text": "小朋友"
+      },
+      {
+        "start": 138.55,
+        "end": 141.71,
+        "text": "吉利他们开心地吃着蛋糕"
+      },
+      {
+        "start": 141.71,
+        "end": 144.54,
+        "text": "还有和新朋友一起念Chant哦"
+      },
+      {
+        "start": 144.54,
+        "end": 148.09,
+        "text": "现在我们就一起来念这一首Chant"
+      }
+    ],
+    "2-B-10": [
+      {
+        "start": 1.6,
+        "end": 11.09,
+        "text": "小朋友,好开心又要来学习新的英文字母咯!"
+      },
+      {
+        "start": 11.61,
+        "end": 14.63,
+        "text": "现在,我们一起来大声开口说!"
+      },
+      {
+        "start": 54.53,
+        "end": 57.72,
+        "text": "哇,Excellent!"
+      },
+      {
+        "start": 58.69,
+        "end": 63.35,
+        "text": "诶,蝸牛和乌龟为什么要搬动花瓶呢?"
+      },
+      {
+        "start": 63.79,
+        "end": 70.03999999999999,
+        "text": "现在,我们赶快来听听字母S、T、U、V的故事吧!"
+      },
+      {
+        "start": 71.72,
+        "end": 80.39,
+        "text": "我是花瓶,蝸牛和乌龟要帮我送给老虎哦!"
+      },
+      {
+        "start": 80.39,
+        "end": 88.69,
+        "text": "我是蝸牛,这花瓶真重啊!"
+      },
+      {
+        "start": 91.1,
+        "end": 94.05,
+        "text": "T.T.Tiger will like this face"
+      },
+      {
+        "start": 94.05,
+        "end": 96.00999999999999,
+        "text": "我是乌龟"
+      },
+      {
+        "start": 96.00999999999999,
+        "end": 98.97,
+        "text": "老虎看到这花瓶"
+      },
+      {
+        "start": 98.97,
+        "end": 102.33,
+        "text": "一定很高兴"
+      },
+      {
+        "start": 102.33,
+        "end": 105.42,
+        "text": "T.T.Tiger"
+      },
+      {
+        "start": 105.42,
+        "end": 110.4,
+        "text": "Hey, I'm T.T.Tiger"
+      },
+      {
+        "start": 110.4,
+        "end": 111.84,
+        "text": "我是老虎"
+      },
+      {
+        "start": 111.84,
+        "end": 116.63,
+        "text": "哇,SS Snail和T.T.Turtle来看我了"
+      },
+      {
+        "start": 116.63,
+        "end": 119.86,
+        "text": "可,可,可是,我,我还在洗澡诶"
+      },
+      {
+        "start": 119.86,
+        "end": 121.28,
+        "text": "I'm here in underwear"
+      },
+      {
+        "start": 121.28,
+        "end": 124.25,
+        "text": "是内衣踢胎人"
+      },
+      {
+        "start": 124.25,
+        "end": 126.07,
+        "text": "穿上衣服"
+      },
+      {
+        "start": 126.07,
+        "end": 127.69,
+        "text": "有客人来了"
+      },
+      {
+        "start": 127.69,
+        "end": 128.36,
+        "text": "啊"
+      },
+      {
+        "start": 128.36,
+        "end": 129.65,
+        "text": "You're too late"
+      },
+      {
+        "start": 129.65,
+        "end": 131.02,
+        "text": "来不及了"
+      },
+      {
+        "start": 131.02,
+        "end": 132.85,
+        "text": "I'm Chichi Chap"
+      },
+      {
+        "start": 132.85,
+        "end": 133.99,
+        "text": "我是浴缸"
+      },
+      {
+        "start": 133.99,
+        "end": 135.03,
+        "text": "踢踢胎个"
+      },
+      {
+        "start": 135.03,
+        "end": 136.67000000000002,
+        "text": "你快躲进水里吧"
+      },
+      {
+        "start": 136.67000000000002,
+        "end": 137.71,
+        "text": "Good idea"
+      },
+      {
+        "start": 137.71,
+        "end": 140.29,
+        "text": "小朋友"
+      },
+      {
+        "start": 140.29,
+        "end": 142.9,
+        "text": "第六课已经学完了耶"
+      },
+      {
+        "start": 142.9,
+        "end": 144.03,
+        "text": "好高兴"
+      },
+      {
+        "start": 144.03,
+        "end": 146.85,
+        "text": "Ginny他们终于找到了金丝花"
+      },
+      {
+        "start": 146.85,
+        "end": 150.43,
+        "text": "还采了好多好多的金丝花蜜啊"
+      },
+      {
+        "start": 150.43,
+        "end": 151.35,
+        "text": "而且"
+      },
+      {
+        "start": 151.35,
+        "end": 154.63,
+        "text": "他们准备要开一个生日派对哦"
+      },
+      {
+        "start": 154.63,
+        "end": 157.28,
+        "text": "究竟是谁的生日呢"
+      },
+      {
+        "start": 157.28,
+        "end": 160.6,
+        "text": "我们就继续来听听第七课的故事吧"
+      }
+    ],
+    "2-B-9": [],
+    "2-B-8": [
+      {
+        "start": 1.41,
+        "end": 2.49,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.49,
+        "end": 7.1,
+        "text": "小朋友,大家好!"
+      },
+      {
+        "start": 7.98,
+        "end": 11.5,
+        "text": "你们知道树和花的英语应该怎么说呢?"
+      },
+      {
+        "start": 12.3,
+        "end": 14.02,
+        "text": "I know, I know!"
+      },
+      {
+        "start": 14.42,
+        "end": 17.14,
+        "text": "Tree, tree, tree"
+      },
+      {
+        "start": 17.14,
+        "end": 18.22,
+        "text": "就是树"
+      },
+      {
+        "start": 18.22,
+        "end": 22.09,
+        "text": "Flower, flower, flower"
+      },
+      {
+        "start": 22.09,
+        "end": 23.23,
+        "text": "就是花"
+      },
+      {
+        "start": 23.23,
+        "end": 27.64,
+        "text": "哇,咪咪,好棒哦!"
+      },
+      {
+        "start": 28.13,
+        "end": 30.21,
+        "text": "诶,Pinky和弟弟"
+      },
+      {
+        "start": 30.21,
+        "end": 32.49,
+        "text": "又忘人家在看什么啊?"
+      },
+      {
+        "start": 32.64,
+        "end": 34.04,
+        "text": "What do you see?"
+      },
+      {
+        "start": 34.43,
+        "end": 35.7,
+        "text": "你看到什么?"
+      },
+      {
+        "start": 36.35,
+        "end": 37.75,
+        "text": "I see a tree"
+      },
+      {
+        "start": 37.75,
+        "end": 39.75,
+        "text": "我看到一棵树"
+      },
+      {
+        "start": 39.75,
+        "end": 41.33,
+        "text": "I see a flower"
+      },
+      {
+        "start": 41.33,
+        "end": 43.86,
+        "text": "我看到一朵花"
+      },
+      {
+        "start": 43.86,
+        "end": 45.52,
+        "text": "I see a tree"
+      },
+      {
+        "start": 45.52,
+        "end": 48.06,
+        "text": "我看到一棵好高的树"
+      },
+      {
+        "start": 48.06,
+        "end": 49.69,
+        "text": "I see a flower"
+      },
+      {
+        "start": 49.69,
+        "end": 52.07,
+        "text": "我看到一朵好漂亮的花"
+      },
+      {
+        "start": 52.07,
+        "end": 53.75,
+        "text": "Let me see!"
+      },
+      {
+        "start": 54.17,
+        "end": 56.83,
+        "text": "Ah, I see a tree"
+      },
+      {
+        "start": 56.83,
+        "end": 59.42,
+        "text": "I see a flower"
+      },
+      {
+        "start": 59.42,
+        "end": 61.86,
+        "text": "I see Diddy"
+      },
+      {
+        "start": 61.86,
+        "end": 64.01,
+        "text": "I see Pinky"
+      },
+      {
+        "start": 64.01,
+        "end": 67.87,
+        "text": "Wow, Pinky的鼻子好大哦"
+      },
+      {
+        "start": 67.87,
+        "end": 69.95,
+        "text": "Me-Nee-Hoo-Hoo"
+      },
+      {
+        "start": 69.95,
+        "end": 71.26,
+        "text": "Hahahaha"
+      }
+    ],
+    "2-B-7": [
+      {
+        "start": 9.22,
+        "end": 19.53,
+        "text": "do you see? I see a flower, I see a tree. I see you and you see me. Hee, hee, hee. Ha,"
+      },
+      {
+        "start": 19.53,
+        "end": 37.28,
+        "text": "ha, ha. I see you and you see me. You see? What do you see? I see a flower, I see a tree."
+      },
+      {
+        "start": 37.86,
+        "end": 47.65,
+        "text": "I see you and you see me. Hee, hee, hee. Ha, ha, ha. I see you and you see me."
+      }
+    ],
+    "2-B-6": [
+      {
+        "start": 0.93,
+        "end": 3.95,
+        "text": "Unit 6 The Magic Island"
+      },
+      {
+        "start": 3.95,
+        "end": 6.59,
+        "text": "仙岛奇遇记"
+      },
+      {
+        "start": 6.59,
+        "end": 13.17,
+        "text": "Ginny他们终于看到了金丝仙岛了"
+      },
+      {
+        "start": 13.17,
+        "end": 16.97,
+        "text": "他们拿出望远镜仔细地查看"
+      },
+      {
+        "start": 16.97,
+        "end": 19.34,
+        "text": "他们看到了哪些东西啊"
+      },
+      {
+        "start": 19.34,
+        "end": 22.84,
+        "text": "他们会不会成功地踩到金丝花蜜呢"
+      },
+      {
+        "start": 22.84,
+        "end": 27.21,
+        "text": "现在我们就赶快来听听这一刻的故事吧"
+      },
+      {
+        "start": 27.21,
+        "end": 33.15,
+        "text": "耶 The Magic Island"
+      },
+      {
+        "start": 33.15,
+        "end": 36.74,
+        "text": "金丝仙岛就在前面了"
+      },
+      {
+        "start": 36.74,
+        "end": 40.84,
+        "text": "来 我们先用望远镜观察地形啊"
+      },
+      {
+        "start": 40.84,
+        "end": 42.8,
+        "text": "What do you see, Didi?"
+      },
+      {
+        "start": 43.17,
+        "end": 44.84,
+        "text": "你看到什么啊?"
+      },
+      {
+        "start": 45.08,
+        "end": 49.24,
+        "text": "I see a tree, tall tall tree"
+      },
+      {
+        "start": 49.24,
+        "end": 52.24,
+        "text": "我看到一棵树,好高好高的树"
+      },
+      {
+        "start": 52.24,
+        "end": 54.25,
+        "text": "Let me see"
+      },
+      {
+        "start": 54.25,
+        "end": 55.67,
+        "text": "让我看看"
+      },
+      {
+        "start": 55.67,
+        "end": 57.73,
+        "text": "What do you see, Genie?"
+      },
+      {
+        "start": 58.15,
+        "end": 60.83,
+        "text": "Genie,你看到什么啊?"
+      },
+      {
+        "start": 61.26,
+        "end": 65.26,
+        "text": "Wow, I see a flower, a pretty flower"
+      },
+      {
+        "start": 65.26,
+        "end": 69.09,
+        "text": "我看到一朵花,好漂亮哦"
+      },
+      {
+        "start": 69.09,
+        "end": 72.03,
+        "text": "Let me see, let me see"
+      },
+      {
+        "start": 72.03,
+        "end": 74.17,
+        "text": "我也要看,我也要看"
+      },
+      {
+        "start": 74.17,
+        "end": 78.15,
+        "text": "Pinky, what's wrong?"
+      },
+      {
+        "start": 78.73,
+        "end": 80.21000000000001,
+        "text": "你不要尖叫啊"
+      },
+      {
+        "start": 80.21000000000001,
+        "end": 81.55,
+        "text": "Alligators"
+      },
+      {
+        "start": 81.55,
+        "end": 89.32,
+        "text": "鱷鱼,这里都是鱷鱼啊"
+      },
+      {
+        "start": 89.32,
+        "end": 95.43,
+        "text": "Ginny, the alligators line up"
+      },
+      {
+        "start": 95.43,
+        "end": 103.47,
+        "text": "The alligators are lining up"
+      },
+      {
+        "start": 103.47,
+        "end": 106.22999999999999,
+        "text": "鱷鱼排长一直线了耶"
+      },
+      {
+        "start": 106.22999999999999,
+        "end": 107.81,
+        "text": "Let's cross the river"
+      },
+      {
+        "start": 107.81,
+        "end": 111.39,
+        "text": "我们可以踩在鱷鱼背上过河啦"
+      },
+      {
+        "start": 111.39,
+        "end": 113.63,
+        "text": "Oh, how smart, Ginny"
+      },
+      {
+        "start": 113.63,
+        "end": 116.05,
+        "text": "Ginny好透明啊"
+      },
+      {
+        "start": 116.05,
+        "end": 119.05,
+        "text": "OK,follow me."
+      },
+      {
+        "start": 119.05,
+        "end": 120.96,
+        "text": "你们跟我走吧!"
+      },
+      {
+        "start": 120.96,
+        "end": 123.9,
+        "text": "耶!Here we go!"
+      },
+      {
+        "start": 123.9,
+        "end": 127.17,
+        "text": "哇,小朋友,"
+      },
+      {
+        "start": 127.17,
+        "end": 132.76,
+        "text": "迪迪他们走在鳄鱼的背上往金丝仙岛前进耶!"
+      },
+      {
+        "start": 132.76,
+        "end": 135.35,
+        "text": "Ginny教大家念一首Chant。"
+      },
+      {
+        "start": 135.35,
+        "end": 139.29,
+        "text": "现在,我们也一起来学习吧!"
+      }
+    ],
+    "2-B-5": [
+      {
+        "start": 2.47,
+        "end": 3.43,
+        "text": "BCs"
+      },
+      {
+        "start": 3.43,
+        "end": 11.56,
+        "text": "小朋友,好开心又到了学习英文字母的时间了"
+      },
+      {
+        "start": 11.56,
+        "end": 14.2,
+        "text": "现在我们一起来练习吧"
+      },
+      {
+        "start": 14.2,
+        "end": 52.12,
+        "text": "O O O O O O P P P Q Q Q Q R R R R R"
+      },
+      {
+        "start": 52.12,
+        "end": 54.84,
+        "text": "Wow,Excellent!"
+      },
+      {
+        "start": 54.84,
+        "end": 58.95,
+        "text": "我们赶快来听听字母OPQQ"
+      },
+      {
+        "start": 59.13,
+        "end": 60.39,
+        "text": "R的故事吧"
+      },
+      {
+        "start": 93.72,
+        "end": 96.72,
+        "text": "我們來打枕頭戰好不好"
+      },
+      {
+        "start": 100.68,
+        "end": 104.66,
+        "text": "I don't understand you, just fight"
+      },
+      {
+        "start": 104.66,
+        "end": 107.66,
+        "text": "我聽不懂啦,不管你囉,快打啊"
+      },
+      {
+        "start": 107.66,
+        "end": 110.66,
+        "text": "I'm PPPillow, please stop, stop"
+      },
+      {
+        "start": 110.66,
+        "end": 113.66,
+        "text": "我是枕頭,別打啦,別打啦"
+      },
+      {
+        "start": 117.46000000000001,
+        "end": 122.87,
+        "text": "好朋友,第五課學完了"
+      },
+      {
+        "start": 122.87,
+        "end": 125.87,
+        "text": "我越來越喜歡梅雨了耶,你呢?"
+      },
+      {
+        "start": 125.87,
+        "end": 127.7,
+        "text": "哇 完美"
+      },
+      {
+        "start": 127.7,
+        "end": 132.51,
+        "text": "弟弟他们就快要到金丝仙岛了"
+      },
+      {
+        "start": 132.51,
+        "end": 135.76,
+        "text": "金丝花就在仙岛上面了"
+      },
+      {
+        "start": 135.76,
+        "end": 138.87,
+        "text": "能够顺利地到达仙岛呢"
+      },
+      {
+        "start": 138.87,
+        "end": 143.49,
+        "text": "我们现在赶快来听听第六课的故事吧"
+      }
+    ],
+    "2-B-4": [],
+    "2-B-3": [
+      {
+        "start": 1.54,
+        "end": 2.62,
+        "text": "Magic Talk"
+      },
+      {
+        "start": 2.62,
+        "end": 10.95,
+        "text": "大家好,你们看彭彭还有咪咪正在做什么呀?"
+      },
+      {
+        "start": 11.59,
+        "end": 18.43,
+        "text": "Swim, swim, 游泳, jump, jump, 跳跃"
+      },
+      {
+        "start": 18.43,
+        "end": 21.86,
+        "text": "彭彭,can you swim?"
+      },
+      {
+        "start": 22.18,
+        "end": 24.72,
+        "text": "彭彭,你会游泳吗?"
+      },
+      {
+        "start": 25.2,
+        "end": 26.5,
+        "text": "Yes, I can."
+      },
+      {
+        "start": 26.7,
+        "end": 27.95,
+        "text": "我会。"
+      },
+      {
+        "start": 27.95,
+        "end": 29.56,
+        "text": "咪咪,can you swim?"
+      },
+      {
+        "start": 29.9,
+        "end": 32.37,
+        "text": "咪咪,你会游泳吗?"
+      },
+      {
+        "start": 32.77,
+        "end": 34.31,
+        "text": "No, I can't."
+      },
+      {
+        "start": 34.51,
+        "end": 35.81,
+        "text": "我不会。"
+      },
+      {
+        "start": 35.81,
+        "end": 37.43,
+        "text": "咪咪,can you jump?"
+      },
+      {
+        "start": 37.79,
+        "end": 39.43,
+        "text": "Minnie, can you jump?"
+      },
+      {
+        "start": 40.29,
+        "end": 41.79,
+        "text": "Yes, I can."
+      },
+      {
+        "start": 42.09,
+        "end": 42.94,
+        "text": "我会。"
+      },
+      {
+        "start": 42.94,
+        "end": 44.66,
+        "text": "Ponpon, can you jump?"
+      },
+      {
+        "start": 44.99,
+        "end": 46.26,
+        "text": "你会跳吗?"
+      },
+      {
+        "start": 46.8,
+        "end": 48.06,
+        "text": "No, I can't."
+      },
+      {
+        "start": 49.18,
+        "end": 49.98,
+        "text": "我不会。"
+      },
+      {
+        "start": 49.98,
+        "end": 55.35,
+        "text": "Ponpon, 那我教你怎么跳,你教我怎么游泳好不好呢?"
+      },
+      {
+        "start": 55.77,
+        "end": 56.62,
+        "text": "OK."
+      },
+      {
+        "start": 57.4,
+        "end": 62.52,
+        "text": "小朋友,游泳和跳跃都非常好玩哦。"
+      },
+      {
+        "start": 62.52,
+        "end": 66.06,
+        "text": "我们一起来学一首游泳和跳跃的歌吧。"
+      },
+      {
+        "start": 66.06,
+        "end": 67.84,
+        "text": "Let's sing a song."
+      },
+      {
+        "start": 68.23,
+        "end": 68.85,
+        "text": "Are you ready?"
+      },
+      {
+        "start": 69.23,
+        "end": 70.49,
+        "text": "Here we go!"
+      }
+    ],
+    "2-B-2": [
+      {
+        "start": 6.95,
+        "end": 37.61,
+        "text": "And jump. Fun, fun, fun. Can you swim? Can you jump? Yes, I can. No, I can't. Yes, I can. No, I can't. And jump. Fun, fun, fun. Can you swim? Can you jump? Yes, I can. No, I can't. Yes, I can. No, I can't."
+      },
+      {
+        "start": 37.61,
+        "end": 56.66,
+        "text": "and jump fun fun fun can you swim can you jump yes I can no I can't yes I can no I can't"
+      }
+    ],
+    "2-B-1": [
+      {
+        "start": 1.47,
+        "end": 3.99,
+        "text": "Unit 5 Let's Swim"
+      },
+      {
+        "start": 3.99,
+        "end": 5.69,
+        "text": "一起游泳吧"
+      },
+      {
+        "start": 5.69,
+        "end": 11.81,
+        "text": "咪咪他们终于来到了海边"
+      },
+      {
+        "start": 11.81,
+        "end": 16.74,
+        "text": "Ginny和PonPon要去海底城堡找石狮子"
+      },
+      {
+        "start": 16.74,
+        "end": 20.43,
+        "text": "弟弟和Pinky也要准备下水帮忙"
+      },
+      {
+        "start": 20.43,
+        "end": 24.44,
+        "text": "可是只有咪咪在树上跳来跳去"
+      },
+      {
+        "start": 24.44,
+        "end": 28.01,
+        "text": "奇怪了 咪咪到底在怕什么呀"
+      },
+      {
+        "start": 28.01,
+        "end": 30.84,
+        "text": "现在我们就一起来听故事吧"
+      },
+      {
+        "start": 30.84,
+        "end": 37.69,
+        "text": "Hey PonPon and I will go diving first"
+      },
+      {
+        "start": 37.69,
+        "end": 38.84,
+        "text": "See you"
+      },
+      {
+        "start": 38.84,
+        "end": 41.09,
+        "text": "我和胖胖准备好了"
+      },
+      {
+        "start": 41.09,
+        "end": 43.93,
+        "text": "我们先去找海底城堡啦"
+      },
+      {
+        "start": 43.93,
+        "end": 47.31,
+        "text": "I'm ready, let's swim"
+      },
+      {
+        "start": 47.31,
+        "end": 49.47,
+        "text": "我们去游泳吧"
+      },
+      {
+        "start": 49.47,
+        "end": 52.06,
+        "text": "Yeah, I like swimming"
+      },
+      {
+        "start": 52.06,
+        "end": 54.17,
+        "text": "我喜欢游泳"
+      },
+      {
+        "start": 54.17,
+        "end": 56.83,
+        "text": "咦,Mini,在做什么啊"
+      },
+      {
+        "start": 56.83,
+        "end": 59.34,
+        "text": "Mini, come back, let's swim"
+      },
+      {
+        "start": 59.34,
+        "end": 63.58,
+        "text": "呃,no, no, I can't swim"
+      },
+      {
+        "start": 63.58,
+        "end": 67.77,
+        "text": "It's ok, Mini"
+      },
+      {
+        "start": 67.77,
+        "end": 69.89,
+        "text": "没关系,不要不好意思啊"
+      },
+      {
+        "start": 69.89,
+        "end": 71.53999999999999,
+        "text": "You can jump, right?"
+      },
+      {
+        "start": 72.03,
+        "end": 73.03,
+        "text": "你会跳,对吧"
+      },
+      {
+        "start": 73.03,
+        "end": 74.92,
+        "text": "Yes, I can"
+      },
+      {
+        "start": 74.92,
+        "end": 76.19,
+        "text": "I can jump"
+      },
+      {
+        "start": 76.19,
+        "end": 77.61,
+        "text": "Jump high"
+      },
+      {
+        "start": 77.61,
+        "end": 79.03,
+        "text": "Jump low"
+      },
+      {
+        "start": 79.03,
+        "end": 80.62,
+        "text": "Jump fast"
+      },
+      {
+        "start": 80.62,
+        "end": 87.25,
+        "text": "有会做和不会做的事"
+      },
+      {
+        "start": 87.25,
+        "end": 89.17,
+        "text": "Pinky变聪明了"
+      },
+      {
+        "start": 89.17,
+        "end": 91.28999999999999,
+        "text": "Ginny和Panpan"
+      },
+      {
+        "start": 91.28999999999999,
+        "end": 94.2,
+        "text": "不知道找到海底城堡了没有"
+      },
+      {
+        "start": 94.2,
+        "end": 97.56,
+        "text": "Oh look"
+      },
+      {
+        "start": 97.56,
+        "end": 99.03,
+        "text": "It's the castle"
+      },
+      {
+        "start": 99.03,
+        "end": 101.52000000000001,
+        "text": "是海底城堡耶"
+      },
+      {
+        "start": 101.52000000000001,
+        "end": 102.38,
+        "text": "Yay"
+      },
+      {
+        "start": 102.38,
+        "end": 104.74000000000001,
+        "text": "我们快去找石狮子吧"
+      },
+      {
+        "start": 104.74000000000001,
+        "end": 106.47999999999999,
+        "text": "我看到东西了"
+      },
+      {
+        "start": 106.47999999999999,
+        "end": 108.28,
+        "text": "在那儿"
+      },
+      {
+        "start": 108.28,
+        "end": 116.22,
+        "text": "GINNY COOLY COOLY FREEZE"
+      },
+      {
+        "start": 116.22,
+        "end": 119.36,
+        "text": "不许动"
+      },
+      {
+        "start": 119.36,
+        "end": 126.33,
+        "text": "走 我们赶快去找石狮子吧"
+      },
+      {
+        "start": 126.33,
+        "end": 132.03,
+        "text": "小朋友 GINNY和PONPON终于找到石狮子了"
+      },
+      {
+        "start": 132.03,
+        "end": 138.3,
+        "text": "石狮子告诉他们金丝花就生长在金丝仙岛上"
+      },
+      {
+        "start": 138.3,
+        "end": 140.52,
+        "text": "他们开心着念着CHANT"
+      },
+      {
+        "start": 140.52,
+        "end": 143.26,
+        "text": "现在我们也一起来念吧"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "track": "2-A-1",
+      "cue": 5,
+      "start": 11.04,
+      "end": 13.18,
+      "original": "我是快乐的小仙女。",
+      "revised": "我是快樂的小仙女。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 6,
+      "start": 13.18,
+      "end": 16.07,
+      "original": "我最喜欢帮助别人咯。",
+      "revised": "我最喜歡幫助別人咯。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 8,
+      "start": 19.92,
+      "end": 20.92,
+      "original": "我是小毛驴Didi。",
+      "revised": "我是小毛驢Didi。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 10,
+      "start": 22.42,
+      "end": 25.68,
+      "original": "我最爱保护小弟弟小妹妹了。",
+      "revised": "我最愛保護小弟弟小妹妹了。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 12,
+      "start": 31.4,
+      "end": 32.4,
+      "original": "我是猪小妹Pinky。",
+      "revised": "我是豬小妹Pinky。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 13,
+      "start": 32.4,
+      "end": 38.29,
+      "original": "我喜欢吃东西,还有一点点小迷糊,嘿嘿嘿。",
+      "revised": "我喜歡吃東西,還有一點點小迷糊,嘿嘿嘿。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 15,
+      "start": 40.53,
+      "end": 43.44,
+      "original": "我是胖猫熊胖胖。",
+      "revised": "我是胖貓熊胖胖。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 16,
+      "start": 43.44,
+      "end": 48.89,
+      "original": "我最爱睡觉了,还有一点点胆小。",
+      "revised": "我最愛睡覺了,還有一點點膽小。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 18,
+      "start": 50.73,
+      "end": 52.7,
+      "original": "我是顽皮猴Minnie。",
+      "revised": "我是頑皮猴Minnie。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 19,
+      "start": 52.7,
+      "end": 57.14,
+      "original": "我最喜欢吃些好玩的事情,我最会想办法咯。",
+      "revised": "我最喜歡吃些好玩的事情,我最會想辦法咯。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 20,
+      "start": 57.14,
+      "end": 59.99,
+      "original": "欢迎你们一起来学美语。",
+      "revised": "歡迎你們一起來學美語。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 21,
+      "start": 59.99,
+      "end": 62.59,
+      "original": "好,我们开始吧。",
+      "revised": "好,我們開始吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 1,
+      "start": 1.51,
+      "end": 5.38,
+      "original": "Unit 1 Family Love 亲情",
+      "revised": "Unit 1 Family Love 親情",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 2,
+      "start": 5.38,
+      "end": 15.16,
+      "original": "说有一种金丝花非常珍贵",
+      "revised": "說有一種金絲花非常珍貴",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 3,
+      "start": 15.16,
+      "end": 19.39,
+      "original": "金丝花里的金丝花蜜可以医治百病",
+      "revised": "金絲花裡的金絲花蜜可以醫治百病",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 4,
+      "start": 19.39,
+      "end": 24.67,
+      "original": "可是很少人知道金丝花生长在什么地方哦",
+      "revised": "可是很少人知道金絲花生長在甚麼地方哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 5,
+      "start": 24.67,
+      "end": 28.04,
+      "original": "Ginny他们决定去寻找金丝花",
+      "revised": "Ginny他們決定去尋找金絲花",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 6,
+      "start": 28.04,
+      "end": 30.45,
+      "original": "只要采到了金丝花蜜",
+      "revised": "只要採到了金絲花蜜",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 7,
+      "start": 30.45,
+      "end": 33.69,
+      "original": "就可以让Ginny的爷爷奶奶",
+      "revised": "就可以讓Ginny的爺爺奶奶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 8,
+      "start": 33.69,
+      "end": 37.2,
+      "original": "用出好多好多的金丝花蜜糖",
+      "revised": "用出好多好多的金絲花蜜糖",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 9,
+      "start": 37.2,
+      "end": 38.92,
+      "original": "去医治病人哦",
+      "revised": "去醫治病人哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 11,
+      "start": 40.23,
+      "end": 42.11,
+      "original": "他们要到哪儿去找呢",
+      "revised": "他們要到哪兒去找呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 12,
+      "start": 42.11,
+      "end": 44.7,
+      "original": "他们会不会遇上危险呢",
+      "revised": "他們會不會遇上危險呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 14,
+      "start": 45.72,
+      "end": 49.02,
+      "original": "现在我们也一起去帮忙寻找吧",
+      "revised": "現在我們也一起去幫忙尋找吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 15,
+      "start": 49.02,
+      "end": 63.65,
+      "original": "怎么要变出一辆马车啊",
+      "revised": "怎麼要變出一輛馬車啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 17,
+      "start": 64.63,
+      "end": 66.01,
+      "original": "有了马车",
+      "revised": "有了馬車",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 18,
+      "start": 66.01,
+      "end": 69.05,
+      "original": "我们就可以穿过黑森林啦",
+      "revised": "我們就可以穿過黑森林啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 20,
+      "start": 69.89,
+      "end": 74.46,
+      "original": "听说金丝花就生长在黑森林里哦",
+      "revised": "聽說金絲花就生長在黑森林里哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 23,
+      "start": 79.33,
+      "end": 81.14,
+      "original": "这里有牛妈妈",
+      "revised": "這裡有牛媽媽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 24,
+      "start": 81.14,
+      "end": 83.94,
+      "original": "牛爸爸还有牛宝宝耶",
+      "revised": "牛爸爸還有牛寶寶耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 29,
+      "start": 91.75,
+      "end": 95.04,
+      "original": "你看,这是我妈咪的相片",
+      "revised": "你看,這是我媽咪的相片",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 30,
+      "start": 95.04,
+      "end": 97.88,
+      "original": "我妈咪好漂亮哦",
+      "revised": "我媽咪好漂亮哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 33,
+      "start": 101.22,
+      "end": 103.42,
+      "original": "这是我爸爸的相片",
+      "revised": "這是我爸爸的相片",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 36,
+      "start": 106.99,
+      "end": 109.85,
+      "original": "我好想妈咪哦",
+      "revised": "我好想媽咪哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 40,
+      "start": 116.18,
+      "end": 119.06,
+      "original": "我要打电话给我妈咪",
+      "revised": "我要打電話給我媽咪",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 42,
+      "start": 121.26,
+      "end": 123.9,
+      "original": "我要打电话给我的daddy",
+      "revised": "我要打電話給我的daddy",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 46,
+      "start": 130.65,
+      "end": 135.08,
+      "original": "Ginny骗出两只电话诶",
+      "revised": "Ginny騙出兩只電話誒",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 48,
+      "start": 137.3,
+      "end": 140.24,
+      "original": "我们赶快打电话给爸爸妈妈吧",
+      "revised": "我們趕快打電話給爸爸媽媽吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 50,
+      "start": 140.9,
+      "end": 164.55,
+      "original": "打完电话",
+      "revised": "打完電話",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 51,
+      "start": 164.55,
+      "end": 166.37,
+      "original": "我们就要出发咯",
+      "revised": "我們就要出發咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 52,
+      "start": 166.37,
+      "end": 168.07,
+      "original": "鸡丝花蜜",
+      "revised": "金絲花蜜",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 53,
+      "start": 168.07,
+      "end": 169.05,
+      "original": "我们来",
+      "revised": "我們來",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 55,
+      "start": 180.28,
+      "end": 185.98,
+      "original": "Ginny Diddy Pong Pong Pinky还有Mini都出发了",
+      "revised": "Ginny、Didi、PonPon、Pinky 還有 Minnie 都出發了",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 56,
+      "start": 185.98,
+      "end": 188.75,
+      "original": "他们会遇到什么惊奇的事情呢",
+      "revised": "他們會遇到甚麼驚奇的事情呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 57,
+      "start": 188.75,
+      "end": 191.07,
+      "original": "好想好想知道对不对",
+      "revised": "好想好想知道對不對",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 58,
+      "start": 191.07,
+      "end": 192.53,
+      "original": "别急别急",
+      "revised": "別急別急",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 59,
+      "start": 192.53,
+      "end": 196.06,
+      "original": "我们先来学一首美语节奏朗诗",
+      "revised": "我們先來學一首美語節奏朗詩",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 60,
+      "start": 196.06,
+      "end": 199.21,
+      "original": "学会了才能跟着他们一起去哦",
+      "revised": "學會了才能跟著他們一起去哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 2,
+      "start": 2.34,
+      "end": 13.31,
+      "original": "Hello kids, 大家好,好高兴我们又可以一起学美语咯。",
+      "revised": "Hello kids, 大家好,好高興我們又可以一起學美語咯。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 3,
+      "start": 13.31,
+      "end": 17.5,
+      "original": "你们看,是Ginny的妈妈和爸爸耶。",
+      "revised": "你們看,是Ginny的媽媽和爸爸耶。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 4,
+      "start": 17.5,
+      "end": 19.67,
+      "original": "妈咪,妈咪",
+      "revised": "媽咪,媽咪",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 5,
+      "start": 19.67,
+      "end": 21.76,
+      "original": "妈咪就是妈妈",
+      "revised": "媽咪就是媽媽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 9,
+      "start": 27.62,
+      "end": 30.21,
+      "original": "我妈咪很漂亮哦",
+      "revised": "我媽咪很漂亮哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 12,
+      "start": 33.82,
+      "end": 39.26,
+      "original": "小朋友,你们都学会了",
+      "revised": "小朋友,你們都學會了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 13,
+      "start": 39.26,
+      "end": 41.44,
+      "original": "我好开心哦。",
+      "revised": "我好開心哦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-5",
+      "cue": 14,
+      "start": 41.44,
+      "end": 46.98,
+      "original": "现在我们一起把爱妈咪和爹地的心唱出来吧。",
+      "revised": "現在我們一起把愛媽咪和爹地的心唱出來吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 2,
+      "start": 2.17,
+      "end": 6.56,
+      "original": "小朋友,我们一起来学习字母吧。",
+      "revised": "小朋友,我們一起來學習字母吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 5,
+      "start": 40.65,
+      "end": 42.65,
+      "original": "小朋友,你们好棒哦!",
+      "revised": "小朋友,你們好棒哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 6,
+      "start": 42.99,
+      "end": 49.72,
+      "original": "现在,我们一起来听字母A, B, C, D的故事吧。",
+      "revised": "現在,我們一起來聽字母A, B, C, D的故事吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 12,
+      "start": 75.77,
+      "end": 76.91,
+      "original": "我是鳄鱼。",
+      "revised": "我是鰐魚。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 13,
+      "start": 76.91,
+      "end": 79.14,
+      "original": "Hey,我看到一只鸭子。",
+      "revised": "Hey,我看到一隻鴨子。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 14,
+      "start": 79.14,
+      "end": 83.17,
+      "original": "Hooray,有鸭子可以吃啦。",
+      "revised": "Hooray,有鴨子可以吃啦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 17,
+      "start": 85.95,
+      "end": 87.37,
+      "original": "我是小蚂蚁。",
+      "revised": "我是小螞蟻。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 18,
+      "start": 87.37,
+      "end": 90.17,
+      "original": "糟了,小鸭鸭有危险了。",
+      "revised": "糟了,小鴨鴨有危險了。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 19,
+      "start": 90.17,
+      "end": 91.63,
+      "original": "看我的厉害。",
+      "revised": "看我的厲害。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 20,
+      "start": 91.63,
+      "end": 103.92,
+      "original": "啊! It hurts! 好痛啊!原来是一只小蚂蚁在咬我,看我把你甩掉。",
+      "revised": "啊! It hurts! 好痛啊!原來是一隻小螞蟻在咬我,看我把你甩掉。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 22,
+      "start": 111.51,
+      "end": 115.6,
+      "original": "是小蜜蜂。小蚂蚁,你还好吗?我来帮你。",
+      "revised": "是小蜜蜂。小螞蟻,你還好嗎?我來幫你。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 25,
+      "start": 123.57,
+      "end": 129.46,
+      "original": "小朋友,第一课学完了,你有没有很开心呢?",
+      "revised": "小朋友,第一課學完了,你有沒有很開心呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 27,
+      "start": 132.57,
+      "end": 137.34,
+      "original": "花仙子他们进入到黑森林,要去寻找金丝花哦。",
+      "revised": "花仙子他們進入到黑森林,要去尋找金絲花哦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-7",
+      "cue": 28,
+      "start": 137.34,
+      "end": 140.11,
+      "original": "我们赶快去看看第二课的故事吧!",
+      "revised": "我們趕快去看看第二課的故事吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 2,
+      "start": 5.38,
+      "end": 12.65,
+      "original": "Ginny他们进入到了黑森林",
+      "revised": "Ginny他們進入到了黑森林",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 3,
+      "start": 12.65,
+      "end": 15.39,
+      "original": "天色也渐渐暗了",
+      "revised": "天色也漸漸暗了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 4,
+      "start": 15.39,
+      "end": 17.74,
+      "original": "他们在溪水边休息",
+      "revised": "他們在溪水邊休息",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 6,
+      "start": 19.72,
+      "end": 24.22,
+      "original": "弟弟和Mini看到在溪水里玩耍喝水的大象",
+      "revised": "Didi 和 Minnie看到在溪水里玩耍喝水的大象",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 7,
+      "start": 24.22,
+      "end": 26.22,
+      "original": "急忙上前去问路",
+      "revised": "急忙上前去問路",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 8,
+      "start": 26.22,
+      "end": 30.24,
+      "original": "大象知不知道金色花生长在哪里呢",
+      "revised": "大象知不知道金絲花生長在哪裡呢",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 9,
+      "start": 30.24,
+      "end": 32.31,
+      "original": "我们赶快来听听看吧",
+      "revised": "我們趕快來聽聽看吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 12,
+      "start": 43.8,
+      "end": 46.89,
+      "original": "我们就在这儿休息一下吧",
+      "revised": "我們就在這兒休息一下吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 16,
+      "start": 53.85,
+      "end": 55.05,
+      "original": "他们在喝水",
+      "revised": "他們在喝水",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 19,
+      "start": 60.13,
+      "end": 63.72,
+      "original": "What do you like, Pompon?",
+      "revised": "What do you like, PonPon?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 20,
+      "start": 64.4,
+      "end": 66.5,
+      "original": "你喜欢什么,Pompon?",
+      "revised": "你喜歡甚麼,PonPon?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 22,
+      "start": 68.09,
+      "end": 70.13,
+      "original": "我喜欢牛奶",
+      "revised": "我喜歡牛奶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 24,
+      "start": 73.25,
+      "end": 77.49,
+      "original": "嘻嘻,胖胖,嘴上有白胡子耶",
+      "revised": "嘻嘻,胖胖,嘴上有白鬍子耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 27,
+      "start": 83.64,
+      "end": 87.2,
+      "original": "Mini, let's ask the elephants",
+      "revised": "Minnie, let's ask the elephants",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 28,
+      "start": 87.2,
+      "end": 92.67,
+      "original": "我们去问大象,看他们知不知道金丝花生长在什么地方",
+      "revised": "我們去問大象,看他們知不知道金絲花生長在甚麼地方",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 30,
+      "start": 95.77,
+      "end": 105.76,
+      "original": "We don't know,我们不知道",
+      "revised": "We don't know,我們不知道",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 31,
+      "start": 105.76,
+      "end": 109.44,
+      "original": "不过熊婆婆可能知道哦",
+      "revised": "不過熊婆婆可能知道哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 36,
+      "start": 123.45,
+      "end": 126.64,
+      "original": "耶,那我们快去吧",
+      "revised": "耶,那我們快去吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 37,
+      "start": 126.64,
+      "end": 130.03,
+      "original": "Pinky, Pong Pong,慢点啊",
+      "revised": "Pinky, PonPon,慢點啊",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 43,
+      "start": 144.93,
+      "end": 148.71,
+      "original": "他们要去糖果屋耶",
+      "revised": "他們要去糖果屋耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 44,
+      "start": 148.71,
+      "end": 150.83,
+      "original": "咱们跟去瞅瞅",
+      "revised": "咱們跟去瞅瞅",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 47,
+      "start": 156.78,
+      "end": 160.7,
+      "original": "吉尼他们要去糖果屋找熊婆婆",
+      "revised": "Ginny他們要去糖果屋找熊婆婆",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 48,
+      "start": 160.7,
+      "end": 162.41,
+      "original": "他们一边走",
+      "revised": "他們一邊走",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 49,
+      "start": 162.41,
+      "end": 165.37,
+      "original": "一边念着Milk is good的童谣哦",
+      "revised": "一邊念著Milk is good的童謠哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-8",
+      "cue": 50,
+      "start": 165.37,
+      "end": 168.73,
+      "original": "我们现在就帮忙一起大声的说吧",
+      "revised": "我們現在就幫忙一起大聲的說吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-10",
+      "cue": 25,
+      "start": 72.78,
+      "end": 75.44,
+      "original": "小朋友,你们学会了吗?",
+      "revised": "小朋友,你們學會了嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-10",
+      "cue": 26,
+      "start": 75.86,
+      "end": 79.26,
+      "original": "牛奶和水都是好的饮料哦。",
+      "revised": "牛奶和水都是好的飲料哦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-10",
+      "cue": 27,
+      "start": 79.26,
+      "end": 83.77,
+      "original": "现在我们一起来唱这首好饮料的歌吧。",
+      "revised": "現在我們一起來唱這首好飲料的歌吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 2,
+      "start": 2.11,
+      "end": 5.44,
+      "original": "小朋友,我们一起来念字母吧",
+      "revised": "小朋友,我們一起來念字母吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 5,
+      "start": 27.61,
+      "end": 32.72,
+      "original": "Excellent,小朋友,你们都好棒哦",
+      "revised": "Excellent,小朋友,你們都好棒哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 6,
+      "start": 32.72,
+      "end": 37.41,
+      "original": "现在,我们一起来听字母EFG的故事吧",
+      "revised": "現在,我們一起來聽字母EFG的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 8,
+      "start": 42.27,
+      "end": 46.19,
+      "original": "我是小青蛙,我会变魔术哦",
+      "revised": "我是小青蛙,我會變魔術哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 9,
+      "start": 46.19,
+      "end": 47.47,
+      "original": "哗当当",
+      "revised": "嘩當當",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 15,
+      "start": 70.78,
+      "end": 75.99,
+      "original": "我是鹅",
+      "revised": "我是鵝",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 16,
+      "start": 75.99,
+      "end": 77.83,
+      "original": "会弹吉他哦",
+      "revised": "會彈吉他哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 17,
+      "start": 77.83,
+      "end": 78.95,
+      "original": "请听",
+      "revised": "請聽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 19,
+      "start": 86.26,
+      "end": 87.96,
+      "original": "哦 够了",
+      "revised": "哦 夠了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 20,
+      "start": 87.96,
+      "end": 89.86,
+      "original": "让我休息一下吧",
+      "revised": "讓我休息一下吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 22,
+      "start": 94.69,
+      "end": 96.83,
+      "original": "第二课学完了",
+      "revised": "第二課學完了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 23,
+      "start": 96.83,
+      "end": 99.05,
+      "original": "我们的美语都进步了",
+      "revised": "我們的美語都進步了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 24,
+      "start": 99.05,
+      "end": 103.58,
+      "original": "花仙子她们要继续去寻找金丝花咯",
+      "revised": "花仙子她們要繼續去尋找金絲花咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 25,
+      "start": 103.58,
+      "end": 106.11,
+      "original": "现在我们就一起来听听",
+      "revised": "現在我們就一起來聽聽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-12",
+      "cue": 26,
+      "start": 106.11,
+      "end": 107.75,
+      "original": "第三课的故事吧",
+      "revised": "第三課的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 3,
+      "start": 5.47,
+      "end": 11.85,
+      "original": "Ginny她们找到了糖果屋",
+      "revised": "Ginny她們找到了糖果屋",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 4,
+      "start": 11.85,
+      "end": 14.35,
+      "original": "Pinky看到那么漂亮",
+      "revised": "Pinky看到那麼漂亮",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 6,
+      "start": 16.27,
+      "end": 18.09,
+      "original": "真是开心极了",
+      "revised": "真是開心極了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 7,
+      "start": 18.09,
+      "end": 19.76,
+      "original": "热情的熊婆婆",
+      "revised": "熱情的熊婆婆",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 8,
+      "start": 19.76,
+      "end": 22.5,
+      "original": "也拿出了好多好多的甜点",
+      "revised": "也拿出了好多好多的甜點",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 9,
+      "start": 22.5,
+      "end": 23.58,
+      "original": "请她们吃耶",
+      "revised": "請她們吃耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 10,
+      "start": 23.58,
+      "end": 26.1,
+      "original": "熊婆婆还告诉她们",
+      "revised": "熊婆婆還告訴她們",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 11,
+      "start": 26.1,
+      "end": 29.24,
+      "original": "要如何才能找到金丝花哦",
+      "revised": "要如何才能找到金絲花哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 13,
+      "start": 30.43,
+      "end": 32.91,
+      "original": "不知道为什么Ginny她们",
+      "revised": "不知道為甚麼Ginny她們",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 14,
+      "start": 32.91,
+      "end": 34.79,
+      "original": "听了吓了一大跳呢",
+      "revised": "聽了嚇了一大跳呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 15,
+      "start": 34.79,
+      "end": 37.29,
+      "original": "我们赶快来听听故事吧",
+      "revised": "我們趕快來聽聽故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 17,
+      "start": 43.42,
+      "end": 47.17,
+      "original": "我们大猪羞羞饼干",
+      "revised": "我們大豬羞羞餅乾",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 19,
+      "start": 50.48,
+      "end": 55.16,
+      "original": "哇,这些柱子是棒棒糖耶",
+      "revised": "哇,這些柱子是棒棒糖耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 21,
+      "start": 58.69,
+      "end": 61.89,
+      "original": "胖胖,抱着大柱子干嘛",
+      "revised": "胖胖,抱著大柱子乾嘛",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 28,
+      "start": 79.89,
+      "end": 82.25,
+      "original": "来 吃点东西吧",
+      "revised": "來 吃點東西吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 31,
+      "start": 86.4,
+      "end": 89.1,
+      "original": "饼干好甜好甜哦",
+      "revised": "餅乾好甜好甜哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 32,
+      "start": 89.1,
+      "end": 90.88,
+      "original": "我喜欢吃饼干",
+      "revised": "我喜歡吃餅乾",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 34,
+      "start": 93.12,
+      "end": 96.18,
+      "original": "Pinky 你喜欢吃饼干吗",
+      "revised": "Pinky 你喜歡吃餅幹嗎",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 36,
+      "start": 97.55,
+      "end": 98.85,
+      "original": "喜欢喜欢",
+      "revised": "喜歡喜歡",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 37,
+      "start": 98.85,
+      "end": 102.66,
+      "original": "圆的 长的 棒的",
+      "revised": "圓的 長的 棒的",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 38,
+      "start": 102.66,
+      "end": 104.9,
+      "original": "还有三角形的",
+      "revised": "還有三角形的",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 39,
+      "start": 104.9,
+      "end": 107.02,
+      "original": "我都喜欢哦",
+      "revised": "我都喜歡哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 40,
+      "start": 107.02,
+      "end": 109.39,
+      "original": "Pinkie太贪吃了啦",
+      "revised": "Pinky太貪吃了啦",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 42,
+      "start": 111.11,
+      "end": 113.33,
+      "original": "我喜欢吃棒棒糖",
+      "revised": "我喜歡吃棒棒糖",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 43,
+      "start": 113.33,
+      "end": 118.57,
+      "original": "要是我有一只像雨伞一样大的棒棒糖",
+      "revised": "要是我有一隻像雨傘一樣大的棒棒糖",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 44,
+      "start": 118.57,
+      "end": 121.62,
+      "original": "那该多好啊",
+      "revised": "那該多好啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 46,
+      "start": 124.92,
+      "end": 128.32,
+      "original": "你知不知道哪里有金丝花",
+      "revised": "你知不知道哪裡有金絲花",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 47,
+      "start": 128.32,
+      "end": 131.46,
+      "original": "金丝花呀",
+      "revised": "金絲花呀",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 49,
+      "start": 132.37,
+      "end": 136.14,
+      "original": "如果你们穿过了黑森林",
+      "revised": "如果你們穿過了黑森林",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 53,
+      "start": 141.21,
+      "end": 144.33,
+      "original": "城堡里有一个石狮子",
+      "revised": "城堡里有一個石獅子",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 54,
+      "start": 144.33,
+      "end": 147.45,
+      "original": "只有你们拍石狮子三下",
+      "revised": "只有你們拍石獅子三下",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 55,
+      "start": 147.45,
+      "end": 152.39,
+      "original": "石狮子就会告诉你金丝花在哪儿哦",
+      "revised": "石獅子就會告訴你金絲花在哪兒哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 56,
+      "start": 152.39,
+      "end": 154.88,
+      "original": "那很简单啊",
+      "revised": "那很簡單啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 58,
+      "start": 157.49,
+      "end": 159.38,
+      "original": "那座城堡的周围",
+      "revised": "那座城堡的周圍",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 59,
+      "start": 159.38,
+      "end": 163.74,
+      "original": "有很多很多的鲨鱼哦",
+      "revised": "有很多很多的鯊魚哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 61,
+      "start": 170.42,
+      "end": 172.78,
+      "original": "Grandma Bear送给Ginny",
+      "revised": "Grandma Bear送給Ginny",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 62,
+      "start": 172.78,
+      "end": 175.88,
+      "original": "他们好多好多棒棒糖和饼干哦",
+      "revised": "他們好多好多棒棒糖和餅乾哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 63,
+      "start": 175.88,
+      "end": 177.71,
+      "original": "他们好开心哦",
+      "revised": "他們好開心哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 64,
+      "start": 177.71,
+      "end": 179.29,
+      "original": "他们一起念着Chant",
+      "revised": "他們一起念著Chant",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-13",
+      "cue": 65,
+      "start": 179.29,
+      "end": 182.33,
+      "original": "现在我们也一起来学习吧",
+      "revised": "現在我們也一起來學習吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 20,
+      "start": 36.37,
+      "end": 38.29,
+      "original": "那Cookies分给你吃",
+      "revised": "那Cookies分給你吃",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 24,
+      "start": 44.01,
+      "end": 46.23,
+      "original": "你喜欢棒棒糖吗?",
+      "revised": "你喜歡棒棒糖嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 26,
+      "start": 47.51,
+      "end": 49.47,
+      "original": "来,Lollipops",
+      "revised": "來,Lollipops",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 27,
+      "start": 49.47,
+      "end": 50.81,
+      "original": "给你吃",
+      "revised": "給你吃",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 29,
+      "start": 52.91,
+      "end": 55.91,
+      "original": "真是好吃的小猪",
+      "revised": "真是好吃的小豬",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 30,
+      "start": 55.91,
+      "end": 60.18,
+      "original": "小朋友,你们都学会了吗?",
+      "revised": "小朋友,你們都學會了嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-15",
+      "cue": 31,
+      "start": 60.74,
+      "end": 64.0,
+      "original": "现在,我们一起来唱一首糖果屋之歌吧",
+      "revised": "現在,我們一起來唱一首糖果屋之歌吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 2,
+      "start": 2.31,
+      "end": 7.84,
+      "original": "小朋友,这里有四个字母,现在我们一起来念吧!",
+      "revised": "小朋友,這裡有四個字母,現在我們一起來念吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 10,
+      "start": 47.82,
+      "end": 49.64,
+      "original": "小朋友,你们好棒哦!",
+      "revised": "小朋友,你們好棒哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 11,
+      "start": 49.64,
+      "end": 54.83,
+      "original": "字母H I J K的故事就要开始咯",
+      "revised": "字母H I J K的故事就要開始咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 15,
+      "start": 62.49,
+      "end": 63.67,
+      "original": "我是马",
+      "revised": "我是馬",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 16,
+      "start": 63.67,
+      "end": 65.93,
+      "original": "今天我请客吃饭",
+      "revised": "今天我請客吃飯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 17,
+      "start": 65.93,
+      "end": 67.96,
+      "original": "来来来",
+      "revised": "來來來",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 18,
+      "start": 67.96,
+      "end": 69.26,
+      "original": "袋鼠坐这里",
+      "revised": "袋鼠坐這裡",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 19,
+      "start": 69.26,
+      "end": 70.78,
+      "original": "蜥蜴坐那里",
+      "revised": "蜥蜴坐那裡",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 24,
+      "start": 78.44,
+      "end": 81.82,
+      "original": "我最最最喜欢吃果酱啦",
+      "revised": "我最最最喜歡吃果醬啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 26,
+      "start": 84.52,
+      "end": 85.94,
+      "original": "我是果酱",
+      "revised": "我是果醬",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 27,
+      "start": 85.94,
+      "end": 86.68,
+      "original": "喂",
+      "revised": "餵",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 29,
+      "start": 88.2,
+      "end": 89.7,
+      "original": "别那么贪心",
+      "revised": "別那麼貪心",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 30,
+      "start": 89.7,
+      "end": 91.04,
+      "original": "少拿一点",
+      "revised": "少拿一點",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 31,
+      "start": 91.04,
+      "end": 93.02,
+      "original": "少拿一点嘛",
+      "revised": "少拿一點嘛",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 35,
+      "start": 102.42,
+      "end": 105.68,
+      "original": "哇哦,是一盘昆虫耶",
+      "revised": "哇哦,是一盤昆蟲耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 36,
+      "start": 105.68,
+      "end": 108.48,
+      "original": "哦,好开心哦",
+      "revised": "哦,好開心哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 38,
+      "start": 112.67,
+      "end": 114.43,
+      "original": "我是昆虫",
+      "revised": "我是昆蟲",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 40,
+      "start": 117.85,
+      "end": 119.29,
+      "original": "要吃我们了",
+      "revised": "要吃我們了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 41,
+      "start": 119.29,
+      "end": 121.83,
+      "original": "昆虫们快逃啊",
+      "revised": "昆蟲們快逃啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 42,
+      "start": 121.83,
+      "end": 124.43,
+      "original": "昆虫逃走了",
+      "revised": "昆蟲逃走了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 45,
+      "start": 130.35,
+      "end": 132.21,
+      "original": "第三课学完了",
+      "revised": "第三課學完了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 46,
+      "start": 132.21,
+      "end": 135.26,
+      "original": "是不是越来越喜欢梅雨了呢",
+      "revised": "是不是越來越喜歡梅雨了呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 48,
+      "start": 137.48,
+      "end": 140.11,
+      "original": "Pinky他们离开了糖果屋",
+      "revised": "Pinky他們離開了糖果屋",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 49,
+      "start": 140.11,
+      "end": 142.07,
+      "original": "要去寻找金丝花",
+      "revised": "要去尋找金絲花",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 50,
+      "start": 142.07,
+      "end": 144.23,
+      "original": "可是他们不知道",
+      "revised": "可是他們不知道",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 51,
+      "start": 144.23,
+      "end": 147.31,
+      "original": "大野狼偷偷地跟着他们哦",
+      "revised": "大野狼偷偷地跟著他們哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 52,
+      "start": 147.31,
+      "end": 150.15,
+      "original": "他们会不会被大野狼吃掉呢",
+      "revised": "他們會不會被大野狼吃掉呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 53,
+      "start": 150.15,
+      "end": 152.61,
+      "original": "现在我们赶快来听听",
+      "revised": "現在我們趕快來聽聽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-17",
+      "cue": 54,
+      "start": 152.61,
+      "end": 154.37,
+      "original": "第四课的故事吧",
+      "revised": "第四課的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 2,
+      "start": 3.77,
+      "end": 5.54,
+      "original": "拍派对啦",
+      "revised": "派對時間",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 3,
+      "start": 5.54,
+      "end": 12.37,
+      "original": "Ginny他们朝着海边前进",
+      "revised": "Ginny他們朝著海邊前進",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 4,
+      "start": 12.37,
+      "end": 13.44,
+      "original": "突然间",
+      "revised": "突然間",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 5,
+      "start": 13.44,
+      "end": 16.21,
+      "original": "Minnie发现马车的后面",
+      "revised": "Minnie發現馬車的後面",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 6,
+      "start": 16.21,
+      "end": 17.99,
+      "original": "跟着两个黑影子",
+      "revised": "跟著兩個黑影子",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 7,
+      "start": 17.99,
+      "end": 20.35,
+      "original": "究竟是谁跟着他们呢",
+      "revised": "究竟是誰跟著他們呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 8,
+      "start": 20.35,
+      "end": 23.13,
+      "original": "Ginny他们会不会发生危险呢",
+      "revised": "Ginny他們會不會發生危險呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 9,
+      "start": 23.13,
+      "end": 25.21,
+      "original": "现在我们就赶快来",
+      "revised": "現在我們就趕快來",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 10,
+      "start": 25.21,
+      "end": 26.81,
+      "original": "听听这一刻的故事吧",
+      "revised": "聽聽這一刻的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 13,
+      "start": 41.35,
+      "end": 46.86,
+      "original": "我们要把你们",
+      "revised": "我們要把你們",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 20,
+      "start": 70.57,
+      "end": 72.81,
+      "original": "看你们还敢不敢",
+      "revised": "看你們還敢不敢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 21,
+      "start": 72.81,
+      "end": 74.78,
+      "original": "好险哦",
+      "revised": "好險哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 22,
+      "start": 74.78,
+      "end": 78.96,
+      "original": "还好大家都没事",
+      "revised": "還好大家都沒事",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 23,
+      "start": 78.96,
+      "end": 82.44,
+      "original": "来一起吃烤肉庆祝一下吧",
+      "revised": "來一起吃烤肉慶祝一下吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 24,
+      "start": 82.44,
+      "end": 86.07,
+      "original": "我来帮忙烤肉",
+      "revised": "我來幫忙烤肉",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 26,
+      "start": 88.33,
+      "end": 90.32,
+      "original": "我帮忙捡树枝",
+      "revised": "我幫忙撿樹枝",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 27,
+      "start": 90.32,
+      "end": 94.08,
+      "original": "我不会烤肉",
+      "revised": "我不會烤肉",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 28,
+      "start": 94.08,
+      "end": 96.4,
+      "original": "也不会捡树枝",
+      "revised": "也不會撿樹枝",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 30,
+      "start": 100.05,
+      "end": 101.33,
+      "original": "那你会做什么呢?",
+      "revised": "那你會做甚麼呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 32,
+      "start": 103.29,
+      "end": 104.93,
+      "original": "我会跳舞哦",
+      "revised": "我會跳舞哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 33,
+      "start": 104.93,
+      "end": 106.9,
+      "original": "What can you do, Genie?",
+      "revised": "What can you do, Ginny?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 34,
+      "start": 107.38,
+      "end": 108.8,
+      "original": "Ginny, 你会做什么呢?",
+      "revised": "Ginny, 你會做甚麼呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 36,
+      "start": 110.27,
+      "end": 111.57,
+      "original": "我会唱歌",
+      "revised": "我會唱歌",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 37,
+      "start": 111.57,
+      "end": 112.84,
+      "original": "我来唱歌",
+      "revised": "我來唱歌",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 38,
+      "start": 112.84,
+      "end": 114.52,
+      "original": "让Pinky跳舞",
+      "revised": "讓Pinky跳舞",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 40,
+      "start": 117.16,
+      "end": 120.66,
+      "original": "Picky is chubby, but she dances well.",
+      "revised": "Pinky is chubby, but she dances well.",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 41,
+      "start": 120.99,
+      "end": 122.97,
+      "original": "Pinky虽然胖胖圆圆的,",
+      "revised": "Pinky雖然胖胖圓圓的,",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 42,
+      "start": 123.23,
+      "end": 126.31,
+      "original": "可是跳基隆拉还蛮灵活的嘛。",
+      "revised": "可是跳舞還蠻靈活的嘛。",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 44,
+      "start": 132.2,
+      "end": 137.31,
+      "original": "朋友,你们会唱歌,还会跳舞吗?",
+      "revised": "朋友,你們會唱歌,還會跳舞嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 45,
+      "start": 137.78,
+      "end": 140.51,
+      "original": "这里有一首非常非常好听的Chant,",
+      "revised": "這裡有一首非常非常好聽的Chant,",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-18",
+      "cue": 46,
+      "start": 140.93,
+      "end": 143.39,
+      "original": "我们一起来一边念一边跳舞吧。",
+      "revised": "我們一起來一邊念一邊跳舞吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 3,
+      "start": 7.69,
+      "end": 10.7,
+      "original": "唱歌跳舞我都会啊",
+      "revised": "唱歌跳舞我都會啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 8,
+      "start": 16.91,
+      "end": 18.35,
+      "original": "我会跳舞",
+      "revised": "我會跳舞",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 12,
+      "start": 23.66,
+      "end": 25.07,
+      "original": "我会唱歌",
+      "revised": "我會唱歌",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 14,
+      "start": 27.56,
+      "end": 29.92,
+      "original": "我来问Pinky还有弟弟",
+      "revised": "我來問Pinky還有弟弟",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 15,
+      "start": 29.92,
+      "end": 31.56,
+      "original": "会做什么",
+      "revised": "會做甚麼",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 17,
+      "start": 34.26,
+      "end": 36.66,
+      "original": "Pinky 你会做什么呢",
+      "revised": "Pinky 你會做甚麼呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-20",
+      "cue": 19,
+      "start": 38.74,
+      "end": 40.8,
+      "original": "我会跳舞",
+      "revised": "我會跳舞",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 1,
+      "start": 0.61,
+      "end": 7.07,
+      "original": "小朋友,这里有三个英文字母,我们一起来念吧。",
+      "revised": "小朋友,這裡有三個英文字母,我們一起來念吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 3,
+      "start": 38.12,
+      "end": 46.85,
+      "original": "哇哦,Excellent!赶快来听听这个好玩的字母L, M, N的故事吧!Listen carefully!",
+      "revised": "哇哦,Excellent!趕快來聽聽這個好玩的字母L, M, N的故事吧!Listen carefully!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 5,
+      "start": 56.22,
+      "end": 62.83,
+      "original": "我是狮子,我被王子弹住了,谁来救救我啊?",
+      "revised": "我是獅子,我被王子彈住了,誰來救救我啊?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 7,
+      "start": 69.79,
+      "end": 72.27,
+      "original": "我是小老鼠,我来救你。",
+      "revised": "我是小老鼠,我來救你。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 9,
+      "start": 77.93,
+      "end": 80.59,
+      "original": "还有我小猴子,我来帮忙守卫。",
+      "revised": "還有我小猴子,我來幫忙守衛。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 12,
+      "start": 86.1,
+      "end": 88.4,
+      "original": "喂 小老鼠 别咬我啊",
+      "revised": "餵 小老鼠 別咬我啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 13,
+      "start": 88.4,
+      "end": 96.07,
+      "original": "我是柠檬 我也想帮忙啊",
+      "revised": "我是檸檬 我也想幫忙啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 14,
+      "start": 96.07,
+      "end": 101.91,
+      "original": "好啊 好啊 我拿拖把当武器",
+      "revised": "好啊 好啊 我拿拖把當武器",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 15,
+      "start": 101.91,
+      "end": 106.88,
+      "original": "如果坏人来了 我还可以拿柠檬和坚果丢他们哦",
+      "revised": "如果壞人來了 我還可以拿檸檬和堅果丟他們哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 20,
+      "start": 120.61,
+      "end": 122.97,
+      "original": "第四课已经学完咯",
+      "revised": "第四課已經學完咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 21,
+      "start": 122.97,
+      "end": 125.95,
+      "original": "你的美语已经越来越棒咯",
+      "revised": "你的美語已經越來越棒咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 23,
+      "start": 126.97,
+      "end": 130.37,
+      "original": "Ginny他们要去海底的城堡",
+      "revised": "Ginny他們要去海底的城堡",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 24,
+      "start": 130.37,
+      "end": 132.91,
+      "original": "现在我们就赶快来听听",
+      "revised": "現在我們就趕快來聽聽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-A-22",
+      "cue": 25,
+      "start": 132.91,
+      "end": 134.69,
+      "original": "第五课的故事吧",
+      "revised": "第五課的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 3,
+      "start": 5.69,
+      "end": 11.81,
+      "original": "咪咪他们终于来到了海边",
+      "revised": "Minnie他們終於來到了海邊",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 4,
+      "start": 11.81,
+      "end": 16.74,
+      "original": "Ginny和PonPon要去海底城堡找石狮子",
+      "revised": "Ginny和PonPon要去海底城堡找石獅子",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 5,
+      "start": 16.74,
+      "end": 20.43,
+      "original": "弟弟和Pinky也要准备下水帮忙",
+      "revised": "Didi 和 Pinky也要準備下水幫忙",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 6,
+      "start": 20.43,
+      "end": 24.44,
+      "original": "可是只有咪咪在树上跳来跳去",
+      "revised": "可是只有Minnie在樹上跳來跳去",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 7,
+      "start": 24.44,
+      "end": 28.01,
+      "original": "奇怪了 咪咪到底在怕什么呀",
+      "revised": "奇怪了 Minnie到底在怕甚麼呀",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 8,
+      "start": 28.01,
+      "end": 30.84,
+      "original": "现在我们就一起来听故事吧",
+      "revised": "現在我們就一起來聽故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 11,
+      "start": 38.84,
+      "end": 41.09,
+      "original": "我和胖胖准备好了",
+      "revised": "我和胖胖準備好了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 12,
+      "start": 41.09,
+      "end": 43.93,
+      "original": "我们先去找海底城堡啦",
+      "revised": "我們先去找海底城堡啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 14,
+      "start": 47.31,
+      "end": 49.47,
+      "original": "我们去游泳吧",
+      "revised": "我們去游泳吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 16,
+      "start": 52.06,
+      "end": 54.17,
+      "original": "我喜欢游泳",
+      "revised": "我喜歡游泳",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 17,
+      "start": 54.17,
+      "end": 56.83,
+      "original": "咦,Mini,在做什么啊",
+      "revised": "咦,Minnie,在做甚麼啊",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 18,
+      "start": 56.83,
+      "end": 59.34,
+      "original": "Mini, come back, let's swim",
+      "revised": "Minnie, come back, let's swim",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 20,
+      "start": 63.58,
+      "end": 67.77,
+      "original": "It's ok, Mini",
+      "revised": "It's ok, Minnie",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 21,
+      "start": 67.77,
+      "end": 69.89,
+      "original": "没关系,不要不好意思啊",
+      "revised": "沒關係,不要不好意思啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 23,
+      "start": 72.03,
+      "end": 73.03,
+      "original": "你会跳,对吧",
+      "revised": "你會跳,對吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 29,
+      "start": 80.62,
+      "end": 87.25,
+      "original": "有会做和不会做的事",
+      "revised": "有會做和不會做的事",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 30,
+      "start": 87.25,
+      "end": 89.17,
+      "original": "Pinky变聪明了",
+      "revised": "Pinky變聰明瞭",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 31,
+      "start": 89.17,
+      "end": 91.29,
+      "original": "Ginny和Panpan",
+      "revised": "Ginny和PonPon",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 32,
+      "start": 91.29,
+      "end": 94.2,
+      "original": "不知道找到海底城堡了没有",
+      "revised": "不知道找到海底城堡了沒有",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 37,
+      "start": 102.38,
+      "end": 104.74,
+      "original": "我们快去找石狮子吧",
+      "revised": "我們快去找石獅子吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 38,
+      "start": 104.74,
+      "end": 106.48,
+      "original": "我看到东西了",
+      "revised": "我看到東西了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 39,
+      "start": 106.48,
+      "end": 108.28,
+      "original": "在那儿",
+      "revised": "在那兒",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 41,
+      "start": 116.22,
+      "end": 119.36,
+      "original": "不许动",
+      "revised": "不許動",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 42,
+      "start": 119.36,
+      "end": 126.33,
+      "original": "走 我们赶快去找石狮子吧",
+      "revised": "走 我們趕快去找石獅子吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 43,
+      "start": 126.33,
+      "end": 132.03,
+      "original": "小朋友 GINNY和PONPON终于找到石狮子了",
+      "revised": "小朋友 GINNY和PONPON終於找到石獅子了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 44,
+      "start": 132.03,
+      "end": 138.3,
+      "original": "石狮子告诉他们金丝花就生长在金丝仙岛上",
+      "revised": "石獅子告訴他們金絲花就生長在金絲仙島上",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 45,
+      "start": 138.3,
+      "end": 140.52,
+      "original": "他们开心着念着CHANT",
+      "revised": "他們開心著念著CHANT",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-1",
+      "cue": 46,
+      "start": 140.52,
+      "end": 143.26,
+      "original": "现在我们也一起来念吧",
+      "revised": "現在我們也一起來念吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 2,
+      "start": 2.62,
+      "end": 10.95,
+      "original": "大家好,你们看彭彭还有咪咪正在做什么呀?",
+      "revised": "大家好,你們看彭彭還有咪咪正在做甚麼呀?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 3,
+      "start": 11.59,
+      "end": 18.43,
+      "original": "Swim, swim, 游泳, jump, jump, 跳跃",
+      "revised": "Swim, swim, 游泳, jump, jump, 跳躍",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 5,
+      "start": 22.18,
+      "end": 24.72,
+      "original": "彭彭,你会游泳吗?",
+      "revised": "彭彭,你會游泳嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 7,
+      "start": 26.7,
+      "end": 27.95,
+      "original": "我会。",
+      "revised": "我會。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 9,
+      "start": 29.9,
+      "end": 32.37,
+      "original": "咪咪,你会游泳吗?",
+      "revised": "咪咪,你會游泳嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 11,
+      "start": 34.51,
+      "end": 35.81,
+      "original": "我不会。",
+      "revised": "我不會。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 15,
+      "start": 42.09,
+      "end": 42.94,
+      "original": "我会。",
+      "revised": "我會。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 17,
+      "start": 44.99,
+      "end": 46.26,
+      "original": "你会跳吗?",
+      "revised": "你會跳嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 19,
+      "start": 49.18,
+      "end": 49.98,
+      "original": "我不会。",
+      "revised": "我不會。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 20,
+      "start": 49.98,
+      "end": 55.35,
+      "original": "Ponpon, 那我教你怎么跳,你教我怎么游泳好不好呢?",
+      "revised": "Ponpon, 那我教你怎麼跳,你教我怎麼游泳好不好呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 22,
+      "start": 57.4,
+      "end": 62.52,
+      "original": "小朋友,游泳和跳跃都非常好玩哦。",
+      "revised": "小朋友,游泳和跳躍都非常好玩哦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-3",
+      "cue": 23,
+      "start": 62.52,
+      "end": 66.06,
+      "original": "我们一起来学一首游泳和跳跃的歌吧。",
+      "revised": "我們一起來學一首游泳和跳躍的歌吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 2,
+      "start": 3.43,
+      "end": 11.56,
+      "original": "小朋友,好开心又到了学习英文字母的时间了",
+      "revised": "小朋友,好開心又到了學習英文字母的時間了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 3,
+      "start": 11.56,
+      "end": 14.2,
+      "original": "现在我们一起来练习吧",
+      "revised": "現在我們一起來練習吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 6,
+      "start": 54.84,
+      "end": 58.95,
+      "original": "我们赶快来听听字母OPQQ",
+      "revised": "我們趕快來聽聽字母OPQQ",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 16,
+      "start": 127.7,
+      "end": 132.51,
+      "original": "弟弟他们就快要到金丝仙岛了",
+      "revised": "弟弟他們就快要到金絲仙島了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 17,
+      "start": 132.51,
+      "end": 135.76,
+      "original": "金丝花就在仙岛上面了",
+      "revised": "金絲花就在仙島上面了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 18,
+      "start": 135.76,
+      "end": 138.87,
+      "original": "能够顺利地到达仙岛呢",
+      "revised": "能夠順利地到達仙島呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-5",
+      "cue": 19,
+      "start": 138.87,
+      "end": 143.49,
+      "original": "我们现在赶快来听听第六课的故事吧",
+      "revised": "我們現在趕快來聽聽第六課的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 2,
+      "start": 3.95,
+      "end": 6.59,
+      "original": "仙岛奇遇记",
+      "revised": "仙島奇遇記",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 3,
+      "start": 6.59,
+      "end": 13.17,
+      "original": "Ginny他们终于看到了金丝仙岛了",
+      "revised": "Ginny他們終於看到了金絲仙島了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 4,
+      "start": 13.17,
+      "end": 16.97,
+      "original": "他们拿出望远镜仔细地查看",
+      "revised": "他們拿出望遠鏡仔細地查看",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 5,
+      "start": 16.97,
+      "end": 19.34,
+      "original": "他们看到了哪些东西啊",
+      "revised": "他們看到了哪些東西啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 6,
+      "start": 19.34,
+      "end": 22.84,
+      "original": "他们会不会成功地踩到金丝花蜜呢",
+      "revised": "他們會不會成功地採到金絲花蜜呢",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 7,
+      "start": 22.84,
+      "end": 27.21,
+      "original": "现在我们就赶快来听听这一刻的故事吧",
+      "revised": "現在我們就趕快來聽聽這一刻的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 9,
+      "start": 33.15,
+      "end": 36.74,
+      "original": "金丝仙岛就在前面了",
+      "revised": "金絲仙島就在前面了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 10,
+      "start": 36.74,
+      "end": 40.84,
+      "original": "来 我们先用望远镜观察地形啊",
+      "revised": "來 我們先用望遠鏡觀察地形啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 12,
+      "start": 43.17,
+      "end": 44.84,
+      "original": "你看到什么啊?",
+      "revised": "你看到甚麼啊?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 14,
+      "start": 49.24,
+      "end": 52.24,
+      "original": "我看到一棵树,好高好高的树",
+      "revised": "我看到一棵樹,好高好高的樹",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 16,
+      "start": 54.25,
+      "end": 55.67,
+      "original": "让我看看",
+      "revised": "讓我看看",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 17,
+      "start": 55.67,
+      "end": 57.73,
+      "original": "What do you see, Genie?",
+      "revised": "What do you see, Ginny?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 18,
+      "start": 58.15,
+      "end": 60.83,
+      "original": "Genie,你看到什么啊?",
+      "revised": "Ginny,你看到甚麼啊?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 26,
+      "start": 81.55,
+      "end": 89.32,
+      "original": "鱷鱼,这里都是鱷鱼啊",
+      "revised": "鱷魚,這裡都是鱷魚啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 29,
+      "start": 103.47,
+      "end": 106.23,
+      "original": "鱷鱼排长一直线了耶",
+      "revised": "鱷魚排成一直線了耶",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 31,
+      "start": 107.81,
+      "end": 111.39,
+      "original": "我们可以踩在鱷鱼背上过河啦",
+      "revised": "我們可以踩在鱷魚背上過河啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 33,
+      "start": 113.63,
+      "end": 116.05,
+      "original": "Ginny好透明啊",
+      "revised": "Ginny 好聰明啊",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 35,
+      "start": 119.05,
+      "end": 120.96,
+      "original": "你们跟我走吧!",
+      "revised": "你們跟我走吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 38,
+      "start": 127.17,
+      "end": 132.76,
+      "original": "迪迪他们走在鳄鱼的背上往金丝仙岛前进耶!",
+      "revised": "Didi他們走在鰐魚的背上往金絲仙島前進耶!",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-6",
+      "cue": 40,
+      "start": 135.35,
+      "end": 139.29,
+      "original": "现在,我们也一起来学习吧!",
+      "revised": "現在,我們也一起來學習吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 3,
+      "start": 7.98,
+      "end": 11.5,
+      "original": "你们知道树和花的英语应该怎么说呢?",
+      "revised": "你們知道樹和花的英語應該怎麼說呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 6,
+      "start": 17.14,
+      "end": 18.22,
+      "original": "就是树",
+      "revised": "就是樹",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 10,
+      "start": 28.13,
+      "end": 30.21,
+      "original": "诶,Pinky和弟弟",
+      "revised": "誒,Pinky和弟弟",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 11,
+      "start": 30.21,
+      "end": 32.49,
+      "original": "又忘人家在看什么啊?",
+      "revised": "又忘人家在看甚麼啊?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 13,
+      "start": 34.43,
+      "end": 35.7,
+      "original": "你看到什么?",
+      "revised": "你看到甚麼?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 15,
+      "start": 37.75,
+      "end": 39.75,
+      "original": "我看到一棵树",
+      "revised": "我看到一棵樹",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-8",
+      "cue": 19,
+      "start": 45.52,
+      "end": 48.06,
+      "original": "我看到一棵好高的树",
+      "revised": "我看到一棵好高的樹",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 1,
+      "start": 1.6,
+      "end": 11.09,
+      "original": "小朋友,好开心又要来学习新的英文字母咯!",
+      "revised": "小朋友,好開心又要來學習新的英文字母咯!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 2,
+      "start": 11.61,
+      "end": 14.63,
+      "original": "现在,我们一起来大声开口说!",
+      "revised": "現在,我們一起來大聲開口說!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 4,
+      "start": 58.69,
+      "end": 63.35,
+      "original": "诶,蝸牛和乌龟为什么要搬动花瓶呢?",
+      "revised": "誒,蝸牛和烏龜為甚麼要搬動花瓶呢?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 5,
+      "start": 63.79,
+      "end": 70.04,
+      "original": "现在,我们赶快来听听字母S、T、U、V的故事吧!",
+      "revised": "現在,我們趕快來聽聽字母S、T、U、V的故事吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 6,
+      "start": 71.72,
+      "end": 80.39,
+      "original": "我是花瓶,蝸牛和乌龟要帮我送给老虎哦!",
+      "revised": "我是花瓶,蝸牛和烏龜要幫我送給老虎哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 7,
+      "start": 80.39,
+      "end": 88.69,
+      "original": "我是蝸牛,这花瓶真重啊!",
+      "revised": "我是蝸牛,這花瓶真重啊!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 9,
+      "start": 94.05,
+      "end": 96.01,
+      "original": "我是乌龟",
+      "revised": "我是烏龜",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 10,
+      "start": 96.01,
+      "end": 98.97,
+      "original": "老虎看到这花瓶",
+      "revised": "老虎看到這花瓶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 11,
+      "start": 98.97,
+      "end": 102.33,
+      "original": "一定很高兴",
+      "revised": "一定很高興",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 15,
+      "start": 111.84,
+      "end": 116.63,
+      "original": "哇,SS Snail和T.T.Turtle来看我了",
+      "revised": "哇,SS Snail和T.T.Turtle來看我了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 16,
+      "start": 116.63,
+      "end": 119.86,
+      "original": "可,可,可是,我,我还在洗澡诶",
+      "revised": "可,可,可是,我,我還在洗澡誒",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 18,
+      "start": 121.28,
+      "end": 124.25,
+      "original": "是内衣踢胎人",
+      "revised": "是內衣踢胎人",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 20,
+      "start": 126.07,
+      "end": 127.69,
+      "original": "有客人来了",
+      "revised": "有客人來了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 23,
+      "start": 129.65,
+      "end": 131.02,
+      "original": "来不及了",
+      "revised": "來不及了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 26,
+      "start": 133.99,
+      "end": 135.03,
+      "original": "踢踢胎个",
+      "revised": "踢踢胎個",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 27,
+      "start": 135.03,
+      "end": 136.67,
+      "original": "你快躲进水里吧",
+      "revised": "你快躲進水里吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 30,
+      "start": 140.29,
+      "end": 142.9,
+      "original": "第六课已经学完了耶",
+      "revised": "第六課已經學完了耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 31,
+      "start": 142.9,
+      "end": 144.03,
+      "original": "好高兴",
+      "revised": "好高興",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 32,
+      "start": 144.03,
+      "end": 146.85,
+      "original": "Ginny他们终于找到了金丝花",
+      "revised": "Ginny他們終於找到了金絲花",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 33,
+      "start": 146.85,
+      "end": 150.43,
+      "original": "还采了好多好多的金丝花蜜啊",
+      "revised": "還採了好多好多的金絲花蜜啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 35,
+      "start": 151.35,
+      "end": 154.63,
+      "original": "他们准备要开一个生日派对哦",
+      "revised": "他們準備要開一個生日派對哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 36,
+      "start": 154.63,
+      "end": 157.28,
+      "original": "究竟是谁的生日呢",
+      "revised": "究竟是誰的生日呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-10",
+      "cue": 37,
+      "start": 157.28,
+      "end": 160.6,
+      "original": "我们就继续来听听第七课的故事吧",
+      "revised": "我們就繼續來聽聽第七課的故事吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 1,
+      "start": 1.41,
+      "end": 6.56,
+      "original": "生日快乐",
+      "revised": "生日快樂",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 2,
+      "start": 6.56,
+      "end": 12.93,
+      "original": "Ginny他们到了金丝花仙岛",
+      "revised": "Ginny他們到了金絲仙島",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 3,
+      "start": 12.93,
+      "end": 14.91,
+      "original": "踩到了金丝花蜜",
+      "revised": "採到了金絲花蜜",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 4,
+      "start": 14.91,
+      "end": 18.22,
+      "original": "还认识了好多好多的新朋友啊",
+      "revised": "還認識了好多好多的新朋友啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 5,
+      "start": 18.22,
+      "end": 21.67,
+      "original": "今天刚好是Ginny的生日",
+      "revised": "今天剛好是Ginny的生日",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 6,
+      "start": 21.67,
+      "end": 23.37,
+      "original": "大家都一起庆祝",
+      "revised": "大家都一起慶祝",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 7,
+      "start": 23.37,
+      "end": 25.05,
+      "original": "好开心啊",
+      "revised": "好開心啊",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 8,
+      "start": 25.05,
+      "end": 38.78,
+      "original": "这个生日蛋好漂亮哦",
+      "revised": "這個生日蛋糕好漂亮哦",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 9,
+      "start": 38.78,
+      "end": 41.09,
+      "original": "我来点蜡烛",
+      "revised": "我來點蠟燭",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 10,
+      "start": 41.09,
+      "end": 43.55,
+      "original": "Ginny六岁了",
+      "revised": "Ginny六歲了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 12,
+      "start": 46.12,
+      "end": 47.93,
+      "original": "How old are you, Pon Pon?",
+      "revised": "How old are you, PonPon?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 13,
+      "start": 48.39,
+      "end": 50.45,
+      "original": "Pon Pon, 你几岁了呀?",
+      "revised": "PonPon, 你幾歲了呀?",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 15,
+      "start": 51.91,
+      "end": 52.77,
+      "original": "我五岁。",
+      "revised": "我五歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 17,
+      "start": 56.45,
+      "end": 57.81,
+      "original": "我也是五岁耶。",
+      "revised": "我也是五歲耶。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 18,
+      "start": 58.13,
+      "end": 60.99,
+      "original": "Hey, 你们看, 我们的新朋友都来了。",
+      "revised": "Hey, 你們看, 我們的新朋友都來了。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 21,
+      "start": 70.86,
+      "end": 72.24,
+      "original": "有七只小鸡耶。",
+      "revised": "有七隻小雞耶。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 23,
+      "start": 82.51,
+      "end": 86.2,
+      "original": "八只乌龟",
+      "revised": "八隻烏龜",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 25,
+      "start": 95.73,
+      "end": 98.87,
+      "original": "九只青蛙",
+      "revised": "九隻青蛙",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 27,
+      "start": 109.66,
+      "end": 112.44,
+      "original": "10 bees,吃金蜜蜂",
+      "revised": "Ten bees，十隻蜜蜂",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 29,
+      "start": 117.65,
+      "end": 120.4,
+      "original": "Ginny,你许个愿吧",
+      "revised": "Ginny,你許個願吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 31,
+      "start": 122.09,
+      "end": 128.34,
+      "original": "我希望爷爷奶奶可以用我们采到的金丝花蜜",
+      "revised": "我希望爺爺奶奶可以用我們採到的金絲花蜜",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 32,
+      "start": 128.34,
+      "end": 131.95,
+      "original": "做出好多好多的金丝花糖",
+      "revised": "做出好多好多的金絲花糖",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 33,
+      "start": 131.95,
+      "end": 134.78,
+      "original": "让大家都身体健康",
+      "revised": "讓大家都身體健康",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 35,
+      "start": 138.55,
+      "end": 141.71,
+      "original": "吉利他们开心地吃着蛋糕",
+      "revised": "Ginny他們開心地吃著蛋糕",
+      "kind": "contextual correction (not audio verified)"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 36,
+      "start": 141.71,
+      "end": 144.54,
+      "original": "还有和新朋友一起念Chant哦",
+      "revised": "還有和新朋友一起念Chant哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-11",
+      "cue": 37,
+      "start": 144.54,
+      "end": 148.09,
+      "original": "现在我们就一起来念这一首Chant",
+      "revised": "現在我們就一起來念這一首Chant",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 4,
+      "start": 9.78,
+      "end": 12.43,
+      "original": "这里有好多东西和动物。",
+      "revised": "這裡有好多東西和動物。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 5,
+      "start": 12.43,
+      "end": 16.32,
+      "original": "现在,我们就一起来数一数吧。",
+      "revised": "現在,我們就一起來數一數吧。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 6,
+      "start": 16.32,
+      "end": 27.55,
+      "original": "One, two, three, four, five, six, six, 六, six candles, 六支蜡烛。",
+      "revised": "One, two, three, four, five, six, six, 六, six candles, 六支蠟燭。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 8,
+      "start": 37.0,
+      "end": 39.43,
+      "original": "七只小鸡。",
+      "revised": "七隻小雞。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 12,
+      "start": 50.67,
+      "end": 52.73,
+      "original": "八只乌龟。",
+      "revised": "八隻烏龜。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 16,
+      "start": 66.05,
+      "end": 67.39,
+      "original": "九只青蛙。",
+      "revised": "九隻青蛙。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 19,
+      "start": 80.78,
+      "end": 82.82,
+      "original": "十只蜜蜂。",
+      "revised": "十隻蜜蜂。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 21,
+      "start": 85.24,
+      "end": 88.94,
+      "original": "一到十,小朋友都学会了耶。",
+      "revised": "一到十,小朋友都學會了耶。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 22,
+      "start": 88.94,
+      "end": 94.95,
+      "original": "现在,让我来问问我的好朋友,看看他们几岁咯。",
+      "revised": "現在,讓我來問問我的好朋友,看看他們幾歲咯。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 24,
+      "start": 98.89,
+      "end": 99.92,
+      "original": "你几岁了?",
+      "revised": "你幾歲了?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 26,
+      "start": 102.82,
+      "end": 103.62,
+      "original": "我六岁。",
+      "revised": "我六歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 28,
+      "start": 107.17,
+      "end": 107.89,
+      "original": "你几岁了呀?",
+      "revised": "你幾歲了呀?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 30,
+      "start": 110.76,
+      "end": 111.68,
+      "original": "我五岁。",
+      "revised": "我五歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 32,
+      "start": 114.76,
+      "end": 115.36,
+      "original": "你几岁?",
+      "revised": "你幾歲?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 34,
+      "start": 117.89,
+      "end": 118.81,
+      "original": "我十岁。",
+      "revised": "我十歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 36,
+      "start": 121.51,
+      "end": 122.35,
+      "original": "你几岁?",
+      "revised": "你幾歲?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 38,
+      "start": 124.43,
+      "end": 125.61,
+      "original": "我九岁。",
+      "revised": "我九歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 40,
+      "start": 128.61,
+      "end": 129.43,
+      "original": "你几岁啦?",
+      "revised": "你幾歲啦?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 42,
+      "start": 132.08,
+      "end": 133.57,
+      "original": "我七岁。",
+      "revised": "我七歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 43,
+      "start": 133.57,
+      "end": 136.87,
+      "original": "小乌龟,how old are you?",
+      "revised": "小烏龜,how old are you?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 44,
+      "start": 137.11,
+      "end": 137.95,
+      "original": "你几岁了?",
+      "revised": "你幾歲了?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 46,
+      "start": 140.73,
+      "end": 142.68,
+      "original": "我八岁。",
+      "revised": "我八歲。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 48,
+      "start": 145.45,
+      "end": 149.67,
+      "original": "小朋友,现在我们一起来学一首生日快乐的歌吧!",
+      "revised": "小朋友,現在我們一起來學一首生日快樂的歌吧!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-13",
+      "cue": 49,
+      "start": 149.67,
+      "end": 150.01,
+      "original": "生日快乐!",
+      "revised": "生日快樂!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 1,
+      "start": 1.92,
+      "end": 11.03,
+      "original": "小朋友,好开心又要学英文字母咯!",
+      "revised": "小朋友,好開心又要學英文字母咯!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 2,
+      "start": 11.56,
+      "end": 14.22,
+      "original": "现在我们一起大声开口说哦!",
+      "revised": "現在我們一起大聲開口說哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 3,
+      "start": 56.83,
+      "end": 60.57,
+      "original": "哇!小朋友,你知道吗?",
+      "revised": "哇!小朋友,你知道嗎?",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 4,
+      "start": 60.97,
+      "end": 64.01,
+      "original": "二十六个英文大写和小写的字幕",
+      "revised": "二十六個英文大寫和小寫的字幕",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 5,
+      "start": 64.01,
+      "end": 66.05,
+      "original": "我们都已经学完了耶",
+      "revised": "我們都已經學完了耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 7,
+      "start": 67.64,
+      "end": 69.05,
+      "original": "赶快给自己拍拍手",
+      "revised": "趕快給自己拍拍手",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 8,
+      "start": 69.05,
+      "end": 72.19,
+      "original": "现在我们赶快来听听",
+      "revised": "現在我們趕快來聽聽",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 13,
+      "start": 84.35,
+      "end": 88.51,
+      "original": "我要去动物园找斑马比赛溜溜球了",
+      "revised": "我要去動物園找斑馬比賽溜溜球了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 16,
+      "start": 92.41,
+      "end": 96.21,
+      "original": "我是斑马,看我的斧头弓",
+      "revised": "我是斑馬,看我的斧頭弓",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 17,
+      "start": 96.21,
+      "end": 107.47,
+      "original": "我是小狐狸,你好强壮哦",
+      "revised": "我是小狐狸,你好強壯哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 18,
+      "start": 107.47,
+      "end": 119.36,
+      "original": "我终于找到你了,我们来比赛溜溜球吧",
+      "revised": "我終於找到你了,我們來比賽溜溜球吧",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 22,
+      "start": 128.75,
+      "end": 131.13,
+      "original": "那只斑马超会玩溜溜球的",
+      "revised": "那只斑馬超會玩溜溜球的",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 23,
+      "start": 131.13,
+      "end": 133.21,
+      "original": "我又要逃云啦",
+      "revised": "我又要逃雲啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 25,
+      "start": 135.51,
+      "end": 137.82,
+      "original": "第七课已经学完了",
+      "revised": "第七課已經學完了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 26,
+      "start": 137.82,
+      "end": 139.96,
+      "original": "你有没有很开心呢",
+      "revised": "你有沒有很開心呢",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 27,
+      "start": 139.96,
+      "end": 142.67,
+      "original": "Ginny他们带着金丝花蜜",
+      "revised": "Ginny他們帶著金絲花蜜",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 28,
+      "start": 142.67,
+      "end": 145.19,
+      "original": "要去看爷爷还有奶奶哦",
+      "revised": "要去看爺爺還有奶奶哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-15",
+      "cue": 29,
+      "start": 145.19,
+      "end": 147.13,
+      "original": "我们下一课见咯",
+      "revised": "我們下一課見咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-16",
+      "cue": 1,
+      "start": 1.95,
+      "end": 5.08,
+      "original": "Unit 8, Review, 复习",
+      "revised": "Unit 8, Review, 復習",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-16",
+      "cue": 7,
+      "start": 20.46,
+      "end": 21.13,
+      "original": "我们的美语都进步了哦。",
+      "revised": "我們的美語都進步了哦。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-16",
+      "cue": 8,
+      "start": 21.13,
+      "end": 27.71,
+      "original": "Hey, 我们来告诉小朋友我们学了哪些美语好不好啊。",
+      "revised": "Hey, 我們來告訴小朋友我們學了哪些美語好不好啊。",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-16",
+      "cue": 36,
+      "start": 82.82,
+      "end": 83.7,
+      "original": "我们好棒哦!",
+      "revised": "我們好棒哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-16",
+      "cue": 37,
+      "start": 85.7,
+      "end": 86.5,
+      "original": "我们还会唱早安歌哦!",
+      "revised": "我們還會唱早安歌哦!",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 2,
+      "start": 3.74,
+      "end": 10.71,
+      "original": "我和胖胖正在放字母风筝",
+      "revised": "我和胖胖正在放字母風箏",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 3,
+      "start": 10.71,
+      "end": 14.58,
+      "original": "只要我们大声念出所有的字母",
+      "revised": "只要我們大聲念出所有的字母",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 4,
+      "start": 14.58,
+      "end": 17.85,
+      "original": "风筝就会飞得又高又远哦",
+      "revised": "風箏就會飛得又高又遠哦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 5,
+      "start": 17.85,
+      "end": 21.94,
+      "original": "风筝快要掉下来了",
+      "revised": "風箏快要掉下來了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 6,
+      "start": 21.94,
+      "end": 25.38,
+      "original": "小朋友 赶快帮忙念字母啦",
+      "revised": "小朋友 趕快幫忙念字母啦",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 9,
+      "start": 50.42,
+      "end": 53.92,
+      "original": "耶 风筝飞上去了",
+      "revised": "耶 風箏飛上去了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 10,
+      "start": 53.92,
+      "end": 60.12,
+      "original": "小朋友 这本书都已经学完了耶",
+      "revised": "小朋友 這本書都已經學完了耶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 11,
+      "start": 60.12,
+      "end": 62.28,
+      "original": "我们都进步了",
+      "revised": "我們都進步了",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 12,
+      "start": 62.28,
+      "end": 68.37,
+      "original": "小朋友 希望你们的梅雨也进步很多",
+      "revised": "小朋友 希望你們的梅雨也進步很多",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 13,
+      "start": 68.37,
+      "end": 72.13,
+      "original": "而且呢 都是会关心别人的好宝宝",
+      "revised": "而且呢 都是會關心別人的好寶寶",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 14,
+      "start": 72.13,
+      "end": 76.13,
+      "original": "我们的百变飞行船又要起飞咯",
+      "revised": "我們的百變飛行船又要起飛咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 15,
+      "start": 76.13,
+      "end": 79.77,
+      "original": "现在我们要赶快去找爷爷还有奶奶咯",
+      "revised": "現在我們要趕快去找爺爺還有奶奶咯",
+      "kind": "traditional conversion"
+    },
+    {
+      "track": "2-B-18",
+      "cue": 16,
+      "start": 79.77,
+      "end": 81.85,
+      "original": "我们下一本书再见咯",
+      "revised": "我們下一本書再見咯",
+      "kind": "traditional conversion"
+    }
+  ],
+  "uncertain": [
+    {
+      "track": "2-A-3",
+      "start": 125.37,
+      "text": "Ginny,Ginny,Bluie,Cluie,Telephone"
+    },
+    {
+      "track": "2-A-8",
+      "start": 80.98,
+      "text": "好像我也有"
+    },
+    {
+      "track": "2-A-13",
+      "start": 43.42,
+      "text": "我們大豬羞羞餅乾"
+    },
+    {
+      "track": "2-A-13",
+      "start": 98.85,
+      "text": "圓的 長的 棒的"
+    },
+    {
+      "track": "2-B-1",
+      "start": 108.28,
+      "text": "GINNY COOLY COOLY FREEZE"
+    }
+  ],
+  "emptyTracks": [
+    "2-A-4",
+    "2-A-6",
+    "2-A-11",
+    "2-A-16",
+    "2-A-19",
+    "2-A-21",
+    "2-B-4",
+    "2-B-9",
+    "2-B-14"
+  ],
+  "v163Changes": [
+    {
+      "track": "2-A-1",
+      "cue": 1,
+      "start": 0.03,
+      "end": 1.61,
+      "original": "Noo, here we go!",
+      "revised": "New Here We Go!",
+      "kind": "語境校對，尚未聽核"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 3,
+      "start": 3.87,
+      "end": 6.88,
+      "original": "Hello, genie.",
+      "revised": "Hello, Ginny.",
+      "kind": "語境校對，尚未聽核"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 14,
+      "start": 38.29,
+      "end": 40.06,
+      "original": "Hello, I'm Pong Pong.",
+      "revised": "Hello, I'm PonPon.",
+      "kind": "語境校對，尚未聽核"
+    },
+    {
+      "track": "2-A-1",
+      "cue": 19,
+      "start": 52.7,
+      "end": 57.14,
+      "original": "我最喜歡吃些好玩的事情,我最會想辦法咯。",
+      "revised": "我最喜歡做些好玩的事情,我最會想辦法咯。",
+      "kind": "語境校對，尚未聽核"
+    },
+    {
+      "track": "2-A-3",
+      "cue": 46,
+      "start": 130.65,
+      "end": 135.08,
+      "original": "Ginny騙出兩只電話誒",
+      "revised": "Ginny 變出兩支電話耶",
+      "kind": "語境校對，尚未聽核"
+    }
+  ],
+  "v163ImageReview": {
+    "reviewed": 62,
+    "replaced": [
+      "u1-08",
+      "u2-06"
+    ],
+    "remaining": "親屬外觀、人物道具細節、早期放大圖與原音聽核尚待確認。"
+  }
+}
