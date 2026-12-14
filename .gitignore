@@ -1,0 +1,6 @@
+voice147/models/
+voice147/runtime/
+voice147/*.py
+voice147/*.ps1
+*.part
+__pycache__/
