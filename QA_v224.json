@@ -1,0 +1,215 @@
+{
+  "rows": [
+    {
+      "unit": "1-1",
+      "scenes": 11,
+      "cues": 0,
+      "duration": 232.798,
+      "audio": "audio/book1/A/03.mp3"
+    },
+    {
+      "unit": "1-2",
+      "scenes": 10,
+      "cues": 0,
+      "duration": 194.617,
+      "audio": "audio/book1/A/08.mp3"
+    },
+    {
+      "unit": "1-3",
+      "scenes": 11,
+      "cues": 0,
+      "duration": 217.187,
+      "audio": "audio/book1/A/13.mp3"
+    },
+    {
+      "unit": "1-4",
+      "scenes": 13,
+      "cues": 0,
+      "duration": 211.219,
+      "audio": "audio/book1/A/18.mp3"
+    },
+    {
+      "unit": "1-5",
+      "scenes": 13,
+      "cues": 0,
+      "duration": 251.25,
+      "audio": "audio/book1/B/01.mp3"
+    },
+    {
+      "unit": "1-6",
+      "scenes": 11,
+      "cues": 0,
+      "duration": 190.655,
+      "audio": "audio/book1/B/06.mp3"
+    },
+    {
+      "unit": "1-7",
+      "scenes": 8,
+      "cues": 0,
+      "duration": 187.997,
+      "audio": "audio/book1/B/11.mp3"
+    },
+    {
+      "unit": "2-1",
+      "scenes": 9,
+      "cues": 60,
+      "duration": 206.162375,
+      "audio": "audio/book2/A/03.mp3"
+    },
+    {
+      "unit": "2-2",
+      "scenes": 9,
+      "cues": 51,
+      "duration": 175.148,
+      "audio": "audio/book2/A/08.mp3"
+    },
+    {
+      "unit": "2-3",
+      "scenes": 9,
+      "cues": 65,
+      "duration": 186.09425,
+      "audio": "audio/book2/A/13.mp3"
+    },
+    {
+      "unit": "2-4",
+      "scenes": 8,
+      "cues": 46,
+      "duration": 147.365375,
+      "audio": "audio/book2/A/18.mp3"
+    },
+    {
+      "unit": "2-5",
+      "scenes": 9,
+      "cues": 46,
+      "duration": 151.1705,
+      "audio": "audio/book2/B/01.mp3"
+    },
+    {
+      "unit": "2-6",
+      "scenes": 8,
+      "cues": 40,
+      "duration": 142.30925,
+      "audio": "audio/book2/B/06.mp3"
+    },
+    {
+      "unit": "2-7",
+      "scenes": 10,
+      "cues": 37,
+      "duration": 155.3405,
+      "audio": "audio/book2/B/11.mp3"
+    },
+    {
+      "unit": "3-1",
+      "scenes": 10,
+      "cues": 87,
+      "duration": 293.3675,
+      "audio": "audio/book3/A/03.mp3"
+    },
+    {
+      "unit": "3-2",
+      "scenes": 11,
+      "cues": 84,
+      "duration": 251.042,
+      "audio": "audio/book3/A/08.mp3"
+    },
+    {
+      "unit": "3-3",
+      "scenes": 11,
+      "cues": 54,
+      "duration": 251.7978125,
+      "audio": "audio/book3/A/13.mp3"
+    },
+    {
+      "unit": "3-4",
+      "scenes": 12,
+      "cues": 83,
+      "duration": 255.368375,
+      "audio": "audio/book3/A/18.mp3"
+    },
+    {
+      "unit": "3-5",
+      "scenes": 9,
+      "cues": 48,
+      "duration": 190.994,
+      "audio": "audio/book3/B/01.mp3"
+    },
+    {
+      "unit": "3-6",
+      "scenes": 9,
+      "cues": 57,
+      "duration": 208.0128125,
+      "audio": "audio/book3/B/06.mp3"
+    },
+    {
+      "unit": "3-7",
+      "scenes": 9,
+      "cues": 38,
+      "duration": 143.873,
+      "audio": "audio/book3/B/11.mp3"
+    },
+    {
+      "unit": "4-1",
+      "scenes": 12,
+      "cues": 78,
+      "duration": 249.426125,
+      "audio": "audio/book4/A/03.mp3"
+    },
+    {
+      "unit": "4-2",
+      "scenes": 11,
+      "cues": 56,
+      "duration": 200.689,
+      "audio": "audio/book4/A/08.mp3"
+    },
+    {
+      "unit": "4-3",
+      "scenes": 11,
+      "cues": 65,
+      "duration": 197.639938,
+      "audio": "audio/book4/A/13.mp3"
+    },
+    {
+      "unit": "4-4",
+      "scenes": 10,
+      "cues": 51,
+      "duration": 198.135125,
+      "audio": "audio/book4/A/18.mp3"
+    },
+    {
+      "unit": "4-5",
+      "scenes": 10,
+      "cues": 58,
+      "duration": 174.183688,
+      "audio": "audio/book4/B/01.mp3"
+    },
+    {
+      "unit": "4-6",
+      "scenes": 12,
+      "cues": 57,
+      "duration": 175.278313,
+      "audio": "audio/book4/B/06.mp3"
+    },
+    {
+      "unit": "4-7",
+      "scenes": 11,
+      "cues": 55,
+      "duration": 184.191688,
+      "audio": "audio/book4/B/11.mp3"
+    }
+  ],
+  "issues": [],
+  "version": "2.24",
+  "audio_tracks": 160,
+  "story_scenes_decoded": 287,
+  "all_28_audio_duration_match": true,
+  "registered_book2_to_4": 21,
+  "simulated_dom_story_tests_passed": 28,
+  "offline_asset_hashes_match": 1628,
+  "deployment_hashes_match_locally": 329,
+  "browser_desktop": "not tested: connection refused/local-file policy",
+  "browser_mobile": "not tested",
+  "real_audio_playback": "not tested",
+  "pwa_offline_actual": "not tested",
+  "deployed_github_pages": "not tested",
+  "listening_verification": "pending"
+}
