@@ -1,0 +1,32 @@
+1
+00:00:04,130 --> 00:00:10,190
+I open my book, I see cherries I like cherries, I like cherries
+
+2
+00:00:10,190 --> 00:00:20,800
+Close my book, I eat cherries I like cherries, I like cherries
+
+3
+00:00:20,800 --> 00:00:30,600
+I open my book, I see mangoes I like mangoes, I like mangoes
+
+4
+00:00:30,600 --> 00:00:44,180
+Close my book, I eat mangoes I like mangoes, I like mangoes
+
+5
+00:00:44,180 --> 00:00:47,140
+I open my book, I see kiwis.
+
+6
+00:00:47,290 --> 00:00:50,620
+I like kiwis, I like kiwis.
+
+7
+00:00:50,720 --> 00:00:57,250
+Close my book, I eat kiwis.
+
+8
+00:00:57,440 --> 00:01:00,780
+I like kiwis, I like kiwis.
+

@@ -1,0 +1,118 @@
+{
+  "title": "Fast Food",
+  "audioPath": "audio/book4/B/06.mp3",
+  "source": "B06 SRT and audio metadata; not listening verified",
+  "status": "12 scenes registered; listening pending",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 17.3,
+      "title": "抵達美國遊樂園",
+      "image": "storyboards112/book4/u6-01.webp",
+      "summary": "抵達美國遊樂園",
+      "english": ""
+    },
+    {
+      "scene": 2,
+      "start": 17.3,
+      "end": 32.29,
+      "title": "收集票根",
+      "image": "storyboards112/book4/u6-02.webp",
+      "summary": "收集票根",
+      "english": ""
+    },
+    {
+      "scene": 3,
+      "start": 32.29,
+      "end": 56.17,
+      "title": "又累又餓",
+      "image": "storyboards112/book4/u6-03.webp",
+      "summary": "又累又餓",
+      "english": ""
+    },
+    {
+      "scene": 4,
+      "start": 56.17,
+      "end": 69.8,
+      "title": "Pinky 主動買午餐",
+      "image": "storyboards112/book4/u6-04.webp",
+      "summary": "Pinky 主動買午餐",
+      "english": ""
+    },
+    {
+      "scene": 5,
+      "start": 69.8,
+      "end": 89.13,
+      "title": "檢查速食",
+      "image": "storyboards112/book4/u6-05.webp",
+      "summary": "檢查速食",
+      "english": ""
+    },
+    {
+      "scene": 6,
+      "start": 89.13,
+      "end": 100.38,
+      "title": "Pinky 偷吃",
+      "image": "storyboards112/book4/u6-06.webp",
+      "summary": "Pinky 偷吃",
+      "english": ""
+    },
+    {
+      "scene": 7,
+      "start": 100.38,
+      "end": 113.81,
+      "title": "披薩送來",
+      "image": "storyboards112/book4/u6-07.webp",
+      "summary": "披薩送來",
+      "english": ""
+    },
+    {
+      "scene": 8,
+      "start": 113.81,
+      "end": 125.41,
+      "title": "Pinky 回來",
+      "image": "storyboards112/book4/u6-08.webp",
+      "summary": "Pinky 回來",
+      "english": ""
+    },
+    {
+      "scene": 9,
+      "start": 125.41,
+      "end": 135.07,
+      "title": "朋友點餐",
+      "image": "storyboards112/book4/u6-09.webp",
+      "summary": "朋友點餐",
+      "english": ""
+    },
+    {
+      "scene": 10,
+      "start": 135.07,
+      "end": 146.31,
+      "title": "發現食物被吃",
+      "image": "storyboards112/book4/u6-10.webp",
+      "summary": "發現食物被吃",
+      "english": ""
+    },
+    {
+      "scene": 11,
+      "start": 146.31,
+      "end": 157.96,
+      "title": "發現 Pinky 偷吃",
+      "image": "storyboards112/book4/u6-11.webp",
+      "summary": "發現 Pinky 偷吃",
+      "english": ""
+    },
+    {
+      "scene": 12,
+      "start": 157.96,
+      "end": 175.278313,
+      "title": "速食歌謠",
+      "image": "storyboards112/book4/u6-12.webp",
+      "summary": "速食歌謠",
+      "english": ""
+    }
+  ],
+  "duration": 175.278313,
+  "timing": "draft"
+}

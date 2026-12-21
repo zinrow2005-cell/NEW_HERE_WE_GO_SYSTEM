@@ -1,0 +1,105 @@
+{
+  "title": "It's Stormy",
+  "source": "Book 4 A03 原始 SRT；第1–12幕四格素材高畫質重繪。第6幕含睡眠符號。非課本原圖，未逐句聽核。",
+  "timing": "draft",
+  "duration": 249.426125,
+  "audioPath": "audio/book4/A/03.mp3",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 28.21,
+      "title": "環遊世界",
+      "summary": "五位朋友出發探望親朋好友，收集七種紀念品。",
+      "english": "",
+      "image": "storyboards112/book4/u1-01.webp"
+    },
+    {
+      "start": 28.21,
+      "end": 46.74,
+      "title": "英國古堡",
+      "summary": "第一站來到英吉利叔叔家。",
+      "english": "",
+      "image": "storyboards112/book4/u1-02.webp"
+    },
+    {
+      "start": 46.74,
+      "end": 63.04,
+      "title": "暴風雨",
+      "summary": "想參觀古堡和武士，卻遇到雷雨。",
+      "english": "It's stormy!",
+      "image": "storyboards112/book4/u1-03.webp"
+    },
+    {
+      "start": 63.04,
+      "end": 85.29,
+      "title": "收集雷聲",
+      "summary": "Ginny 用魔法收集雷聲當紀念品。",
+      "english": "Get the thunder!",
+      "image": "storyboards112/book4/u1-04.webp"
+    },
+    {
+      "start": 85.29,
+      "end": 106.77,
+      "title": "今天的天氣",
+      "summary": "Didi 和 Pinky 討論雷雨天。",
+      "english": "How's the weather, Didi?",
+      "image": "storyboards112/book4/u1-05.webp"
+    },
+    {
+      "start": 106.77,
+      "end": 125.06,
+      "title": "睡上一整天",
+      "summary": "Pinky 說雷雨天可以睡整天。",
+      "english": "Then I could sleep all day.",
+      "image": "storyboards112/book4/u1-06.webp"
+    },
+    {
+      "start": 125.06,
+      "end": 143.29,
+      "title": "喜歡晴天",
+      "summary": "Minnie 喜歡晴天的戶外活動。",
+      "english": "I like sunny days.",
+      "image": "storyboards112/book4/u1-07.webp"
+    },
+    {
+      "start": 143.29,
+      "end": 161.8,
+      "title": "喜歡風天",
+      "summary": "Ginny 喜歡風吹動頭髮。",
+      "english": "I like windy days.",
+      "image": "storyboards112/book4/u1-08.webp"
+    },
+    {
+      "start": 161.8,
+      "end": 177.25,
+      "title": "叫醒 PonPon",
+      "summary": "朋友們請 PonPon 起床。",
+      "english": "Get up!",
+      "image": "storyboards112/book4/u1-09.webp"
+    },
+    {
+      "start": 177.25,
+      "end": 202.83,
+      "title": "假裝睡著",
+      "summary": "PonPon 說雷雨天要睡覺，後來承認是開玩笑。",
+      "english": "Good night.",
+      "image": "storyboards112/book4/u1-10.webp"
+    },
+    {
+      "start": 202.83,
+      "end": 223.04,
+      "title": "勇敢的 PonPon",
+      "summary": "有朋友陪伴，PonPon 不再害怕雷聲。",
+      "english": "Not anymore.",
+      "image": "storyboards112/book4/u1-11.webp"
+    },
+    {
+      "start": 223.04,
+      "end": 249.426125,
+      "title": "天氣歌謠",
+      "summary": "Ginny 準備教大家天氣 Chant。",
+      "english": "",
+      "image": "storyboards112/book4/u1-12.webp"
+    }
+  ]
+}

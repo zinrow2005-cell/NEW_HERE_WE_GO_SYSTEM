@@ -1,0 +1,98 @@
+[
+  {
+    "scene": 5,
+    "start": 68.54,
+    "end": 77.69,
+    "title": "哈哈鏡",
+    "artDirection": "五位主角發現華麗哈哈鏡，保持角色原貌，鏡中可見變形示意。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 6,
+    "start": 77.69,
+    "end": 94.58,
+    "title": "大眼睛",
+    "artDirection": "Minnie 正常站在鏡前，倒影有兩個誇張的大眼睛。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 7,
+    "start": 94.58,
+    "end": 119.61,
+    "title": "變形的嘴巴",
+    "artDirection": "Minnie 在鏡前，倒影示意小嘴與歪嘴；不要畫成真實身體變形。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 8,
+    "start": 119.61,
+    "end": 153.62,
+    "title": "變形的耳朵",
+    "artDirection": "用三面相鄰的鏡子表現大耳、小耳、無耳；本體維持原樣。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 9,
+    "start": 153.62,
+    "end": 172.47,
+    "title": "小丑造型",
+    "artDirection": "朋友向 Ginny 和 Minnie 展示小丑造型並邀 Pinky 過來；未確認是誰，不新增具名人物。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 10,
+    "start": 172.47,
+    "end": 214.7,
+    "title": "Pinky 照鏡子",
+    "artDirection": "Pinky 站在哈哈鏡前；03:13.02–03:34.70 轉錄缺漏，不指定變形細節。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 11,
+    "start": 214.7,
+    "end": 237.72,
+    "title": "安慰 Pinky",
+    "artDirection": "朋友安慰 Pinky，Pinky 漸漸恢復開心；不依不清楚的字句新增劇情。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  },
+  {
+    "scene": 12,
+    "start": 237.72,
+    "end": 255.368375,
+    "title": "五官韻文",
+    "artDirection": "五位朋友指向自己的眼、耳、鼻、嘴，邀請孩子跟做；不畫未取得的韻文歌詞。",
+    "size": [
+      768,
+      512
+    ],
+    "status": "待繪"
+  }
+]

@@ -1,0 +1,48 @@
+1
+00:00:51,750 --> 00:01:06,670
+Show me, show me yellow.
+
+2
+00:01:07,230 --> 00:01:10,350
+This is yellow, this is yellow.
+
+3
+00:01:10,650 --> 00:01:20,380
+This is, show me blue.
+
+4
+00:01:21,540 --> 00:01:48,730
+Blue, the blue color.
+
+5
+00:02:09,000 --> 00:02:16,540
+Show me red, red, also red.
+
+6
+00:02:19,980 --> 00:02:23,810
+Green, show me green.
+
+7
+00:02:24,220 --> 00:02:33,050
+This is green, green everywhere.
+
+8
+00:02:34,470 --> 00:02:37,600
+Show me yellow, show me yellow.
+
+9
+00:02:37,600 --> 00:02:41,260
+This is yellow, this is yellow.
+
+10
+00:02:41,970 --> 00:02:43,580
+This is also yellow.
+
+11
+00:02:48,170 --> 00:02:51,260
+Show me blue.
+
+12
+00:02:52,540 --> 00:02:57,250
+Blue, also blue.
+

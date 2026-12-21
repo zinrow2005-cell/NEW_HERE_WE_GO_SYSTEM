@@ -1,0 +1,109 @@
+{
+  "title": "I Want a Fork, Please.",
+  "audioPath": "audio/book4/B/11.mp3",
+  "source": "B11 SRT and audio metadata; not listening verified",
+  "status": "11 scenes registered; listening pending",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 32.65,
+      "title": "前往櫻花姐姐家",
+      "image": "storyboards112/book4/u7-01.webp",
+      "summary": "前往櫻花姐姐家",
+      "english": ""
+    },
+    {
+      "scene": 2,
+      "start": 32.65,
+      "end": 65.88,
+      "title": "櫻花姐姐歡迎朋友",
+      "image": "storyboards112/book4/u7-02.webp",
+      "summary": "櫻花姐姐歡迎朋友",
+      "english": ""
+    },
+    {
+      "scene": 3,
+      "start": 65.88,
+      "end": 79.51,
+      "title": "擺放盤子",
+      "image": "storyboards112/book4/u7-03.webp",
+      "summary": "擺放盤子",
+      "english": ""
+    },
+    {
+      "scene": 4,
+      "start": 79.51,
+      "end": 87.21,
+      "title": "傳遞餐碗",
+      "image": "storyboards112/book4/u7-04.webp",
+      "summary": "傳遞餐碗",
+      "english": ""
+    },
+    {
+      "scene": 5,
+      "start": 87.21,
+      "end": 99.91,
+      "title": "擺放筷子",
+      "image": "storyboards112/book4/u7-05.webp",
+      "summary": "擺放筷子",
+      "english": ""
+    },
+    {
+      "scene": 6,
+      "start": 99.91,
+      "end": 120.15,
+      "title": "PonPon 夾不起青豆",
+      "image": "storyboards112/book4/u7-06.webp",
+      "summary": "PonPon 夾不起青豆",
+      "english": ""
+    },
+    {
+      "scene": 7,
+      "start": 120.15,
+      "end": 136.35,
+      "title": "Ginny 變出叉子",
+      "image": "storyboards112/book4/u7-07.webp",
+      "summary": "Ginny 變出叉子",
+      "english": ""
+    },
+    {
+      "scene": 8,
+      "start": 136.35,
+      "end": 148.92,
+      "title": "Pinky 熟練使用筷子",
+      "image": "storyboards112/book4/u7-08.webp",
+      "summary": "Pinky 熟練使用筷子",
+      "english": ""
+    },
+    {
+      "scene": 9,
+      "start": 148.92,
+      "end": 162.53,
+      "title": "烤魚上桌",
+      "image": "storyboards112/book4/u7-09.webp",
+      "summary": "烤魚上桌",
+      "english": ""
+    },
+    {
+      "scene": 10,
+      "start": 162.53,
+      "end": 171.69,
+      "title": "日本餐具紀念品",
+      "image": "storyboards112/book4/u7-10.webp",
+      "summary": "日本餐具紀念品",
+      "english": ""
+    },
+    {
+      "scene": 11,
+      "start": 171.69,
+      "end": 184.191688,
+      "title": "餐具歌謠",
+      "image": "storyboards112/book4/u7-11.webp",
+      "summary": "餐具歌謠",
+      "english": ""
+    }
+  ],
+  "duration": 184.191688,
+  "timing": "draft"
+}

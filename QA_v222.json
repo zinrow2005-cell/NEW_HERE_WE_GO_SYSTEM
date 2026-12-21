@@ -1,0 +1,232 @@
+{
+  "assets": 1622,
+  "mismatches": [],
+  "syntax": "pass",
+  "browser": "not tested",
+  "story_audit": [
+    {
+      "unit": "1-1",
+      "scenes": 11,
+      "intro": 10.734,
+      "duration": 232.79825,
+      "end": 232.798,
+      "gaps": []
+    },
+    {
+      "unit": "1-2",
+      "scenes": 10,
+      "intro": 4.01,
+      "duration": 194.616688,
+      "end": 194.617,
+      "gaps": []
+    },
+    {
+      "unit": "1-3",
+      "scenes": 11,
+      "intro": 10.218,
+      "duration": 217.186813,
+      "end": 217.187,
+      "gaps": []
+    },
+    {
+      "unit": "1-4",
+      "scenes": 13,
+      "intro": 4.33,
+      "duration": 211.2185,
+      "end": 211.219,
+      "gaps": []
+    },
+    {
+      "unit": "1-5",
+      "scenes": 13,
+      "intro": 9.726,
+      "duration": 251.2505,
+      "end": 251.25,
+      "gaps": []
+    },
+    {
+      "unit": "1-6",
+      "scenes": 11,
+      "intro": 10.822,
+      "duration": 190.655188,
+      "end": 190.655,
+      "gaps": []
+    },
+    {
+      "unit": "1-7",
+      "scenes": 8,
+      "intro": 0,
+      "duration": 187.996813,
+      "end": 187.997,
+      "gaps": []
+    },
+    {
+      "unit": "2-1",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 206.162375,
+      "end": 206.162375,
+      "gaps": []
+    },
+    {
+      "unit": "2-2",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 175.148,
+      "end": 175.148,
+      "gaps": []
+    },
+    {
+      "unit": "2-3",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 186.09425,
+      "end": 186.09425,
+      "gaps": []
+    },
+    {
+      "unit": "2-4",
+      "scenes": 8,
+      "intro": 0,
+      "duration": 147.365375,
+      "end": 147.365375,
+      "gaps": []
+    },
+    {
+      "unit": "2-5",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 151.1705,
+      "end": 151.1705,
+      "gaps": []
+    },
+    {
+      "unit": "2-6",
+      "scenes": 8,
+      "intro": 0,
+      "duration": 142.30925,
+      "end": 142.30925,
+      "gaps": []
+    },
+    {
+      "unit": "2-7",
+      "scenes": 10,
+      "intro": 0,
+      "duration": 155.3405,
+      "end": 155.3405,
+      "gaps": []
+    },
+    {
+      "unit": "3-1",
+      "scenes": 10,
+      "intro": 0,
+      "duration": 293.3675,
+      "end": 293.3675,
+      "gaps": []
+    },
+    {
+      "unit": "3-2",
+      "scenes": 11,
+      "intro": 0,
+      "duration": 251.042,
+      "end": 251.042,
+      "gaps": []
+    },
+    {
+      "unit": "3-3",
+      "scenes": 11,
+      "intro": 0,
+      "duration": 251.797813,
+      "end": 251.7978125,
+      "gaps": []
+    },
+    {
+      "unit": "3-4",
+      "scenes": 12,
+      "intro": 0,
+      "duration": 255.368375,
+      "end": 255.368375,
+      "gaps": []
+    },
+    {
+      "unit": "3-5",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 190.994,
+      "end": 190.994,
+      "gaps": []
+    },
+    {
+      "unit": "3-6",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 208.012813,
+      "end": 208.0128125,
+      "gaps": []
+    },
+    {
+      "unit": "3-7",
+      "scenes": 9,
+      "intro": 0,
+      "duration": 143.873,
+      "end": 143.873,
+      "gaps": []
+    },
+    {
+      "unit": "4-1",
+      "scenes": 12,
+      "intro": 0,
+      "duration": 249.426125,
+      "end": 249.426125,
+      "gaps": []
+    },
+    {
+      "unit": "4-2",
+      "scenes": 11,
+      "intro": 0,
+      "duration": 200.68925,
+      "end": 200.689,
+      "gaps": []
+    },
+    {
+      "unit": "4-3",
+      "scenes": 11,
+      "intro": 0,
+      "duration": 197.639938,
+      "end": 197.639938,
+      "gaps": []
+    },
+    {
+      "unit": "4-4",
+      "scenes": 10,
+      "intro": 0,
+      "duration": 198.135125,
+      "end": 198.135125,
+      "gaps": []
+    },
+    {
+      "unit": "4-5",
+      "scenes": 10,
+      "intro": 0,
+      "duration": 174.183688,
+      "end": 174.183688,
+      "gaps": []
+    },
+    {
+      "unit": "4-6",
+      "scenes": 12,
+      "intro": 0,
+      "duration": 175.278313,
+      "end": 175.278313,
+      "gaps": []
+    },
+    {
+      "unit": "4-7",
+      "scenes": 11,
+      "intro": 0,
+      "duration": 184.191688,
+      "end": 184.191688,
+      "gaps": []
+    }
+  ]
+}

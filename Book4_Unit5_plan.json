@@ -1,0 +1,79 @@
+{
+  "title": "A Race",
+  "audioPath": "audio/book4/B/01.mp3",
+  "source": "B01 SRT and audio metadata; not listening verified",
+  "status": "10 scenes registered; listening pending",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 34.1,
+      "title": "吉普車探索非洲",
+      "image": "storyboards112/book4/u5-01.webp"
+    },
+    {
+      "scene": 2,
+      "start": 34.1,
+      "end": 48.73,
+      "title": "遇見大猩猩",
+      "image": "storyboards112/book4/u5-02.webp"
+    },
+    {
+      "scene": 3,
+      "start": 48.73,
+      "end": 63.09,
+      "title": "邀請大猩猩搭車",
+      "image": "storyboards112/book4/u5-03.webp"
+    },
+    {
+      "scene": 4,
+      "start": 63.09,
+      "end": 82.31,
+      "title": "兩隻長頸鹿與兩隻鴕鳥",
+      "image": "storyboards112/book4/u5-04.webp"
+    },
+    {
+      "scene": 5,
+      "start": 82.31,
+      "end": 96.1,
+      "title": "Minnie 說出願望",
+      "image": "storyboards112/book4/u5-05.webp"
+    },
+    {
+      "scene": 6,
+      "start": 96.1,
+      "end": 105.44,
+      "title": "開始賽跑",
+      "image": "storyboards112/book4/u5-06.webp"
+    },
+    {
+      "scene": 7,
+      "start": 105.44,
+      "end": 130.32,
+      "title": "發現犀牛",
+      "image": "storyboards112/book4/u5-07.webp"
+    },
+    {
+      "scene": 8,
+      "start": 130.32,
+      "end": 144.64,
+      "title": "犀牛追趕",
+      "image": "storyboards112/book4/u5-08.webp"
+    },
+    {
+      "scene": 9,
+      "start": 144.64,
+      "end": 161.03,
+      "title": "Ginny 魔法救援",
+      "image": "storyboards112/book4/u5-09.webp"
+    },
+    {
+      "scene": 10,
+      "start": 161.03,
+      "end": 174.183688,
+      "title": "願望實現與歌謠",
+      "image": "storyboards112/book4/u5-10.webp"
+    }
+  ],
+  "duration": 174.183688
+}

@@ -1,0 +1,98 @@
+{
+  "title": "Take Off",
+  "audioPath": "audio/book4/A/13.mp3",
+  "duration": 197.639938,
+  "source": "A13 SRT，未逐句聽核",
+  "status": "all 11 scenes registered; audio listening pending",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 34.66,
+      "title": "巴黎許願池",
+      "summary": "五位朋友抵達巴黎，看到許願噴水池。",
+      "image": "storyboards112/book4/u3-01.webp"
+    },
+    {
+      "scene": 2,
+      "start": 34.66,
+      "end": 47.23,
+      "title": "街頭藝人",
+      "summary": "朋友欣賞巴黎街頭藝人表演。",
+      "image": "storyboards112/book4/u3-02.webp"
+    },
+    {
+      "scene": 3,
+      "start": 47.23,
+      "end": 54.72,
+      "title": "想玩水",
+      "summary": "想玩水",
+      "image": "storyboards112/book4/u3-03.webp"
+    },
+    {
+      "scene": 4,
+      "start": 54.72,
+      "end": 67.97,
+      "title": "脫掉外套",
+      "summary": "脫掉鞋襪、外套與帽子。",
+      "image": "storyboards112/book4/u3-04.webp"
+    },
+    {
+      "scene": 5,
+      "start": 67.97,
+      "end": 78.94,
+      "title": "Minnie 未收好物品",
+      "summary": "Minnie 沒有收好物品就去玩水。",
+      "image": "storyboards112/book4/u3-05.webp"
+    },
+    {
+      "scene": 6,
+      "start": 78.94,
+      "end": 104.96,
+      "title": "回家前尋找衣物",
+      "summary": "大家準備回家，發現地上有許多衣物。",
+      "image": "storyboards112/book4/u3-06.webp"
+    },
+    {
+      "scene": 7,
+      "start": 104.96,
+      "end": 109.62,
+      "title": "物品混在一起",
+      "summary": "物品混在一起",
+      "image": "storyboards112/book4/u3-07.webp"
+    },
+    {
+      "scene": 8,
+      "start": 109.62,
+      "end": 125.19,
+      "title": "這是誰的帽子",
+      "summary": "詢問帽子的主人。",
+      "image": "storyboards112/book4/u3-08.webp"
+    },
+    {
+      "scene": 9,
+      "start": 125.19,
+      "end": 146.23,
+      "title": "鞋襪與外套主人",
+      "summary": "鞋襪與外套主人",
+      "image": "storyboards112/book4/u3-09.webp"
+    },
+    {
+      "scene": 10,
+      "start": 146.23,
+      "end": 162.93,
+      "title": "找不到衣物",
+      "summary": "找不到衣物",
+      "image": "storyboards112/book4/u3-10.webp"
+    },
+    {
+      "scene": 11,
+      "start": 162.93,
+      "end": 197.639938,
+      "title": "光腳回家與歌謠",
+      "summary": "Minnie 光腳回家與歌謠",
+      "image": "storyboards112/book4/u3-11.webp"
+    }
+  ],
+  "remaining": []
+}

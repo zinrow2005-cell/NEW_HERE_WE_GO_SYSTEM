@@ -1,0 +1,32 @@
+1
+00:00:08,610 --> 00:00:11,550
+Seesaw, seesaw, up and down.
+
+2
+00:00:11,970 --> 00:00:15,700
+Hooray, hooray, it is fun.
+
+3
+00:00:16,850 --> 00:00:21,560
+Swing, swing, up and down.
+
+4
+00:00:21,960 --> 00:00:25,730
+Hooray, hooray, it is fun.
+
+5
+00:00:27,840 --> 00:00:33,510
+Seesaw, seesaw, up and down.
+
+6
+00:00:33,950 --> 00:00:37,640
+Hooray, hooray, it is fun.
+
+7
+00:00:40,050 --> 00:00:43,600
+Swing, swing, up and down.
+
+8
+00:00:43,600 --> 00:00:47,870
+Hooray, hooray, it is fun
+

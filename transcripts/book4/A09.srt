@@ -1,0 +1,16 @@
+1
+00:00:08,100 --> 00:00:13,520
+Put on, put on my dress, pretty, pretty, I am pretty.
+
+2
+00:00:17,770 --> 00:00:22,980
+Put on, put on, put on my t-shirt, cool, cool, I am cool.
+
+3
+00:00:28,270 --> 00:00:34,200
+Put on, put on my skirt, pretty, pretty, I am pretty.
+
+4
+00:00:36,040 --> 00:00:45,690
+Put on, put on, put on my pants, cool, cool, I am cool.
+

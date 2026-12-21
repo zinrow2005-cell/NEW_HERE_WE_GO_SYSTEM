@@ -1,0 +1,32 @@
+1
+00:00:02,720 --> 00:00:07,820
+My grandpa is in the car, in the car, in the car.
+
+2
+00:00:07,820 --> 00:00:14,090
+My grandpa is in the car, happy, happy.
+
+3
+00:00:14,090 --> 00:00:19,140
+My grandma is in the car, in the car, in the car.
+
+4
+00:00:19,140 --> 00:00:25,350
+My grandma is in the car, sleepy, sleepy.
+
+5
+00:00:25,350 --> 00:00:30,490
+My sister is in the car, in the car, in the car.
+
+6
+00:00:30,490 --> 00:00:36,730
+My sister is in the car, hungry, hungry.
+
+7
+00:00:36,730 --> 00:00:41,830
+My brother is in the car, in the car, in the car.
+
+8
+00:00:41,830 --> 00:00:47,070
+My brother is in the car, naughty, naughty.
+

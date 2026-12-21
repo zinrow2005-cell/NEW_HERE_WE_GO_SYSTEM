@@ -1,0 +1,36 @@
+1
+00:00:07,390 --> 00:00:10,390
+Touch my eyes, one, two, three.
+
+2
+00:00:10,690 --> 00:00:13,980
+Touch my nose, one, two, three.
+
+3
+00:00:14,430 --> 00:00:17,630
+Touch my mouth, one, two, three.
+
+4
+00:00:18,110 --> 00:00:21,250
+Touch my ears, one, two, three.
+
+5
+00:00:21,710 --> 00:00:25,050
+Eyes, nose, mouth, and ears.
+
+6
+00:00:27,670 --> 00:00:33,950
+Touch my eyes, one, two, three.
+
+7
+00:00:34,350 --> 00:00:37,620
+Touch my nose, one, two, three.
+
+8
+00:00:37,620 --> 00:00:41,220
+Touch my mouth, one, two, three.
+
+9
+00:00:41,500 --> 00:00:51,710
+Touch my ears. One, two, three. Eyes, nose, mouth, and ears.
+

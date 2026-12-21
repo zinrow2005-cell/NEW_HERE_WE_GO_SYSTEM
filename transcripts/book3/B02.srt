@@ -1,0 +1,16 @@
+1
+00:00:08,130 --> 00:00:19,460
+my pencils, take out my books, time for class, time for class, put away my pencils, put away
+
+2
+00:00:19,460 --> 00:00:30,410
+my books, time for a break, time for a break, take out my pencils, take out my books, time
+
+3
+00:00:30,410 --> 00:00:41,670
+for class, time for class, put away my pencils, put away my books, time for a break, time
+
+4
+00:00:41,670 --> 00:00:42,690
+for a break.
+

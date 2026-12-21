@@ -1,0 +1,79 @@
+{
+  "title": "Farm Animals",
+  "audioPath": "audio/book4/A/18.mp3",
+  "source": "A18 SRT and audio metadata; not listening verified",
+  "status": "10 scenes registered; listening pending",
+  "scenes": [
+    {
+      "scene": 1,
+      "start": 0,
+      "end": 29.21,
+      "title": "抵達義大利農場",
+      "image": "storyboards112/book4/u4-01.webp"
+    },
+    {
+      "scene": 2,
+      "start": 29.21,
+      "end": 51.59,
+      "title": "餵乳牛吃青草",
+      "image": "storyboards112/book4/u4-02.webp"
+    },
+    {
+      "scene": 3,
+      "start": 51.59,
+      "end": 72.25,
+      "title": "Pinky 撿雞蛋",
+      "image": "storyboards112/book4/u4-03.webp"
+    },
+    {
+      "scene": 4,
+      "start": 72.25,
+      "end": 95.79,
+      "title": "認識母雞",
+      "image": "storyboards112/book4/u4-04.webp"
+    },
+    {
+      "scene": 5,
+      "start": 95.79,
+      "end": 114.55,
+      "title": "認識綿羊",
+      "image": "storyboards112/book4/u4-05.webp"
+    },
+    {
+      "scene": 6,
+      "start": 114.55,
+      "end": 121.92,
+      "title": "餵小羊喝奶",
+      "image": "storyboards112/book4/u4-06.webp"
+    },
+    {
+      "scene": 7,
+      "start": 121.92,
+      "end": 138.34,
+      "title": "向小豬打招呼",
+      "image": "storyboards112/book4/u4-07.webp"
+    },
+    {
+      "scene": 8,
+      "start": 138.34,
+      "end": 154.62,
+      "title": "小豬與鬼臉",
+      "image": "storyboards112/book4/u4-08.webp"
+    },
+    {
+      "scene": 9,
+      "start": 154.62,
+      "end": 164.51,
+      "title": "小豬想親朋友",
+      "image": "storyboards112/book4/u4-09.webp"
+    },
+    {
+      "scene": 10,
+      "start": 164.51,
+      "end": 198.135125,
+      "title": "母豬呼喚小寶寶",
+      "image": "storyboards112/book4/u4-10.webp"
+    }
+  ],
+  "duration": 198.135125
+}

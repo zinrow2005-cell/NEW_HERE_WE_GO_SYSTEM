@@ -1,0 +1,4 @@
+1
+00:00:05,670 --> 00:01:20,220
+Today is a rainy day, today is a windy day, today is a stormy day.
+

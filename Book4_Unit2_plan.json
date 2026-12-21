@@ -1,0 +1,97 @@
+{
+  "title": "Pretty Clothes",
+  "source": "Book 4 A08 原始 SRT；11幕均使用獨立高畫質素材，未逐句聽核。第7幕為吊帶長褲，第10幕裝箱為情境示意。",
+  "timing": "draft",
+  "duration": 200.689,
+  "audioPath": "audio/book4/A/08.mp3",
+  "scenes": [
+    {
+      "start": 0,
+      "end": 14.47,
+      "title": "荷蘭風車",
+      "summary": "朋友來到荷蘭風車阿姨家。",
+      "english": "",
+      "image": "storyboards112/book4/u2-01.webp"
+    },
+    {
+      "start": 14.47,
+      "end": 42.41,
+      "title": "漂亮衣服",
+      "summary": "大家買了服裝和紀念品，Ginny 試穿衣服。",
+      "english": "",
+      "image": "storyboards112/book4/u2-02.webp"
+    },
+    {
+      "start": 42.41,
+      "end": 58.55,
+      "title": "試穿裙子",
+      "summary": "想試穿漂亮的裙子。",
+      "english": "",
+      "image": "storyboards112/book4/u2-03.webp"
+    },
+    {
+      "start": 58.55,
+      "end": 69.77,
+      "title": "洋裝與木鞋",
+      "summary": "試穿洋裝，選木鞋作紀念品。",
+      "english": "",
+      "image": "storyboards112/book4/u2-04.webp"
+    },
+    {
+      "start": 69.77,
+      "end": 82.38,
+      "title": "Ginny 的洋裝",
+      "summary": "Ginny 展示洋裝。",
+      "english": "Look at my dress.",
+      "image": "storyboards112/book4/u2-05.webp"
+    },
+    {
+      "start": 82.38,
+      "end": 95.55,
+      "title": "漂亮的裙子",
+      "summary": "朋友展示裙子。",
+      "english": "Look at my skirt, what do you think?",
+      "image": "storyboards112/book4/u2-06.webp"
+    },
+    {
+      "start": 95.55,
+      "end": 101.24,
+      "title": "試穿長褲",
+      "summary": "Minnie 試穿長褲。",
+      "english": "Let me put on the pants.",
+      "image": "storyboards112/book4/u2-07.webp"
+    },
+    {
+      "start": 101.24,
+      "end": 139.17,
+      "title": "Didi 想要衣服",
+      "summary": "Didi 向朋友索取衣服。",
+      "english": "Minnie, can I have your t-shirt and pants?",
+      "image": "storyboards112/book4/u2-08.webp"
+    },
+    {
+      "start": 139.17,
+      "end": 160.09,
+      "title": "為什麼要衣服",
+      "summary": "Didi 解釋有需要的小孩可以得到幫助。",
+      "english": "Why do you want these clothes?",
+      "image": "storyboards112/book4/u2-09.webp"
+    },
+    {
+      "start": 160.09,
+      "end": 176.58,
+      "title": "分享衣服",
+      "summary": "朋友決定把衣服拿給風車阿姨。",
+      "english": "Oh, I'm sorry.",
+      "image": "storyboards112/book4/u2-10.webp"
+    },
+    {
+      "start": 176.58,
+      "end": 200.689,
+      "title": "準備歌謠",
+      "summary": "Ginny 因分享衣服而開心，準備念歌謠。",
+      "english": "",
+      "image": "storyboards112/book4/u2-11.webp"
+    }
+  ]
+}

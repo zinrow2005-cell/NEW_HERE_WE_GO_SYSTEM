@@ -1,0 +1,640 @@
+{
+  "1": {
+    "title": "This Is My Family",
+    "source": "使用者提供 Book 3 A03 原音與 SRT；十幕均為依轉錄重繪的參考插畫，第5至8幕於 v1.83 重繪；第9至10幕於 v1.84 重繪並採近景裁切，無模糊背景延伸，部分旁觀角色未入鏡；人物親屬與百變車外觀為暫定設計，非課本原圖。時間碼與辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 293.3675,
+    "audioPath": "audio/book3/A/03.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 49.85,
+        "title": "探望爺爺奶奶",
+        "summary": "Ginny 想去玩具王國探望爺爺奶奶。",
+        "english": "This is my family.",
+        "image": "storyboards112/book3/u1-01.webp"
+      },
+      {
+        "start": 49.85,
+        "end": 67.74,
+        "title": "搭乘百變車",
+        "summary": "朋友乘百變車前往玩具王國。",
+        "english": "Grandpa and Grandma will be very happy.",
+        "image": "storyboards112/book3/u1-02.webp"
+      },
+      {
+        "start": 67.74,
+        "end": 85.97,
+        "title": "看見玩具王國",
+        "summary": "抵達入口，Ginny 提醒大家有機關。",
+        "english": "Wait!",
+        "image": "storyboards112/book3/u1-03.webp"
+      },
+      {
+        "start": 85.97,
+        "end": 100.82,
+        "title": "會移動的畫像板",
+        "summary": "畫像板移動並擋住去路。",
+        "english": "Look at those signs.",
+        "image": "storyboards112/book3/u1-04.webp"
+      },
+      {
+        "start": 100.82,
+        "end": 123.56,
+        "title": "弟弟的畫像",
+        "summary": "Ginny 認出會動眼睛的小男孩畫像是自己的弟弟，大家思考如何通過。",
+        "english": "He's my brother.",
+        "image": "storyboards112/book3/u1-05.webp"
+      },
+      {
+        "start": 123.56,
+        "end": 143.61,
+        "title": "解開第一關",
+        "summary": "弟弟喜歡玩具車；利用喇叭線索，畫像板移開。",
+        "english": "My brother likes toy cars.",
+        "image": "storyboards112/book3/u1-06.webp"
+      },
+      {
+        "start": 143.61,
+        "end": 185.04,
+        "title": "家人畫像",
+        "summary": "認出爺爺、奶奶、姐姐和弟弟。",
+        "english": "He's my grandpa.",
+        "image": "storyboards112/book3/u1-07.webp"
+      },
+      {
+        "start": 185.04,
+        "end": 231.68,
+        "title": "快樂家族",
+        "summary": "朋友想出快樂家族的線索，一起說三次。",
+        "english": "A happy family.",
+        "image": "storyboards112/book3/u1-08.webp"
+      },
+      {
+        "start": 231.68,
+        "end": 264.74,
+        "title": "最後一關",
+        "summary": "Ginny 認出姐姐，並送上一個大親親。",
+        "english": "She's my sister.",
+        "image": "storyboards112/book3/u1-09.webp"
+      },
+      {
+        "start": 264.74,
+        "end": 293.3675,
+        "title": "認識我的家人",
+        "summary": "故事結束，準備學習家庭主題韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u1-10.webp"
+      }
+    ],
+    "trackKey": "3-A-3"
+  },
+  "2": {
+    "title": "Toy Kingdom",
+    "source": "使用者提供 Book 3 A08 原音與 SRT；十一幕已配置依轉錄創作的參考插畫。第9、10幕於 v1.85 重繪；第11幕於 v1.86 重繪為完整3:2畫面，五位朋友與各自玩具清楚呈現。藍金星形機器人頭部仍與第3、8幕略有差異；第10幕為趣味互動示意，非已確認的錄音動作。人物及玩具造型非課本原圖，時間碼與辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 251.042,
+    "audioPath": "audio/book3/A/08.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 26.3,
+        "title": "玩具歡迎大家",
+        "summary": "大家抵達玩具王國，許多玩具出來歡迎。",
+        "english": "Toy Kingdom.",
+        "image": "storyboards112/book3/u2-01.webp"
+      },
+      {
+        "start": 26.3,
+        "end": 72.54,
+        "title": "好多玩具",
+        "summary": "大家看見洋娃娃、火車等玩具，並談到借用。",
+        "english": "So many toys!",
+        "image": "storyboards112/book3/u2-02.webp"
+      },
+      {
+        "start": 72.54,
+        "end": 122.44,
+        "title": "無敵機器人",
+        "summary": "Ginny 的巨大機器人出現。",
+        "english": "It's big.",
+        "image": "storyboards112/book3/u2-03.webp"
+      },
+      {
+        "start": 122.44,
+        "end": 135.52,
+        "title": "朋友的玩具",
+        "summary": "大家談論自己擁有的玩具。",
+        "english": "What do you have?",
+        "image": "storyboards112/book3/u2-04.webp"
+      },
+      {
+        "start": 135.52,
+        "end": 149.54,
+        "title": "胖胖的洋娃娃",
+        "summary": "胖胖介紹漂亮的洋娃娃。",
+        "english": "I have a doll.",
+        "image": "storyboards112/book3/u2-05.webp"
+      },
+      {
+        "start": 149.54,
+        "end": 159.17,
+        "title": "Didi 的火車",
+        "summary": "Didi 介紹玩具火車。",
+        "english": "I have a train.",
+        "image": "storyboards112/book3/u2-06.webp"
+      },
+      {
+        "start": 159.17,
+        "end": 176.58,
+        "title": "Minnie 的飛機",
+        "summary": "Minnie 介紹會飛的玩具飛機；其他玩具的歸屬在原轉錄中前後不一致，待聽核。",
+        "english": "",
+        "image": "storyboards112/book3/u2-07.webp"
+      },
+      {
+        "start": 176.58,
+        "end": 195.63,
+        "title": "Pinky 收到禮物",
+        "summary": "Ginny 把機器人送給 Pinky。",
+        "english": "Really?",
+        "image": "storyboards112/book3/u2-08.webp"
+      },
+      {
+        "start": 195.63,
+        "end": 211,
+        "title": "Pinky 的機器人",
+        "summary": "Pinky 開心地介紹自己的大機器人。",
+        "english": "I have a robot!",
+        "image": "storyboards112/book3/u2-09.webp"
+      },
+      {
+        "start": 211,
+        "end": 233.98,
+        "title": "機器人的玩笑",
+        "summary": "Pinky 和 Minnie 與機器人互動；原轉錄部分辨識不清，不補寫具體玩笑內容。",
+        "english": "",
+        "image": "storyboards112/book3/u2-10.webp"
+      },
+      {
+        "start": 233.98,
+        "end": 251.042,
+        "title": "分享玩具",
+        "summary": "Ginny 與朋友分享玩具，準備學習玩具韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u2-11.webp"
+      }
+    ],
+    "trackKey": "3-A-8"
+  },
+  "3": {
+    "title": "Fruit Festival",
+    "source": "使用者提供 Book 3 A13 原音與 SRT；十一幕均依轉錄創作參考插畫，四格分鏡去除分隔線後統一輸出 768×512。水果婆婆外觀與魔法道具為參考設計，魔法結果未明示。非課本原圖；時間碼及辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 251.7978125,
+    "audioPath": "audio/book3/A/13.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 29.28,
+        "title": "拜訪水果婆婆",
+        "summary": "朋友去看水果婆婆，發現巨大的水果。",
+        "english": "Fruit Festival.",
+        "image": "storyboards112/book3/u3-01.webp"
+      },
+      {
+        "start": 29.28,
+        "end": 61.2,
+        "title": "水果屋與大芒果",
+        "summary": "水果婆婆的房子由水果做成。",
+        "english": "That mango is so big.",
+        "image": "storyboards112/book3/u3-02.webp"
+      },
+      {
+        "start": 61.2,
+        "end": 84.05,
+        "title": "用愛心種水果",
+        "summary": "水果婆婆說，好好照顧水果就能種出大水果。",
+        "english": "",
+        "image": "storyboards112/book3/u3-03.webp"
+      },
+      {
+        "start": 84.05,
+        "end": 100.82,
+        "title": "水果禮物",
+        "summary": "婆婆準備送大家水果。",
+        "english": "I have some gifts for you.",
+        "image": "storyboards112/book3/u3-04.webp"
+      },
+      {
+        "start": 100.82,
+        "end": 111.7,
+        "title": "奇異果和芒果",
+        "summary": "Minnie 收到奇異果，Didi 和 PonPon 收到芒果。",
+        "english": "Kiwis for Minnie.",
+        "image": "storyboards112/book3/u3-05.webp"
+      },
+      {
+        "start": 111.7,
+        "end": 155.74,
+        "title": "櫻桃與西瓜",
+        "summary": "Ginny 收到櫻桃，Pinky 收到西瓜。",
+        "english": "Watermelons for Pinky.",
+        "image": "storyboards112/book3/u3-06.webp"
+      },
+      {
+        "start": 155.74,
+        "end": 169.66,
+        "title": "喜歡奇異果嗎",
+        "summary": "大家在院子吃水果並練習問答。",
+        "english": "Do you like kiwis?",
+        "image": "storyboards112/book3/u3-07.webp"
+      },
+      {
+        "start": 169.66,
+        "end": 185.84,
+        "title": "喜歡芒果嗎",
+        "summary": "Didi 說自己喜歡芒果。",
+        "english": "I like mangoes very much.",
+        "image": "storyboards112/book3/u3-08.webp"
+      },
+      {
+        "start": 185.84,
+        "end": 196.54,
+        "title": "櫻桃和西瓜",
+        "summary": "Ginny 喜歡櫻桃，Pinky 喜歡西瓜。",
+        "english": "I like cherries very much.",
+        "image": "storyboards112/book3/u3-09.webp"
+      },
+      {
+        "start": 196.54,
+        "end": 234.26,
+        "title": "Pinky 試魔法",
+        "summary": "Pinky 想變出大西瓜，但念錯魔法。",
+        "english": "Let me try.",
+        "image": "storyboards112/book3/u3-10.webp"
+      },
+      {
+        "start": 234.26,
+        "end": 251.7978125,
+        "title": "水果小詩",
+        "summary": "故事結束，準備學習水果韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u3-11.webp"
+      }
+    ],
+    "trackKey": "3-A-13"
+  },
+  "4": {
+    "title": "Face",
+    "source": "使用者提供 Book 3 A18 原音與 SRT；十二幕參考插畫已配置。第八幕無耳倒影仍需細修；第九至十二幕於 v1.82 重繪為原生 768×512 橫式四格分鏡，無背景延伸。已校正明確辨識錯字並標示可疑段落；03:13.02–03:34.70 原轉錄只有「我對不起」，不能確認完整對話。時間碼與文字待原音聽核。非課本原圖。",
+    "timing": "draft",
+    "duration": 255.368375,
+    "audioPath": "audio/book3/A/18.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 27.81,
+        "title": "小丑博物館",
+        "summary": "Pinky 和胖胖比較眼睛，大家來到小丑博物館。",
+        "english": "",
+        "image": "storyboards112/book3/u4-01.webp"
+      },
+      {
+        "start": 27.81,
+        "end": 44.01,
+        "title": "嘴巴模型",
+        "summary": "嘴巴可以說話和吃東西。",
+        "english": "I can talk. I can eat.",
+        "image": "storyboards112/book3/u4-02.webp"
+      },
+      {
+        "start": 44.01,
+        "end": 51.98,
+        "title": "耳朵模型",
+        "summary": "耳朵可以聽聲音。",
+        "english": "I can hear.",
+        "image": "storyboards112/book3/u4-03.webp"
+      },
+      {
+        "start": 51.98,
+        "end": 68.54,
+        "title": "鼻子模型",
+        "summary": "鼻子可以聞氣味，Didi 說自己兩天沒洗澡。",
+        "english": "I can smell.",
+        "image": "storyboards112/book3/u4-04.webp"
+      },
+      {
+        "start": 68.54,
+        "end": 77.69,
+        "title": "哈哈鏡",
+        "summary": "大家發現能讓外表變形的鏡子。",
+        "english": "This mirror is super cool.",
+        "image": "storyboards112/book3/u4-05.webp"
+      },
+      {
+        "start": 77.69,
+        "end": 94.58,
+        "title": "大眼睛",
+        "summary": "Minnie 展示變大的眼睛。",
+        "english": "I have two big eyes.",
+        "image": "storyboards112/book3/u4-06.webp"
+      },
+      {
+        "start": 94.58,
+        "end": 119.61,
+        "title": "變形的嘴巴",
+        "summary": "Minnie 展示不同的嘴巴。",
+        "english": "Show me your mouth.",
+        "image": "storyboards112/book3/u4-07.webp"
+      },
+      {
+        "start": 119.61,
+        "end": 153.62,
+        "title": "變形的耳朵",
+        "summary": "Minnie 展示大耳朵、小耳朵、沒有耳朵的樣子。",
+        "english": "Look at my ears.",
+        "image": "storyboards112/book3/u4-08.webp"
+      },
+      {
+        "start": 153.62,
+        "end": 172.47,
+        "title": "小丑造型",
+        "summary": "朋友展示小丑的樣子，請 Pinky 過來。",
+        "english": "I'm a clown.",
+        "image": "storyboards112/book3/u4-09.webp"
+      },
+      {
+        "start": 172.47,
+        "end": 214.7,
+        "title": "Pinky 照鏡子",
+        "summary": "Pinky 站在哈哈鏡前；接下來的轉錄辨識不完整，暫不指定倒影細節。",
+        "english": "Really?",
+        "image": "storyboards112/book3/u4-10.webp"
+      },
+      {
+        "start": 214.7,
+        "end": 237.72,
+        "title": "安慰 Pinky",
+        "summary": "朋友安慰 Pinky 並說她很漂亮；部分原始辨識文字待聽核。",
+        "english": "",
+        "image": "storyboards112/book3/u4-11.webp"
+      },
+      {
+        "start": 237.72,
+        "end": 255.368375,
+        "title": "五官韻文",
+        "summary": "故事結束，準備學習五官韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u4-12.webp"
+      }
+    ],
+    "trackKey": "3-A-18"
+  },
+  "5": {
+    "title": "Stationery",
+    "source": "使用者提供 Book 3 B01 原音與 SRT；九幕均為依轉錄重繪的參考插畫，非課本原圖。第九幕於 v1.85 重繪為完整3:2畫面，不再使用背景延伸。約 00:19.36–00:44.98 無轉錄，時間碼與辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 190.994,
+    "audioPath": "audio/book3/B/01.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 46.98,
+        "title": "參觀文具館",
+        "summary": "大家去看比 Minnie 還高的文具。",
+        "english": "",
+        "image": "storyboards112/book3/u5-01.webp"
+      },
+      {
+        "start": 46.98,
+        "end": 62.62,
+        "title": "巨大尺",
+        "summary": "Pinky 看見大尺，朋友提議拍照。",
+        "english": "There is a ruler.",
+        "image": "storyboards112/book3/u5-02.webp"
+      },
+      {
+        "start": 62.62,
+        "end": 73.55,
+        "title": "鉛筆與橡皮擦",
+        "summary": "大家欣賞大鉛筆和橡皮擦。",
+        "english": "This pencil is great.",
+        "image": "storyboards112/book3/u5-03.webp"
+      },
+      {
+        "start": 73.55,
+        "end": 87.72,
+        "title": "一起畫文具",
+        "summary": "朋友想把文具畫下來，但有人沒有鉛筆。",
+        "english": "",
+        "image": "storyboards112/book3/u5-04.webp"
+      },
+      {
+        "start": 87.72,
+        "end": 108.12,
+        "title": "借鉛筆",
+        "summary": "朋友數鉛筆並練習借用。",
+        "english": "Can I borrow your pencil?",
+        "image": "storyboards112/book3/u5-05.webp"
+      },
+      {
+        "start": 108.12,
+        "end": 129.57,
+        "title": "找找袋子",
+        "summary": "袋裡有橡皮擦、尺和書，卻沒有鉛筆。",
+        "english": "I don't have pencils.",
+        "image": "storyboards112/book3/u5-06.webp"
+      },
+      {
+        "start": 129.57,
+        "end": 154.67,
+        "title": "分享鉛筆",
+        "summary": "朋友願意分享，Minnie 開起玩笑。",
+        "english": "You can use mine.",
+        "image": "storyboards112/book3/u5-07.webp"
+      },
+      {
+        "start": 154.67,
+        "end": 173.18,
+        "title": "Didi 也開玩笑",
+        "summary": "Minnie 再借鉛筆，Didi 開玩笑後說明。",
+        "english": "I'm kidding too.",
+        "image": "storyboards112/book3/u5-08.webp"
+      },
+      {
+        "start": 173.18,
+        "end": 190.994,
+        "title": "收好文具",
+        "summary": "提醒下課後把文具收好，準備學習韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u5-09.webp"
+      }
+    ],
+    "trackKey": "3-B-1"
+  },
+  "6": {
+    "title": "Colors",
+    "source": "使用者提供 Book 3 B06 原音與 SRT；九幕依轉錄繪製參考插畫。第6、8幕於 v1.87 重繪為完整3:2畫面，不使用模糊背景延伸；皇后穿黃色洋裝、小兔穿藍色洋裝、紅色大球及 Minnie 倒立。第8幕僅呈現倒立，非三種動作的完整示範。第5幕團員服飾暫定。非課本原圖，時間碼及辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 208.0128125,
+    "audioPath": "audio/book3/B/06.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 34.84,
+        "title": "後院練習特技",
+        "summary": "Pinky 和朋友模仿小丑表演。",
+        "english": "Colors.",
+        "image": "storyboards112/book3/u6-01.webp"
+      },
+      {
+        "start": 34.84,
+        "end": 61.39,
+        "title": "牆外的聲音",
+        "summary": "大家聽見牆外傳來奇怪聲音。",
+        "english": "I heard something.",
+        "image": "storyboards112/book3/u6-02.webp"
+      },
+      {
+        "start": 61.39,
+        "end": 93.95,
+        "title": "幫忙看過圍牆",
+        "summary": "牆太高，Pinky 幫 Minnie 看過圍牆。",
+        "english": "The wall is too high.",
+        "image": "storyboards112/book3/u6-03.webp"
+      },
+      {
+        "start": 93.95,
+        "end": 107.22,
+        "title": "紅色的球",
+        "summary": "發現一個紅色大球。",
+        "english": "It's red.",
+        "image": "storyboards112/book3/u6-04.webp"
+      },
+      {
+        "start": 107.22,
+        "end": 123.28,
+        "title": "兔子特技團",
+        "summary": "看見穿洋裝的兔子。",
+        "english": "I see rabbits.",
+        "image": "storyboards112/book3/u6-05.webp"
+      },
+      {
+        "start": 123.28,
+        "end": 146.42,
+        "title": "黃色與藍色",
+        "summary": "兔子皇后穿黃色洋裝，小兔子穿藍色洋裝。",
+        "english": "The queen is wearing a yellow dress.",
+        "image": "storyboards112/book3/u6-06.webp"
+      },
+      {
+        "start": 146.42,
+        "end": 180.22,
+        "title": "大家想看表演",
+        "summary": "辨認兔子特技團，朋友也想看。",
+        "english": "",
+        "image": "storyboards112/book3/u6-07.webp"
+      },
+      {
+        "start": 180.22,
+        "end": 197.82,
+        "title": "朋友表演特技",
+        "summary": "朋友表演倒立、用手走路及用尾巴寫字；插畫呈現倒立。",
+        "english": "",
+        "image": "storyboards112/book3/u6-08.webp"
+      },
+      {
+        "start": 197.82,
+        "end": 208.0128125,
+        "title": "找顏色遊戲",
+        "summary": "故事結束，準備學習顏色韻文。",
+        "english": "",
+        "image": "storyboards112/book3/u6-09.webp"
+      }
+    ],
+    "trackKey": "3-B-6"
+  },
+  "7": {
+    "title": "Playground",
+    "source": "使用者提供 Book 3 B11 原音與 SRT；九幕為依轉錄創作的參考插畫。第5、6、8幕於 v1.86 重繪，第7幕於 v1.87 重繪，均為完整3:2畫面。第7、8幕翹翹板統一紅色橫桿、黃色座椅與藍色三角支架，支點裝飾仍略有差異。第2至4幕 Pinky 提早出現在背景。第9幕為獨立高解析度插畫縮製，未內嵌未核實的韻文文字。非課本原圖；時間碼及辨識文字待原音聽核。",
+    "timing": "draft",
+    "duration": 143.873,
+    "audioPath": "audio/book3/B/11.mp3",
+    "scenes": [
+      {
+        "start": 0,
+        "end": 29.43,
+        "title": "跑向遊樂場",
+        "summary": "Didi 背著 Minnie 跑向遊樂場，Pinky 跑在後面。",
+        "english": "Playground.",
+        "image": "storyboards112/book3/u7-01.webp"
+      },
+      {
+        "start": 29.43,
+        "end": 43.94,
+        "title": "誰來玩翹翹板",
+        "summary": "Didi 想找朋友玩翹翹板。",
+        "english": "Who wants to play on the seesaw with me?",
+        "image": "storyboards112/book3/u7-02.webp"
+      },
+      {
+        "start": 43.94,
+        "end": 62.44,
+        "title": "盪鞦韆與木馬",
+        "summary": "朋友各自選擇鞦韆和搖搖木馬。",
+        "english": "I want to play on the swing.",
+        "image": "storyboards112/book3/u7-03.webp"
+      },
+      {
+        "start": 62.44,
+        "end": 73.44,
+        "title": "溜滑梯",
+        "summary": "另一位朋友想玩溜滑梯。",
+        "english": "I want to play on the slide.",
+        "image": "storyboards112/book3/u7-04.webp"
+      },
+      {
+        "start": 73.44,
+        "end": 86.99,
+        "title": "Pinky 來了",
+        "summary": "Pinky 趕到遊樂場，也想玩滑梯。",
+        "english": "Playground! Here I come!",
+        "image": "storyboards112/book3/u7-05.webp"
+      },
+      {
+        "start": 86.99,
+        "end": 90.08,
+        "title": "輪流玩",
+        "summary": "朋友提醒玩設施要輪流。",
+        "english": "Take turns!",
+        "image": "storyboards112/book3/u7-06.webp"
+      },
+      {
+        "start": 90.08,
+        "end": 107.31,
+        "title": "一起玩翹翹板",
+        "summary": "Didi 邀請 Pinky 一起玩翹翹板。",
+        "english": "Up and down!",
+        "image": "storyboards112/book3/u7-07.webp"
+      },
+      {
+        "start": 107.31,
+        "end": 128.98,
+        "title": "翹翹板不平衡",
+        "summary": "兩人的重量不同，翹翹板不平衡。",
+        "english": "",
+        "image": "storyboards112/book3/u7-08.webp"
+      },
+      {
+        "start": 128.98,
+        "end": 143.873,
+        "title": "遊樂場韻文",
+        "summary": "故事結束，邀請小朋友一起學習遊樂場韻文；畫面呈現朋友與遊樂設施。",
+        "english": "",
+        "image": "storyboards112/book3/u7-09.webp"
+      }
+    ],
+    "trackKey": "3-B-11"
+  }
+}

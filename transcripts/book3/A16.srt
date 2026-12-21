@@ -1,0 +1,44 @@
+1
+00:00:02,400 --> 00:00:05,170
+I like fruit. They are good for my tummy.
+
+2
+00:00:07,960 --> 00:00:23,570
+Cher. I like cherries for tummy.
+
+3
+00:00:25,060 --> 00:00:28,060
+Cherries. Me. I can eat a lot.
+
+4
+00:00:47,120 --> 00:00:52,540
+Tummy. Kiwis. A lot.
+
+5
+00:00:56,640 --> 00:00:59,900
+Watermelons. Watermelons. I like watermelons.
+
+6
+00:01:01,460 --> 00:01:03,220
+Watermelon juice. Cool.
+
+7
+00:01:03,980 --> 00:01:08,900
+Watermelon. Wow. Are good for my tummy.
+
+8
+00:01:09,470 --> 00:01:11,510
+Are good for my tummy.
+
+9
+00:01:11,980 --> 00:01:14,320
+Who likes watermelons?
+
+10
+00:01:14,320 --> 00:01:18,760
+Me. I can eat a lot.
+
+11
+00:01:35,420 --> 00:02:53,410
+Me. Likes mangoes. Me. I can eat a lot. Likes cherries. A lot. For my tummy. For my tummy. Who likes kiwis? Me. I can eat a lot. Likes watermelons. I can eat a lot.
+
